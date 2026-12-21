@@ -1,0 +1,1214 @@
+{
+ "@components": null,
+ "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026",
+ "@type": "Bando",
+ "UID": "0381581bddfc441f88b4898fb6a71737",
+ "allow_discussion": false,
+ "apertura_bando": "2027-01-27T09:00:00",
+ "approfondimento": [],
+ "area_responsabile": [],
+ "bando_state": [
+  "scheduled",
+  "Programmato"
+ ],
+ "changeNote": "",
+ "chiusura_procedimento_bando": null,
+ "cig": null,
+ "contributors": [],
+ "created": "2026-11-19T15:22:30+00:00",
+ "creators": [],
+ "description": "Pr Fesr 2021-2027, azione 1.3.4 - Contributi per micro, piccole e medie imprese",
+ "design_italia_meta_type": "Bando",
+ "destinatari": [
+  {
+   "title": "Medie imprese",
+   "token": "Medie imprese"
+  },
+  {
+   "title": "Micro imprese",
+   "token": "Micro imprese"
+  },
+  {
+   "title": "Piccole imprese",
+   "token": "Piccole imprese"
+  }
+ ],
+ "effective": "2026-11-20T09:34:33+00:00",
+ "ente_bando": null,
+ "exclude_from_nav": false,
+ "exclude_from_search": false,
+ "expires": null,
+ "finanziato": true,
+ "id": "sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026",
+ "is_folderish": true,
+ "items": [
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026/presentazione-domanda",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-11-20T10:34:33+01:00",
+   "Subject": [],
+   "UID": "7f83802573544809a6401e4105162cc8",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-11-20T09:34:33+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": true,
+   "id": "presentazione-domanda",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Presentazione domanda",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026/esiti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-11-20T10:34:33+01:00",
+   "Subject": [],
+   "UID": "5bede0ae865b4c71bb19a6261f8710cc",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-11-20T09:34:33+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "esiti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Esiti",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026/comunicazioni",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-11-20T10:34:34+01:00",
+   "Subject": [],
+   "UID": "b0e3ae24896945f69303a95453ca1738",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-11-20T09:34:34+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "comunicazioni",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Comunicazioni",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026/documenti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-11-20T10:34:34+01:00",
+   "Subject": [],
+   "UID": "214d09b3c43f441eb44d82a8dd0b8f4a",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-11-20T09:34:34+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "documenti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Documenti",
+   "type_title": "Cartella Approfondimento"
+  }
+ ],
+ "items_total": 4,
+ "language": {
+  "title": "Italiano (it)",
+  "token": "it"
+ },
+ "layout": "view",
+ "lock": null,
+ "materie": null,
+ "modified": "2026-12-17T15:04:52+00:00",
+ "next_item": {},
+ "opengraph_description": null,
+ "opengraph_image": null,
+ "opengraph_title": null,
+ "parent": {
+  "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026",
+  "@type": "Document",
+  "Date": "2026-03-17T16:27:33+01:00",
+  "Subject": [],
+  "UID": "7e57569f0474494583fc9e3ae9fca9fd",
+  "[elevated]": null,
+  "description": "",
+  "design_italia_meta_type": "Pagina",
+  "effective": "2026-03-17T15:27:33+00:00",
+  "enhanced_links_enabled": null,
+  "getObjSize": null,
+  "has_children": true,
+  "id": "2026",
+  "image_field": null,
+  "image_scales": {},
+  "mime_type": null,
+  "review_state": "published",
+  "title": "2026",
+  "type_title": "Pagina"
+ },
+ "preview_caption": null,
+ "preview_image": null,
+ "previous_item": {},
+ "relatedItems": [],
+ "review_state": "published",
+ "riferimenti": null,
+ "riferimenti_bando": {
+  "blocks": {
+   "895cfdb9-feb6-4c88-8961-a3a6b71bef34": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "895cfdb9-feb6-4c88-8961-a3a6b71bef34"
+   ]
+  }
+ },
+ "rights": "",
+ "scadenza_bando": "2027-02-16T12:00:00+00:00",
+ "scadenza_domande_bando": null,
+ "seo_canonical_url": null,
+ "seo_description": null,
+ "seo_noindex": null,
+ "seo_title": null,
+ "subjects": [
+  "Pr Fesr 2021-2027",
+  "turismo",
+  "Priorita 1",
+  "Bando"
+ ],
+ "text": {
+  "blocks": {
+   "039bc787-eb8b-4747-8502-04f865a8b493": {
+    "@type": "slate",
+    "plaintext": "Per le CAV e gli affittacamere gestiti in forma imprenditoriale sono ammissibili esclusivamente:",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Per le "
+       },
+       {
+        "children": [
+         {
+          "text": "CAV e gli affittacamere gestiti in forma imprenditoriale "
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": "sono ammissibili esclusivamente:"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "05e02a00-db28-445a-af24-d0dd904610eb": {
+    "@type": "slate",
+    "plaintext": "Contributo concedibile",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Contributo concedibile"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "18a87e6c-942b-4e3e-b713-561fd675df4a": {
+    "@type": "slate",
+    "plaintext": " A -  Gestori proprietari e non proprietari tutti i soggetti privati, aventi qualunque forma giuridica, che, al momento della domanda, esercitino - con regolare autorizzazione o altro titolo riconosciuto dall’ordinamento giuridico - una delle seguenti attività in immobili o aree di loro proprietà (gestore proprietario) o di proprietà di terzi (gestore non proprietario): attività ricettiva alberghiera nelle strutture di cui all’art. 4, comma 6, lettere a), b) e c) della Legge regionale n. 16/2004 e s.m.i. (alberghi, residenze turistico alberghiere, condhotel); attività ricettiva all’aria aperta nelle strutture di cui all’art. 4, comma 7, lettere a), b) e b bis) della Legge regionale n. 16/2004 e s.m.i. (campeggi, villaggi turistici, marina resort)",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "  "
+       },
+       {
+        "children": [
+         {
+          "text": "A - "
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Gestori proprietari e non proprietari"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": "\ntutti i soggetti privati, aventi qualunque forma giuridica, che, al momento della domanda, "
+       },
+       {
+        "children": [
+         {
+          "text": "esercitino"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " - con regolare autorizzazione o altro titolo riconosciuto dall’ordinamento giuridico - "
+       },
+       {
+        "children": [
+         {
+          "text": "una delle seguenti attività"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " in immobili o aree di loro proprietà (gestore proprietario) o di proprietà di terzi (gestore non proprietario):\n"
+       },
+       {
+        "children": [
+         {
+          "text": "attività ricettiva alberghiera"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " nelle strutture di cui all’art. 4, comma 6, lettere a), b) e c) della"
+       },
+       {
+        "children": [
+         {
+          "text": " Legge regionale n. 16/2004"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://demetra.regione.emilia-romagna.it/al/articolo?urn=er:assemblealegislativa:legge:2004;16"
+        },
+        "styleName": "with-external-link-icon",
+        "type": "link"
+       },
+       {
+        "text": " e s.m.i. (alberghi, residenze turistico alberghiere, condhotel);\n"
+       },
+       {
+        "children": [
+         {
+          "text": "attività ricettiva all’aria aperta"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " nelle strutture di cui all’art. 4, comma 7, lettere a), b) e b bis) della "
+       },
+       {
+        "children": [
+         {
+          "text": "Legge regionale n. 16/2004"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://demetra.regione.emilia-romagna.it/al/articolo?urn=er:assemblealegislativa:legge:2004;16"
+        },
+        "styleName": "with-external-link-icon",
+        "type": "link"
+       },
+       {
+        "text": " e s.m.i. (campeggi, villaggi turistici, marina resort)"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "28a9a11a-28f1-478e-88e8-0a2afb58ec3e": {
+    "@type": "slate",
+    "plaintext": "la riqualificazione e l’ammodernamento delle strutture ricettive esistenti",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "la riqualificazione e l’ammodernamento delle strutture ricettive esistenti"
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "3082af2a-6561-4e75-b014-3506abcc26ac": {
+    "@type": "slate",
+    "plaintext": "Case, appartamenti per vacanze e affittacamere",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Case, appartamenti per vacanze e affittacamere"
+       }
+      ],
+      "styleName": "MsoNormal",
+      "type": "h4"
+     }
+    ]
+   },
+   "317c4655-ebf4-4c58-b69f-946ab87d2132": {
+    "@type": "slate",
+    "plaintext": "Il contributo previsto nel presente bando sarà concesso nella forma del fondo perduto , nella misura fissa del 40% della spesa ammessa , incrementata delle premialità ove riconosciute ai sensi del paragrafo 8.1, e per un importo complessivo non superiore a: ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Il contributo previsto nel presente bando sarà concesso nella forma del "
+       },
+       {
+        "children": [
+         {
+          "text": "fondo perduto"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": ", nella "
+       },
+       {
+        "children": [
+         {
+          "text": "misura "
+         },
+         {
+          "children": [
+           {
+            "text": "fissa"
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": " del 40% della spesa ammessa"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": ", incrementata delle premialità ove riconosciute ai sensi del paragrafo 8.1, e per un"
+       },
+       {
+        "children": [
+         {
+          "text": " importo "
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": "complessivo "
+       },
+       {
+        "children": [
+         {
+          "text": "non superiore a:"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": ""
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "3e2db331-ec27-45e4-8fad-6092c3805af9": {
+    "@type": "slate",
+    "plaintext": " B- Proprietari non gestori  : limitatamente alle strutture indicate alla lettera a), tutti i soggetti privati, aventi qualunque forma giuridica, che, al momento della domanda, siano proprietari di strutture riconducibili a una delle seguenti casistiche: attività in essere al momento della presentazione della domanda anche se momentaneamente sospesa per lavori  : strutture nelle quali sono svolte le relative attività ricettive in virtù di un contratto regolarmente registrato o altro titolo giuridico riconosciuto dall’ordinamento; Attività non in essere al momento della presentazione della domanda  : strutture destinate all’esercizio delle medesime attività ricettive indicate alla precedente lettera a) che i proprietari intendano affittare o dare in disponibilità a imprese o soggetti terzi.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "B- Proprietari non gestori"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": ":\n"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": "limitatamente alle strutture indicate alla lettera "
+       },
+       {
+        "children": [
+         {
+          "text": "a), "
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": "tutti i soggetti privati, aventi qualunque forma giuridica, che, al momento della domanda, "
+       },
+       {
+        "children": [
+         {
+          "text": "siano proprietari "
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": "di strutture riconducibili a una delle seguenti casistiche: "
+       },
+       {
+        "children": [
+         {
+          "text": "\nattività in essere al momento della presentazione della domanda anche se momentaneamente sospesa per lavori"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": ":\n"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " strutture nelle quali sono svolte le relative attività ricettive in virtù di un contratto regolarmente registrato o altro titolo giuridico riconosciuto dall’ordinamento;\n"
+       },
+       {
+        "children": [
+         {
+          "text": "Attività non in essere al momento della presentazione della domanda "
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": ":"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " strutture destinate all’esercizio delle medesime attività ricettive indicate alla precedente lettera a) che i proprietari intendano affittare o dare in disponibilità a imprese o soggetti terzi.  "
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "5d35221c-03a7-4d82-9779-35429591a250": {
+    "@type": "slate",
+    "plaintext": "Case e appartamenti per vacanze (CAV) di cui all’articolo 11 della L.R. 16/2004 e ss.mm.ii. e per gli affittacamere di cui all’articolo 10 della medesima legge, entrambi gestiti in forma imprenditoriale , possono presentare domanda esclusivamente PMI che siano, congiuntamente, titolari e gestori dell’attività ricettiva interessata dall’intervento e proprietarie degli immobili e delle unità ricettive oggetto della domanda. L’impresa richiedente deve essere iscritta e attiva nel Registro delle imprese e svolgere un’attività economica coerente con quella oggetto di finanziamento.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Case e appartamenti per vacanze "
+       },
+       {
+        "children": [
+         {
+          "text": "(CAV)"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " di cui all’articolo 11 della L.R. 16/2004 e ss.mm.ii. e per gli "
+       },
+       {
+        "children": [
+         {
+          "text": "affittacamere"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " di cui all’articolo 10 della medesima legge, entrambi "
+       },
+       {
+        "children": [
+         {
+          "text": "gestiti in forma imprenditoriale"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ", possono presentare domanda esclusivamente PMI che siano, congiuntamente, "
+       },
+       {
+        "children": [
+         {
+          "text": "titolari e gestori"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " dell’attività ricettiva interessata dall’intervento "
+       },
+       {
+        "children": [
+         {
+          "text": "e proprietarie"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " degli immobili e delle unità ricettive oggetto della domanda. L’impresa richiedente deve essere"
+       },
+       {
+        "children": [
+         {
+          "text": " iscritta e attiva nel Registro delle imprese"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " e svolgere un’attività economica coerente con quella oggetto di finanziamento.  "
+       }
+      ],
+      "styleName": "MsoNormal",
+      "type": "p"
+     }
+    ]
+   },
+   "7a380474-9443-4982-b1ae-79b6ac94a977": {
+    "@type": "slate",
+    "plaintext": "Strutture alberghiere e all'aria aperta",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Strutture alberghiere e all'aria aperta"
+       }
+      ],
+      "type": "h4"
+     }
+    ]
+   },
+   "7bf8ead2-6bcf-4dc3-bf7f-2a782dcc0120": {
+    "@type": "slate",
+    "plaintext": "Interventi ammissibili",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Interventi ammissibili"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "899f7106-1491-475e-8db4-30b7aa35464e": {
+    "@type": "slate",
+    "plaintext": "il rinnovo delle attrezzature e degli arredi",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "il rinnovo delle attrezzature e degli arredi"
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "937b4882-dd36-4b9c-b67f-f5be8962cf24": {
+    "@type": "slate",
+    "plaintext": "Le domande di contributo dovranno essere trasmesse alla Regione dalle ore 10.00 del giorno 27 gennaio 2027 alle ore 13.00 del giorno 16 febbraio 2027. L’applicativo web Sfinge 2020 sarà reso disponibile per la sola compilazione e validazione delle domande a partire dalle ore 10.00 del giorno 14 gennaio 2027 ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Le domande di contributo dovranno essere trasmesse alla Regione dalle ore "
+       },
+       {
+        "children": [
+         {
+          "text": "10.00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del giorno "
+       },
+       {
+        "children": [
+         {
+          "text": "27 gennaio 2027"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " alle ore "
+       },
+       {
+        "children": [
+         {
+          "text": "13.00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del giorno "
+       },
+       {
+        "children": [
+         {
+          "text": "16 febbraio 2027."
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": "\nL’applicativo web "
+       },
+       {
+        "children": [
+         {
+          "text": "Sfinge 2020"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://fesr.regione.emilia-romagna.it/servizi/richiesta-di-finanziamenti-tramite-sfinge-2020"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": " sarà reso disponibile per la sola "
+       },
+       {
+        "children": [
+         {
+          "text": "compilazione e validazione"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " delle domande a partire dalle ore "
+       },
+       {
+        "children": [
+         {
+          "text": "10.00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del giorno "
+       },
+       {
+        "children": [
+         {
+          "text": "14 gennaio 2027"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ""
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "95326cd9-0580-464b-ac21-ca08e5a352d8": {
+    "@type": "slate",
+    "plaintext": "  Lo sportello telematico sarà chiuso automaticamente e separatamente :\n - per le strutture alberghiere e le strutture ricettive all’aria aperta, al raggiungimento di 270 domande presentate \n - per CAV e affittacamere, al raggiungimento di 30 domande presentate ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": ""
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": "Lo sportello telematico "
+       },
+       {
+        "children": [
+         {
+          "text": "sarà chiuso automaticamente e separatamente"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ":\n - per le strutture alberghiere e le strutture ricettive all’aria aperta, al "
+       },
+       {
+        "children": [
+         {
+          "text": "raggiungimento di 270 domande"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " presentate \n - per CAV e affittacamere, al raggiungimento di "
+       },
+       {
+        "children": [
+         {
+          "text": "30 domande presentate"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ""
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "a356cdd0-fd7c-497a-9e96-8c401c3a356e": {
+    "@type": "slate",
+    "plaintext": "all’offerta di nuovi servizi alla clientela e/o al miglioramento di quelli esistenti mediante soluzioni innovative e digitali attente alla sostenibilità ambientale e sociale, all’accessibilità e alla sicurezza.",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "all’offerta di nuovi servizi alla clientela e/o al miglioramento di quelli esistenti mediante soluzioni innovative e digitali attente alla sostenibilità ambientale e sociale, all’accessibilità e alla sicurezza. "
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "ac18afe5-bdbf-4c78-bb2f-4ebb01c5dc79": {
+    "@type": "slate",
+    "plaintext": "  Con delibera di Giunta regionale n. 1993 del 16 novembre 2026 ,  la Regione Emilia-Romagna intende favorire la diversificazione e la destagionalizzazione dell’offerta turistica e dei relativi servizi, la competitività e la sostenibilità delle imprese turistiche dell’Emilia-Romagna che svolgono attività ricettive nonché l’attrattività dei territori e delle città ove quelle attività sono localizzate",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": ""
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": "Con "
+       },
+       {
+        "children": [
+         {
+          "text": "delibera di Giunta regionale n. 1993 del 16 novembre 2026"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=GPG/2026/2130&ENTE=1"
+        },
+        "type": "link"
+       },
+       {
+        "text": ",  la Regione Emilia-Romagna intende favorire la diversificazione e la destagionalizzazione dell’offerta turistica e dei relativi servizi, la competitività e la sostenibilità delle imprese turistiche dell’Emilia-Romagna che svolgono attività ricettive nonché l’attrattività dei territori e delle città ove quelle attività sono localizzate "
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "ad05069f-0ff7-4901-9ad5-42b124c20ba7": {
+    "@type": "slate",
+    "plaintext": " Bando e modulistica    Webinar presentazione bando  Faq - Domande e risposte ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Bando e modulistica"
+         },
+         {
+          "children": [
+           {
+            "text": ""
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": " "
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026/presentazione-domanda/bando-e-modulistica"
+        },
+        "type": "link"
+       },
+       {
+        "text": " \n"
+       },
+       {
+        "children": [
+         {
+          "text": "Webinar presentazione bando"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026/presentazione-domanda/webinar-presentazione-bando"
+        },
+        "type": "link"
+       },
+       {
+        "text": " \n"
+       },
+       {
+        "children": [
+         {
+          "text": "Faq - Domande e risposte"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-degli-investimenti-nel-settore-del-turismo-anno-2026/presentazione-domanda/faq-domande-e-risposte"
+        },
+        "type": "link"
+       },
+       {
+        "text": " "
+       }
+      ],
+      "styleName": "blockquote-card",
+      "type": "blockquote"
+     }
+    ]
+   },
+   "bcaae264-c44e-4304-812a-050579bc79b3": {
+    "@type": "slate",
+    "plaintext": "Per le strutture alberghiere e all'aria aperta , sono ammissibili gli interventi finalizzati:",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Per le "
+       },
+       {
+        "children": [
+         {
+          "text": "strutture alberghiere e all'aria aperta"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ", sono ammissibili gli interventi finalizzati:\r"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "c69e7a36-5418-48bb-9ac6-e68a50aa7a38": {
+    "@type": "slate",
+    "plaintext": "Presentazione domanda",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Presentazione domanda"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "dbc719e0-3ee9-4ec6-9147-cbce295ae8f1": {
+    "@type": "slate",
+    "plaintext": "alla realizzazione di nuove strutture ricettive esclusivamente in immobili esistenti, anche mediante demolizione e ricostruzione e accorpamento;",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "alla realizzazione di nuove strutture ricettive esclusivamente in immobili esistenti, anche mediante demolizione e ricostruzione e accorpamento;\r"
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "de1ee4a5-c033-476c-9896-78b95144f15f": {
+    "@type": "slate",
+    "plaintext": " euro 250.000,00 per le strutture ricettive alberghiere e all’aria aperta.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "euro 250.000,00"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " per le strutture ricettive alberghiere e all’aria aperta. "
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "dfb3fd53-e014-4093-bbc6-2cb93bf22d2f": {
+    "@type": "slate",
+    "plaintext": " Euro 40.000,00 per CAV e affittacamere gestiti in forma imprenditoriale",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Euro 40.000,00"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " per CAV e affittacamere gestiti in forma imprenditoriale"
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "e763d79f-7649-4330-842e-f26a16fa6207": {
+    "@type": "slate",
+    "plaintext": "al rinnovo delle attrezzature e degli arredi;",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "al rinnovo delle attrezzature e degli arredi;\r"
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "f436ac4e-c6da-4d3e-994d-3f1e81765f03": {
+    "@type": "slate",
+    "plaintext": "Beneficiari",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Beneficiari"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "fa1a2a6b-221b-4e0a-970a-11dda1f98fdf": {
+    "@type": "slate",
+    "plaintext": "alla riqualificazione, all’ammodernamento e all’ampliamento delle strutture ricettive esistenti;",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "alla riqualificazione, all’ammodernamento e all’ampliamento delle strutture ricettive esistenti;\r"
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "ff7f7d43-6a46-4630-b871-821087d1ad00": {
+    "@type": "slate",
+    "plaintext": "l’offerta di nuovi servizi alla clientela e/o il miglioramento di quelli esistenti mediante soluzioni innovative e digitali attente alla sostenibilità ambientale e sociale, all’accessibilità e alla sicurezza.",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "l’offerta di nuovi servizi alla clientela e/o il miglioramento di quelli esistenti mediante soluzioni innovative e digitali attente alla sostenibilità ambientale e sociale, all’accessibilità e alla sicurezza. "
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "ac18afe5-bdbf-4c78-bb2f-4ebb01c5dc79",
+    "f436ac4e-c6da-4d3e-994d-3f1e81765f03",
+    "7a380474-9443-4982-b1ae-79b6ac94a977",
+    "18a87e6c-942b-4e3e-b713-561fd675df4a",
+    "3e2db331-ec27-45e4-8fad-6092c3805af9",
+    "3082af2a-6561-4e75-b014-3506abcc26ac",
+    "5d35221c-03a7-4d82-9779-35429591a250",
+    "7bf8ead2-6bcf-4dc3-bf7f-2a782dcc0120",
+    "bcaae264-c44e-4304-812a-050579bc79b3",
+    "dbc719e0-3ee9-4ec6-9147-cbce295ae8f1",
+    "fa1a2a6b-221b-4e0a-970a-11dda1f98fdf",
+    "e763d79f-7649-4330-842e-f26a16fa6207",
+    "a356cdd0-fd7c-497a-9e96-8c401c3a356e",
+    "039bc787-eb8b-4747-8502-04f865a8b493",
+    "28a9a11a-28f1-478e-88e8-0a2afb58ec3e",
+    "899f7106-1491-475e-8db4-30b7aa35464e",
+    "ff7f7d43-6a46-4630-b871-821087d1ad00",
+    "05e02a00-db28-445a-af24-d0dd904610eb",
+    "317c4655-ebf4-4c58-b69f-946ab87d2132",
+    "de1ee4a5-c033-476c-9896-78b95144f15f",
+    "dfb3fd53-e014-4093-bbc6-2cb93bf22d2f",
+    "c69e7a36-5418-48bb-9ac6-e68a50aa7a38",
+    "937b4882-dd36-4b9c-b67f-f5be8962cf24",
+    "95326cd9-0580-464b-ac21-ca08e5a352d8",
+    "ad05069f-0ff7-4901-9ad5-42b124c20ba7"
+   ]
+  }
+ },
+ "text_extended": {
+  "blocks": {
+   "8ba04560-e225-4732-b9e0-df1b02119008": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "8ba04560-e225-4732-b9e0-df1b02119008"
+   ]
+  }
+ },
+ "tipologia_bando": {
+  "title": "Agevolazioni, finanziamenti, contributi",
+  "token": "Agevolazioni, finanziamenti, contributi"
+ },
+ "title": "Sostegno degli investimenti nel settore del turismo - Anno 2026",
+ "type_title": "Bando",
+ "ufficio_responsabile": [],
+ "update_note": null,
+ "version": "current",
+ "versioning_enabled": true,
+ "working_copy": null,
+ "working_copy_of": null
+}

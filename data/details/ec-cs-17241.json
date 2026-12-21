@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17241",
+ "description": "<p>Provide first-hand or well-substantiated operational insights and lessons learned on Loitering Munitions and UCAS, particularly from the Ukrainian conflict. Contributions include structured recommendations, questionnaires, interviews and participation in a D-STORM workshop. These inputs will inform the consortium's work on use cases, scenarios, concepts of operations (CONOPS) and high-level requirements.</p>",
+ "conditions": "<p>Apply at <a href=\"https://dstorm-fstp-call1.evalato.com/\" rel=\"noopener noreferrer\" target=\"_blank\">https://dstorm-fstp-call1.evalato.com/</a> by 11 January 2027, 11:00 CET. Updates and resubmissions are allowed until the deadline; only the latest submitted version is evaluated. Following completeness, eligibility and ownership/control checks, at least two evaluators assess eligible applications against operational experience, technical impact and delivery/feasibility. Applications meeting the thresholds are ranked for selection. Call documents: <a href=\"https://urls.fr/KeLSNW\" rel=\"noopener noreferrer\" target=\"_blank\">https://urls.fr/KeLSNW</a></p>",
+ "budget": {
+  "total": 90000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "D-STORM",
+  "name": "Drone-based Scalable Tactical Operations Responsive Munitions",
+  "topic": "EDF-2025-DA-SI-GROUND-DAMM"
+ },
+ "callTitle": "D-STORM FSTP Call 1 - Loitering Munitions & UCAS: Use Cases, Scenarios and CONOPS"
+}

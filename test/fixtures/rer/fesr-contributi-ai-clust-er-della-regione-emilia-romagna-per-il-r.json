@@ -1,0 +1,533 @@
+{
+ "@components": null,
+ "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/contributi-ai-clust-er-della-regione-emilia-romagna-per-il-rafforzamento-delle-associazioni-linternazionalizzazione-e-la-realizzazione-di-progetti-collaborativi-a-supporto-della-strategia-di-specializzazione-intelligente-s3",
+ "@type": "Bando",
+ "UID": "6438ded3f1814c3d9f2d9fd9d13bb598",
+ "allow_discussion": false,
+ "apertura_bando": "2027-02-03T12:00:00",
+ "approfondimento": [],
+ "area_responsabile": [],
+ "bando_state": [
+  "scheduled",
+  "Programmato"
+ ],
+ "changeNote": "",
+ "chiusura_procedimento_bando": null,
+ "cig": null,
+ "contributors": [],
+ "created": "2026-12-18T11:34:36+00:00",
+ "creators": [],
+ "description": "Pr Fesr 2021-2027, priorità 1, azione 1.1.7 - Contributi per i Clust-ER della Regione Emilia-Romagna 2027–2028",
+ "design_italia_meta_type": "Bando",
+ "destinatari": [
+  {
+   "title": "Soggetti accreditati",
+   "token": "Soggetti accreditati"
+  }
+ ],
+ "effective": "2026-12-18T13:40:50+00:00",
+ "ente_bando": null,
+ "exclude_from_nav": false,
+ "exclude_from_search": false,
+ "expires": null,
+ "finanziato": true,
+ "id": "contributi-ai-clust-er-della-regione-emilia-romagna-per-il-rafforzamento-delle-associazioni-linternazionalizzazione-e-la-realizzazione-di-progetti-collaborativi-a-supporto-della-strategia-di-specializzazione-intelligente-s3",
+ "is_folderish": true,
+ "items": [
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/contributi-ai-clust-er-della-regione-emilia-romagna-per-il-rafforzamento-delle-associazioni-linternazionalizzazione-e-la-realizzazione-di-progetti-collaborativi-a-supporto-della-strategia-di-specializzazione-intelligente-s3/esiti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-18T14:40:50+01:00",
+   "Subject": [],
+   "UID": "ae7f4e786be74c40803f436f9dfa8e10",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-18T13:40:50+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "esiti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Esiti",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/contributi-ai-clust-er-della-regione-emilia-romagna-per-il-rafforzamento-delle-associazioni-linternazionalizzazione-e-la-realizzazione-di-progetti-collaborativi-a-supporto-della-strategia-di-specializzazione-intelligente-s3/comunicazioni",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-18T14:40:50+01:00",
+   "Subject": [],
+   "UID": "6715b91dd7cf4b8d9dd54e4293dac53a",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-18T13:40:50+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "comunicazioni",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Comunicazioni",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/contributi-ai-clust-er-della-regione-emilia-romagna-per-il-rafforzamento-delle-associazioni-linternazionalizzazione-e-la-realizzazione-di-progetti-collaborativi-a-supporto-della-strategia-di-specializzazione-intelligente-s3/documenti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-18T14:40:50+01:00",
+   "Subject": [],
+   "UID": "823deaf2a9f9439289c6e0e0481d2f4f",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-18T13:40:50+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "documenti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Documenti",
+   "type_title": "Cartella Approfondimento"
+  }
+ ],
+ "items_total": 3,
+ "language": {
+  "title": "Italiano (it)",
+  "token": "it"
+ },
+ "layout": "view",
+ "lock": null,
+ "materie": null,
+ "modified": "2026-12-18T13:40:50+00:00",
+ "next_item": {},
+ "opengraph_description": null,
+ "opengraph_image": null,
+ "opengraph_title": null,
+ "parent": {
+  "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026",
+  "@type": "Document",
+  "Date": "2026-03-17T16:27:33+01:00",
+  "Subject": [],
+  "UID": "7e57569f0474494583fc9e3ae9fca9fd",
+  "[elevated]": null,
+  "description": "",
+  "design_italia_meta_type": "Pagina",
+  "effective": "2026-03-17T15:27:33+00:00",
+  "enhanced_links_enabled": null,
+  "getObjSize": null,
+  "has_children": true,
+  "id": "2026",
+  "image_field": null,
+  "image_scales": {},
+  "mime_type": null,
+  "review_state": "published",
+  "title": "2026",
+  "type_title": "Pagina"
+ },
+ "preview_caption": null,
+ "preview_image": null,
+ "previous_item": {},
+ "relatedItems": [],
+ "review_state": "published",
+ "riferimenti": null,
+ "riferimenti_bando": {
+  "blocks": {
+   "75f6a914-e4af-4742-9d66-946b27834228": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "75f6a914-e4af-4742-9d66-946b27834228"
+   ]
+  }
+ },
+ "rights": "",
+ "scadenza_bando": "2027-02-15T12:00:00+00:00",
+ "scadenza_domande_bando": null,
+ "seo_canonical_url": null,
+ "seo_description": null,
+ "seo_noindex": null,
+ "seo_title": null,
+ "subjects": [
+  "Priorita 1",
+  "Pr Fesr 2021-2027",
+  "Bando",
+  "Ricerca"
+ ],
+ "text": {
+  "blocks": {
+   "146def15-6a94-42d0-bc7d-c639b7a8afb8": {
+    "@type": "slate",
+    "plaintext": "I dati dei beneficiari sono pubblicati in formato aperto ed elaborati ai fini della prevenzione di frodi e irregolarità . Obblighi di pubblicazione per i beneficiari di contributi   ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "I dati dei beneficiari sono pubblicati in "
+       },
+       {
+        "children": [
+         {
+          "text": "formato aperto"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://fesr.regione.emilia-romagna.it/progetti-attivita/progetti-finanziati/progetti-21-27/dati-in-formato-aperto"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": " ed elaborati ai fini della "
+       },
+       {
+        "children": [
+         {
+          "text": "prevenzione di frodi e irregolarità"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://fesr.regione.emilia-romagna.it/programmi-e-strategie/2021-2027/gestione/organizzazione/arachne-valutazione-del-rischio-di-frode"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": ".\n\n"
+       },
+       {
+        "children": [
+         {
+          "text": "Obblighi di pubblicazione per i beneficiari di contributi"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/per-i-beneficiari/obblighi-pubblicazione-beneficiari"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": ""
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ""
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "21703425-353b-4965-9124-e20a6a143e7d": {
+    "@type": "slate",
+    "plaintext": "Le Associazioni, senza fini di lucro e con personalità giuridica sono costituite da soggetti pubblici e privati (centri di ricerca, imprese, enti di formazione) per condividere idee, \ncompetenze, strumenti, risorse per sostenere la competitività dell’Emilia-Romagna e\nsono:\nClust-ER Agroalimentare\nClust-ER Edilizia e Costruzioni\nClust-ER Industrie della Salute e del Benessere\nClust-ER Energia e Sviluppo Sostenibile\nClust-ER Innovazione nei Servizi\nClust-ER Meccatronica e Motoristica\nClust-ER Industrie Culturali Creative\nMUNER - Motorvehicle University of Emilia-Romagna\nAssociazione Big Data\nClust-ER Economia Urbana\nClust-ER Turismo",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Le Associazioni, senza fini di lucro e con personalità giuridica sono costituite da soggetti pubblici e privati (centri di ricerca, imprese, enti di formazione) per condividere idee, \ncompetenze, strumenti, risorse per sostenere la competitività dell’Emilia-Romagna e\nsono:\nClust-ER Agroalimentare\nClust-ER Edilizia e Costruzioni\nClust-ER Industrie della Salute e del Benessere\nClust-ER Energia e Sviluppo Sostenibile\nClust-ER Innovazione nei Servizi\nClust-ER Meccatronica e Motoristica\nClust-ER Industrie Culturali Creative\nMUNER - Motorvehicle University of Emilia-Romagna\nAssociazione Big Data\nClust-ER Economia Urbana\nClust-ER Turismo"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "31d4edeb-8bfb-4f81-8e00-b12243830495": {
+    "@type": "slate",
+    "plaintext": "Beneficiari",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Beneficiari"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "3af0d22e-fa73-40de-9b94-30503cf9e2ff": {
+    "@type": "slate",
+    "plaintext": "Contributo",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Contributo"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "658fb2e5-ee68-4c95-b731-a248d7422991": {
+    "@type": "slate",
+    "plaintext": "Le domande di contributo dovranno essere trasmesse attraverso l'applicativo Sfinge 2020 dalle ore 13.00 del giorno 03/02/2027 alle ore 13.00 del giorno 15/02/2027. ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Le domande di contributo dovranno essere trasmesse attraverso l'applicativo "
+       },
+       {
+        "children": [
+         {
+          "text": "Sfinge 2020 "
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://servizifederati.regione.emilia-romagna.it/fesr2020"
+        },
+        "styleName": "with-external-link-icon",
+        "type": "link"
+       },
+       {
+        "text": "dalle ore "
+       },
+       {
+        "children": [
+         {
+          "text": "13.00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del giorno "
+       },
+       {
+        "children": [
+         {
+          "text": "03/02/2027"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " alle ore "
+       },
+       {
+        "children": [
+         {
+          "text": "13.00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del giorno "
+       },
+       {
+        "children": [
+         {
+          "text": "15/02/2027."
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ""
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "70d125d4-b29a-4dea-8e53-b164485d488b": {
+    "@type": "slate",
+    "plaintext": "Trattamento dei dati",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Trattamento dei dati"
+       }
+      ],
+      "type": "h3"
+     }
+    ]
+   },
+   "b8b29e02-0337-4384-abc3-421fd234123e": {
+    "@type": "slate",
+    "plaintext": "Presentazione domanda",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Presentazione domanda"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "c0280c63-a2c9-41c9-b446-c675689fae7d": {
+    "@type": "slate",
+    "plaintext": "Con Delibera di Giunta Regionale n. 2168 del 14/12/2026 a Regione Emilia- Romagna intende rafforzare la capacità delle Associazioni di favorire il confronto tra imprese, organizzazioni di rappresentanza, pubbliche amministrazioni, università, enti di ricerca, organismi di formazione e altri attori dell'ecosistema regionale dell'innovazione, promuovendo la connessione tra filiere, territori e livelli di policy. \nL'obiettivo è valorizzare conoscenze e competenze per trasformarle in iniziative collaborative, sperimentazioni e progettualità capaci di generare impatti misurabili sul sistema regionale, prestando attenzione alla dimensione internazionale, alla collaborazione tra Clust-ER e al coinvolgimento attivo dei territori e della società civile, quali elementi essenziali per rafforzare il posizionamento competitivo dell'Emilia-Romagna nei contesti nazionali ed europei.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Con "
+       },
+       {
+        "children": [
+         {
+          "text": "Delibera di Giunta Regionale n. 2168 del 14/12/2026"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=GPG/2026/2283&ENTE=1"
+        },
+        "type": "link"
+       },
+       {
+        "text": " a Regione Emilia- Romagna intende rafforzare la capacità delle Associazioni di favorire il confronto tra imprese, organizzazioni di rappresentanza, pubbliche amministrazioni, università, enti di ricerca, organismi di formazione e altri attori dell'ecosistema regionale dell'innovazione, promuovendo la connessione tra filiere, territori e livelli di policy. \nL'obiettivo è valorizzare conoscenze e competenze per trasformarle in iniziative collaborative, sperimentazioni e progettualità capaci di generare impatti misurabili sul sistema regionale, prestando attenzione alla dimensione internazionale, alla collaborazione tra Clust-ER e al coinvolgimento attivo dei territori e della società civile, quali elementi essenziali per rafforzare il posizionamento competitivo dell'Emilia-Romagna nei contesti nazionali ed europei.  "
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "c2150a0b-057c-4aad-8b89-349ce32adfc3": {
+    "@type": "slate",
+    "plaintext": "Il contributo regionale verrà erogato nella seguente modalità:\n- LINEA 1 : contributo massimo di 90.000,00 euro/anno nella misura del 100% delle spese sostenute\n- LINEA 2 : contributo massimo di 20.000,00 euro/anno nella misura del 100% delle spese sostenute\n- LINEA 3 : contributo massimo di 200.000,00 a progetto nella misura del 100% delle spese sostenute.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Il contributo regionale verrà erogato nella seguente modalità:\n- "
+       },
+       {
+        "children": [
+         {
+          "text": "LINEA 1"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ": contributo massimo di "
+       },
+       {
+        "children": [
+         {
+          "text": "90.000,00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " euro/anno nella misura del 100% delle spese sostenute\n- "
+       },
+       {
+        "children": [
+         {
+          "text": "LINEA 2"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ": contributo massimo di "
+       },
+       {
+        "children": [
+         {
+          "text": "20.000,00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " euro/anno nella misura del 100% delle spese sostenute\n- "
+       },
+       {
+        "children": [
+         {
+          "text": "LINEA 3"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ": contributo massimo di "
+       },
+       {
+        "children": [
+         {
+          "text": "200.000,00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " a progetto nella misura del 100% delle spese sostenute."
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "c0280c63-a2c9-41c9-b446-c675689fae7d",
+    "31d4edeb-8bfb-4f81-8e00-b12243830495",
+    "21703425-353b-4965-9124-e20a6a143e7d",
+    "3af0d22e-fa73-40de-9b94-30503cf9e2ff",
+    "c2150a0b-057c-4aad-8b89-349ce32adfc3",
+    "b8b29e02-0337-4384-abc3-421fd234123e",
+    "658fb2e5-ee68-4c95-b731-a248d7422991",
+    "70d125d4-b29a-4dea-8e53-b164485d488b",
+    "146def15-6a94-42d0-bc7d-c639b7a8afb8"
+   ]
+  }
+ },
+ "text_extended": {
+  "blocks": {
+   "47ff1119-93ff-433a-94ef-e9451f2026ed": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "47ff1119-93ff-433a-94ef-e9451f2026ed"
+   ]
+  }
+ },
+ "tipologia_bando": {
+  "title": "Agevolazioni, finanziamenti, contributi",
+  "token": "Agevolazioni, finanziamenti, contributi"
+ },
+ "title": "Contributi ai Clust-ER della Regione Emilia-Romagna 2027-2028",
+ "type_title": "Bando",
+ "ufficio_responsabile": [],
+ "update_note": null,
+ "version": "current",
+ "versioning_enabled": true,
+ "working_copy": null,
+ "working_copy_of": null
+}

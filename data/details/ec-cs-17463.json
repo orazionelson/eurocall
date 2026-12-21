@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17463",
+ "description": "<p>COLOURS External Pilots Open Call will select up to 10 projects to use advanced digital tools for color-sensitive artefact restoration. </p><p>Funding up to €60k (single entities) or €100k (consortia, max €60k/partner) as a lump sum, with technical mentoring over 3 stages of up to 9 months: </p><p>Stage 1 (Planning, up to 1 month, 10% grant up to €10k), </p><p>Stage 2 (Preparation, up to 4 months, 45% grant up to €45k), </p><p>Stage 3 (Testing &amp; Reporting, up to 4 months, 45% grant up to €45k). </p>",
+ "conditions": "<p>Applications may be submitted only via<a href=\"https://opportunities.getonepass.eu/open-opportunities/colours/opencall\" rel=\"noopener noreferrer\" target=\"_blank\"> </a><a href=\"https://opportunities.getonepass.eu/open-opportunities/colours/opencall\" rel=\"noopener noreferrer\" target=\"_blank\">FundingBox Platform</a>. See <a href=\"https://opportunities.getonepass.eu/open-opportunities/colours\" rel=\"noopener noreferrer\" target=\"_blank\">Terms &amp; Conditions</a>. </p><p>Selection follows a 6-step process: </p><ol><li>Eligibility check </li><li>Pre-scoring (optional) </li><li>Independent Individual Evaluation based on criteria described in Terms &amp; Conditions </li><li>Online interview for top-scoring applicants </li><li>Selection Consensus Meeting to select finalists, based on evaluation, interview, and COLOURS project goals </li><li>Legal and ethical review of pre-selected projects prior to Sub-Grant Agreement signature </li></ol>",
+ "budget": {
+  "total": 600000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "COLOURS",
+  "name": "Collaborative On-cloud Lab for the conservation and digital restoration of ColOUred heritage collectionS",
+  "topic": "HORIZON-CL2-2024-HERITAGE-ECCCH-01-05"
+ },
+ "callTitle": "COLOURS External Pilots Open Call"
+}

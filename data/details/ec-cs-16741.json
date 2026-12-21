@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16741",
+ "description": "<p>The EIT HEI Call 2026 aims to strengthen HEIs' capacity to develop entrepreneurial talent, create the institutional conditions for innovation and knowledge valorisation, and connect research and technologies to the expertise, infrastructure, investment and markets needed to progress towards validation, commercialisation and industrial application. The Call has a strategic focus on deep-tech innovation and its translation into manufacturing and industrial applications. </p>",
+ "conditions": "<p>Proposals must be submitted via the official EIT HEI application portal, accessible <a href=\"https://seedbook-portal.eitrawmaterials.eu/home\" rel=\"noopener noreferrer\" target=\"_blank\">here</a>. The information provided through the portal will constitute the full project plan (IVAP). The application consists of two parts:</p><p>· Part A – Technical Information (completed online in the portal)</p><p>· Part B – Narrative Content (using a Word template, uploaded online)</p><p>Further instructions for the submission of proposals are found in EIT Higher Education Initiative Call for Proposals 2026 text, Section 11.</p>",
+ "budget": {
+  "total": 40000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EIT HEI",
+  "name": "EIT Higher Education Initiative - Scaling Europe’s Innovation Ecosystems",
+  "topic": "HORIZON-EIT-2025-KIC-IBA-HEI"
+ },
+ "callTitle": "Call for Proposals 2026"
+}

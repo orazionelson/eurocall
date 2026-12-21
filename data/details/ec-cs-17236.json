@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17236",
+ "description": "<p>Innovation Internships enable eligible ERC and EIC Pathfinder researchers and Alumni to work with a Hosting Company on specific innovation challenges. The InnoNext platform connects Talents with innovative start-ups and SMEs seeking specialised expertise. The placement promotes knowledge transfer, practical experience, collaboration between research and industry, and new perspectives for both sides. Talents and Hosting Companies agree on the activities and arrangements for each internship.</p>",
+ "conditions": "<p>Apply in the <a href=\"https://innonext-project.eu/en\" rel=\"noopener noreferrer\" target=\"_blank\">InnoNext website</a></p><p>Register as a Talent and apply for a vacancy. After selection by a Hosting Company, the InnoNext Consortium verifies eligibility through the <strong>Declaration of Honour (DoH)</strong>, including current or past affiliation with ERC/EIC Pathfinder. For EIC Pathfinder mobility support, the placement must be <strong>at least 150 km from the usual workplace</strong> (current Talents) <strong>or residence</strong> (Alumni).</p><p>Eligible Talents sign the relevant Financial Agreement.</p><p>Visit <a href=\"https://innonext-project.eu/en/faq\" rel=\"noopener noreferrer\" target=\"_blank\">FAQ section</a> for more</p>",
+ "budget": {
+  "total": 15900,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "InnoNext",
+  "name": "The Next Generation Innovation Talents' initiative",
+  "topic": "HORIZON-EIC-2023-TALENTS-01-01"
+ },
+ "callTitle": "Call for Applications – InnoNext Financial Support to Third Parties (FSTP) for ERC and EIC Pathfinder Talents and Alumni. InnoNext connects European academic research with innovative start-ups and SMEs through Innovation Internships, enabling knowledge exchange and collaboration on real-world challenges. Two forms of support are available: ERC internship reimbursement of EUR 4,300/month for PhD Talents (max EUR 12,900) or EUR 5,300/month for Postdoctoral Talents (max EUR 15,900); EIC Pathfinder mobility allowance of EUR 2,300/month (max EUR 6,900). Eligible applicants include researchers currently involved in, and Alumni who previously participated in, projects funded by the European Research Council (ERC) or the European Innovation Council (EIC) Pathfinder programme. Financial support is subject to eligibility verification and a signed Financial Agreement. Applications and matchmaking take place through the InnoNext platform."
+}

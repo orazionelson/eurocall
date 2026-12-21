@@ -1,0 +1,874 @@
+{
+ "@components": null,
+ "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/avviso-per-la-concessione-di-contributi-a-favore-delle-imprese-per-progetti-di-ricerca-e-sviluppo-mediante-inserimento-di-nuovi-talenti-annualita-2027-2028",
+ "@type": "Bando",
+ "UID": "b35b0c8711d54ff996d24843cedf9ff1",
+ "allow_discussion": false,
+ "apertura_bando": "2027-01-22T12:00:00",
+ "approfondimento": [],
+ "area_responsabile": [],
+ "bando_state": [
+  "scheduled",
+  "Programmato"
+ ],
+ "changeNote": "",
+ "chiusura_procedimento_bando": null,
+ "cig": null,
+ "contributors": [],
+ "created": "2026-12-11T11:15:49+00:00",
+ "creators": [],
+ "description": "Pr Fesr 2021-2027, Priorità 1, azione 1.1.1.",
+ "design_italia_meta_type": "Bando",
+ "destinatari": [
+  {
+   "title": "Micro imprese",
+   "token": "Micro imprese"
+  },
+  {
+   "title": "Piccole imprese",
+   "token": "Piccole imprese"
+  },
+  {
+   "title": "Medie imprese",
+   "token": "Medie imprese"
+  },
+  {
+   "title": "Grandi imprese",
+   "token": "Grandi imprese"
+  },
+  {
+   "title": "Soggetti iscritti al Rea",
+   "token": "Soggetti iscritti al Rea"
+  }
+ ],
+ "effective": "2026-12-11T15:03:47+00:00",
+ "ente_bando": null,
+ "exclude_from_nav": false,
+ "exclude_from_search": false,
+ "expires": null,
+ "finanziato": true,
+ "id": "avviso-per-la-concessione-di-contributi-a-favore-delle-imprese-per-progetti-di-ricerca-e-sviluppo-mediante-inserimento-di-nuovi-talenti-annualita-2027-2028",
+ "is_folderish": true,
+ "items": [
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/avviso-per-la-concessione-di-contributi-a-favore-delle-imprese-per-progetti-di-ricerca-e-sviluppo-mediante-inserimento-di-nuovi-talenti-annualita-2027-2028/presentazione-domanda",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-11T16:03:47+01:00",
+   "Subject": [],
+   "UID": "01a5902698bf480ba044dda08e05428b",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-11T15:03:47+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": true,
+   "id": "presentazione-domanda",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Presentazione domanda",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/avviso-per-la-concessione-di-contributi-a-favore-delle-imprese-per-progetti-di-ricerca-e-sviluppo-mediante-inserimento-di-nuovi-talenti-annualita-2027-2028/esiti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-11T16:03:49+01:00",
+   "Subject": [],
+   "UID": "e7c721496cd14e1992d706c956935cef",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-11T15:03:49+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "esiti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Esiti",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/avviso-per-la-concessione-di-contributi-a-favore-delle-imprese-per-progetti-di-ricerca-e-sviluppo-mediante-inserimento-di-nuovi-talenti-annualita-2027-2028/comunicazioni",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-11T16:03:50+01:00",
+   "Subject": [],
+   "UID": "1353e494b48d44aca0e20a4c1093f44c",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-11T15:03:50+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "comunicazioni",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Comunicazioni",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/avviso-per-la-concessione-di-contributi-a-favore-delle-imprese-per-progetti-di-ricerca-e-sviluppo-mediante-inserimento-di-nuovi-talenti-annualita-2027-2028/documenti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-11T16:03:50+01:00",
+   "Subject": [],
+   "UID": "31a1cf68dfe64fd486e02a6094c04bdc",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-11T15:03:50+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "documenti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Documenti",
+   "type_title": "Cartella Approfondimento"
+  }
+ ],
+ "items_total": 4,
+ "language": {
+  "title": "Italiano (it)",
+  "token": "it"
+ },
+ "layout": "view",
+ "lock": null,
+ "materie": null,
+ "modified": "2026-12-11T15:19:31+00:00",
+ "next_item": {},
+ "opengraph_description": null,
+ "opengraph_image": null,
+ "opengraph_title": null,
+ "parent": {
+  "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026",
+  "@type": "Document",
+  "Date": "2026-03-17T16:27:33+01:00",
+  "Subject": [],
+  "UID": "7e57569f0474494583fc9e3ae9fca9fd",
+  "[elevated]": null,
+  "description": "",
+  "design_italia_meta_type": "Pagina",
+  "effective": "2026-03-17T15:27:33+00:00",
+  "enhanced_links_enabled": null,
+  "getObjSize": null,
+  "has_children": true,
+  "id": "2026",
+  "image_field": null,
+  "image_scales": {},
+  "mime_type": null,
+  "review_state": "published",
+  "title": "2026",
+  "type_title": "Pagina"
+ },
+ "preview_caption": null,
+ "preview_image": null,
+ "previous_item": {},
+ "relatedItems": [],
+ "review_state": "published",
+ "riferimenti": null,
+ "riferimenti_bando": {
+  "blocks": {
+   "ab8e7c44-fa75-4c9d-8aaf-517d56e563a7": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "ab8e7c44-fa75-4c9d-8aaf-517d56e563a7"
+   ]
+  }
+ },
+ "rights": "",
+ "scadenza_bando": "2027-03-22T15:00:00+00:00",
+ "scadenza_domande_bando": null,
+ "seo_canonical_url": null,
+ "seo_description": null,
+ "seo_noindex": null,
+ "seo_title": null,
+ "subjects": [
+  "Pr Fesr 2021-2027",
+  "Bando",
+  "Ricerca",
+  "Priorita 1"
+ ],
+ "text": {
+  "blocks": {
+   "3c0151b5-b886-4cb2-9cae-be9eb5ddc091": {
+    "@type": "slate",
+    "plaintext": "Il contributo regionale, per un massimo di € 300.000,00 a progetto  sarà concesso a fondo perduto , secondo le seguenti misure percentuali massime, applicabili a seconda della dimensione dell’impresa:",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Il contributo regionale, per un massimo di "
+       },
+       {
+        "children": [
+         {
+          "text": "€ 300.000,00"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": "  a progetto  sarà concesso a fondo perduto , secondo le seguenti misure percentuali massime, applicabili a seconda della dimensione dell’impresa:"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "3cb9e9fe-388e-42b7-b984-8980e6dbd2b6": {
+    "@type": "slate",
+    "plaintext": "Presentazione domanda",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Presentazione domanda"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "4f7b9552-7714-400f-812e-b0dd59a4f328": {
+    "@type": "slate",
+    "plaintext": "Interventi ammessi",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Interventi ammessi"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "62bc3ac9-e2a0-474c-a121-60b69c9ff5ed": {
+    "@type": "slate",
+    "plaintext": "Caratteristiche del contributo",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Caratteristiche del contributo"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "6b3fccfa-c592-42e2-bbdb-fa880ba1912e": {
+    "@type": "slate",
+    "plaintext": "Con Delibera di Giunta Regionale n. 2126 del 09/12/2026 la Regione Emilia-Romagna intende rafforzare le attività di ricerca e sviluppo delle imprese del territorio regionale mediante contributi condizionati all’assunzione di persone con titolo di dottorato di ricerca o che hanno svolto esperienze di ricerca (ricercatori a tempo determinato, assegnisti di ricerca, contrattisti di ricerca).  La misura intende offrire uno strumento per la lotta al brain drain (emigrazione dei cervelli all’estero), in particolare di dottori di ricerca (PhD) e di personale che ha operato mediante contratti di ricerca di diverse tipologie (ricercatori a tempo determinato, assegnisti e contrattisti di ricerca) nell'ambito del sistema universitario.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Con "
+       },
+       {
+        "children": [
+         {
+          "text": "Delibera di Giunta Regionale n. 2126 del 09/12/2026"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=GPG/2026/2263&ENTE=1"
+        },
+        "type": "link"
+       },
+       {
+        "text": " la Regione Emilia-Romagna intende rafforzare le attività di ricerca e sviluppo delle imprese del territorio regionale mediante contributi condizionati all’assunzione di persone con titolo di dottorato di ricerca o che hanno svolto esperienze di ricerca (ricercatori a tempo determinato, assegnisti di ricerca, contrattisti di ricerca).  La misura intende offrire uno strumento per la lotta al brain drain (emigrazione dei cervelli all’estero), in particolare di dottori di ricerca (PhD) e di personale che ha operato mediante contratti di ricerca di diverse tipologie (ricercatori a tempo determinato, assegnisti e contrattisti di ricerca) nell'ambito del sistema universitario. "
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "725b319d-012d-420e-ae0e-44854a31aa1e": {
+    "@type": "slate",
+    "plaintext": "Beneficiari",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Beneficiari"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "75dd6bef-c561-481f-a99a-d35dfeb9e0cc": {
+    "@type": "table",
+    "block": "75dd6bef-c561-481f-a99a-d35dfeb9e0cc",
+    "table": {
+     "basic": false,
+     "celled": true,
+     "compact": false,
+     "fixed": true,
+     "inverted": false,
+     "rows": [
+      {
+       "cells": [
+        {
+         "key": "baas",
+         "type": "header",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "be36i",
+            "text": "",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        },
+        {
+         "key": "59kuj",
+         "type": "header",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2v1c3",
+            "text": " RICERCA INDUSTRIALE ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        },
+        {
+         "key": "cadal",
+         "type": "header",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "389cs",
+            "text": " SVILUPPO SPERIMENTALE ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        }
+       ],
+       "key": "ce3pb"
+      },
+      {
+       "cells": [
+        {
+         "key": "dcsv5",
+         "type": "data",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b82e1",
+            "text": " Grandi imprese ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        },
+        {
+         "key": "31fd8",
+         "type": "data",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "87058",
+            "text": " 50% ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        },
+        {
+         "key": "ftveb",
+         "type": "data",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1t13e",
+            "text": " 25% ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        }
+       ],
+       "key": "asa90"
+      },
+      {
+       "cells": [
+        {
+         "key": "bmbkv",
+         "type": "data",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b9cjq",
+            "text": " Medie imprese ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        },
+        {
+         "key": "e9nts",
+         "type": "data",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1q3u1",
+            "text": " 60% ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        },
+        {
+         "key": "89nmi",
+         "type": "data",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "362a8",
+            "text": " 35% ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        }
+       ],
+       "key": "aur34"
+      },
+      {
+       "cells": [
+        {
+         "key": "ber01",
+         "type": "data",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f70am",
+            "text": " Piccole imprese ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        },
+        {
+         "key": "4ukm",
+         "type": "data",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1cfha",
+            "text": " 70% ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        },
+        {
+         "key": "6nh3l",
+         "type": "data",
+         "value": {
+          "blocks": [
+           {
+            "data": {},
+            "depth": 0,
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dnfeh",
+            "text": " 45% ",
+            "type": "unstyled"
+           }
+          ],
+          "entityMap": {}
+         }
+        }
+       ],
+       "key": "ff1ui"
+      }
+     ],
+     "striped": false
+    }
+   },
+   "84a978c8-2b23-4e60-ada3-7381a1d13178": {
+    "@type": "slate",
+    "plaintext": " Bando e modulistica ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Bando e modulistica"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/avviso-per-la-concessione-di-contributi-a-favore-delle-imprese-per-progetti-di-ricerca-e-sviluppo-mediante-inserimento-di-nuovi-talenti-annualita-2027-2028/presentazione-domanda/bando-e-modulistica"
+        },
+        "type": "link"
+       },
+       {
+        "text": " "
+       }
+      ],
+      "styleName": "blockquote-card",
+      "type": "blockquote"
+     }
+    ]
+   },
+   "966d4fc4-923e-47fc-bfea-1facf0e961b4": {
+    "@type": "slate",
+    "plaintext": "Trattamento dati",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Trattamento dati"
+       }
+      ],
+      "type": "h3"
+     }
+    ]
+   },
+   "ac1cc2e8-dacb-4d17-99a1-35345da91111": {
+    "@type": "slate",
+    "plaintext": "Le domande possono essere presentate dalle ore  13 del 22 gennaio 2027 fino alle ore  16 del 22 marzo  2027   , eclusivamente online, tramite l’applicativo Sfinge 2020 ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Le domande possono essere presentate dalle"
+       },
+       {
+        "children": [
+         {
+          "text": " ore"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " "
+       },
+       {
+        "children": [
+         {
+          "text": "13"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del"
+       },
+       {
+        "children": [
+         {
+          "text": " 22 gennaio 2027 "
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": "fino alle "
+       },
+       {
+        "children": [
+         {
+          "text": "ore"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " "
+       },
+       {
+        "children": [
+         {
+          "text": "16"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del "
+       },
+       {
+        "children": [
+         {
+          "text": "22 marzo"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": " 2027"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": ""
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ", eclusivamente online, tramite l’applicativo "
+       },
+       {
+        "children": [
+         {
+          "text": "Sfinge 2020"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://fesr.regione.emilia-romagna.it/servizi/richiesta-di-finanziamenti-tramite-sfinge-2020"
+        },
+        "styleName": "with-external-link-icon with-external-link-icon",
+        "type": "link"
+       },
+       {
+        "text": ""
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "d460dce3-ae32-4e9a-9a78-eaa2fb7712f5": {
+    "@type": "slate",
+    "plaintext": "Sono ammissibili gli inserimenti di nuovi talenti altamente qualificati finalizzati a consolidare il legame strutturale tra sistema produttivo e sistema della ricerca regionale, attraverso la realizzazione di interventi di innovazione tecnologica e organizzativa. Le attività che dovranno essere previste sono la Ricerca Industriale e lo Sviluppo sperimentale.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Sono ammissibili gli inserimenti di nuovi talenti altamente qualificati finalizzati a consolidare il legame strutturale tra sistema produttivo e sistema della ricerca regionale, attraverso la realizzazione di interventi di innovazione tecnologica e organizzativa. Le attività che dovranno essere previste sono la Ricerca Industriale e lo Sviluppo sperimentale."
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "eb9d4867-dfe9-42c8-ab66-e7dd2d13e715": {
+    "@type": "slate",
+    "plaintext": "Possono presentare domanda di contributo singole imprese (piccole e medie imprese o grandi imprese) nella forma giuridica delle società di capitali nonché soggetti iscritti al Repertorio Economico Amministrativo (REA).",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Possono presentare domanda di contributo singole imprese (piccole e medie imprese o grandi imprese) nella forma giuridica delle società di capitali nonché soggetti iscritti al Repertorio Economico Amministrativo (REA)."
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "fa03f1b9-f43c-46fc-b545-8062ff4290b5": {
+    "@type": "slate",
+    "plaintext": "I dati dei beneficiari sono pubblicati in formato aperto ed elaborati ai fini della prevenzione di frodi e irregolarità   Obblighi di pubblicazione per i beneficiari di contributi ",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "I dati dei beneficiari sono pubblicati in "
+         },
+         {
+          "children": [
+           {
+            "text": "formato aperto"
+           }
+          ],
+          "data": {
+           "dataElement": null,
+           "url": "https://fesr.regione.emilia-romagna.it/progetti-attivita/progetti-finanziati/progetti-21-27/dati-in-formato-aperto"
+          },
+          "styleName": "with-external-link-icon with-external-link-icon",
+          "type": "link"
+         },
+         {
+          "text": " ed elaborati ai fini della "
+         },
+         {
+          "children": [
+           {
+            "text": "prevenzione di frodi e irregolarità"
+           }
+          ],
+          "data": {
+           "dataElement": null,
+           "url": "https://fesr.regione.emilia-romagna.it/programmi-e-strategie/por-fesr/gestione/organizzazione/arachne-valutazione-del-rischio-di-frode"
+          },
+          "styleName": "with-external-link-icon with-external-link-icon",
+          "type": "link"
+         },
+         {
+          "text": ""
+         }
+        ],
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "text": ""
+         },
+         {
+          "children": [
+           {
+            "text": "Obblighi di pubblicazione per i beneficiari di contributi"
+           }
+          ],
+          "data": {
+           "dataElement": null,
+           "url": "https://fesr.regione.emilia-romagna.it/opportunita/per-i-beneficiari/obblighi-pubblicazione-beneficiari"
+          },
+          "styleName": "with-external-link-icon with-external-link-icon",
+          "type": "link"
+         },
+         {
+          "text": ""
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "styleName": null,
+      "type": "ul"
+     }
+    ]
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "6b3fccfa-c592-42e2-bbdb-fa880ba1912e",
+    "725b319d-012d-420e-ae0e-44854a31aa1e",
+    "eb9d4867-dfe9-42c8-ab66-e7dd2d13e715",
+    "4f7b9552-7714-400f-812e-b0dd59a4f328",
+    "d460dce3-ae32-4e9a-9a78-eaa2fb7712f5",
+    "62bc3ac9-e2a0-474c-a121-60b69c9ff5ed",
+    "3c0151b5-b886-4cb2-9cae-be9eb5ddc091",
+    "75dd6bef-c561-481f-a99a-d35dfeb9e0cc",
+    "3cb9e9fe-388e-42b7-b984-8980e6dbd2b6",
+    "ac1cc2e8-dacb-4d17-99a1-35345da91111",
+    "84a978c8-2b23-4e60-ada3-7381a1d13178",
+    "966d4fc4-923e-47fc-bfea-1facf0e961b4",
+    "fa03f1b9-f43c-46fc-b545-8062ff4290b5"
+   ]
+  }
+ },
+ "text_extended": {
+  "blocks": {
+   "5d3a33e6-eacf-45eb-9e72-c9d1508d026f": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "5d3a33e6-eacf-45eb-9e72-c9d1508d026f"
+   ]
+  }
+ },
+ "tipologia_bando": {
+  "title": "Agevolazioni, finanziamenti, contributi",
+  "token": "Agevolazioni, finanziamenti, contributi"
+ },
+ "title": "Avviso per la concessione di contributi a favore delle imprese per progetti di ricerca e sviluppo mediante inserimento di nuovi talenti - Annualità 2027 - 2028",
+ "type_title": "Bando",
+ "ufficio_responsabile": [],
+ "update_note": null,
+ "version": "current",
+ "versioning_enabled": true,
+ "working_copy": null,
+ "working_copy_of": null
+}

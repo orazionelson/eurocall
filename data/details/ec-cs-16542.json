@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16542",
+ "description": "<p>The exact amount of financial support granted to each selected entity under the GRAIL Genesis Open Call is a fixed lump sum of up to €100,000 per project, distributed across three stages over a maximum of 8 months. The Genesis Open Call will select at least 10 projects. Beneficiaries must be individual entities — SMEs, startups, mid-caps, large companies, or Research and Technology Organisations — acting as data providers and/or data-collection-tool developers.</p>",
+ "conditions": "<p>Submission must be through the official GRAIL Open Call application platform.</p><p>The selection of Open Call proposals will be carried out in a six-step process:</p><ol><li>Eligibility Check</li><li>Pre-scoring (if needed)</li><li>Independent Evaluation</li><li>Consensus Meeting &amp; Pitching</li><li>Formal Check</li><li>Sub-Grant Agreement (SGA) signature</li></ol>",
+ "budget": {
+  "total": 1000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "GRAIL",
+  "name": "Generative Robotics & AI for EU Industrial Leadership",
+  "topic": "HORIZON-CL4-2025-03-DIGITAL-EMERGING-07"
+ },
+ "callTitle": "GRAIL Open Call — Genesis (1st Open Call)"
+}

@@ -1,0 +1,561 @@
+{
+ "@components": null,
+ "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-agli-investimenti-delle-comunita-energetiche-rinnovabili-2026",
+ "@type": "Bando",
+ "UID": "ab5744343e7c4ef088440a5fb1b8c41d",
+ "allow_discussion": false,
+ "apertura_bando": "2027-02-18T09:00:00",
+ "approfondimento": [],
+ "area_responsabile": [],
+ "bando_state": [
+  "scheduled",
+  "Programmato"
+ ],
+ "changeNote": "",
+ "chiusura_procedimento_bando": null,
+ "cig": null,
+ "contributors": [],
+ "created": "2026-12-16T09:07:20+00:00",
+ "creators": [],
+ "description": "Pr Fesr 2021-2027, priorità 2, azione 2.2.3 - Contributi per le Comunità energetiche rinnovabili",
+ "design_italia_meta_type": "Bando",
+ "destinatari": [
+  {
+   "title": "Comunità energetiche",
+   "token": "Comunit\\xe0 energetiche"
+  }
+ ],
+ "effective": "2026-12-16T09:44:52+00:00",
+ "ente_bando": null,
+ "exclude_from_nav": false,
+ "exclude_from_search": false,
+ "expires": null,
+ "finanziato": true,
+ "id": "sostegno-agli-investimenti-delle-comunita-energetiche-rinnovabili-2026",
+ "is_folderish": true,
+ "items": [
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-agli-investimenti-delle-comunita-energetiche-rinnovabili-2026/presentazione-domanda",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-16T10:44:52+01:00",
+   "Subject": [],
+   "UID": "41331115f98040f1a55a95857d0df2c2",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-16T09:44:52+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": true,
+   "id": "presentazione-domanda",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Presentazione domanda",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-agli-investimenti-delle-comunita-energetiche-rinnovabili-2026/esiti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-16T10:44:53+01:00",
+   "Subject": [],
+   "UID": "a193a4d07a8e48ff8679cd2b7b70ce29",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-16T09:44:53+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "esiti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Esiti",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-agli-investimenti-delle-comunita-energetiche-rinnovabili-2026/comunicazioni",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-16T10:44:54+01:00",
+   "Subject": [],
+   "UID": "26af5f0e0eed490988f4856d48259d36",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-16T09:44:54+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "comunicazioni",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Comunicazioni",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-agli-investimenti-delle-comunita-energetiche-rinnovabili-2026/documenti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2026-12-16T10:44:54+01:00",
+   "Subject": [],
+   "UID": "5e2a6d43b79f479ab5fd0cfdfe0e03d0",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2026-12-16T09:44:54+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "documenti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Documenti",
+   "type_title": "Cartella Approfondimento"
+  }
+ ],
+ "items_total": 4,
+ "language": {
+  "title": "Italiano (it)",
+  "token": "it"
+ },
+ "layout": "view",
+ "lock": null,
+ "materie": null,
+ "modified": "2026-12-16T09:44:52+00:00",
+ "next_item": {},
+ "opengraph_description": null,
+ "opengraph_image": null,
+ "opengraph_title": null,
+ "parent": {
+  "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026",
+  "@type": "Document",
+  "Date": "2026-03-17T16:27:33+01:00",
+  "Subject": [],
+  "UID": "7e57569f0474494583fc9e3ae9fca9fd",
+  "[elevated]": null,
+  "description": "",
+  "design_italia_meta_type": "Pagina",
+  "effective": "2026-03-17T15:27:33+00:00",
+  "enhanced_links_enabled": null,
+  "getObjSize": null,
+  "has_children": true,
+  "id": "2026",
+  "image_field": null,
+  "image_scales": {},
+  "mime_type": null,
+  "review_state": "published",
+  "title": "2026",
+  "type_title": "Pagina"
+ },
+ "preview_caption": null,
+ "preview_image": null,
+ "previous_item": {},
+ "relatedItems": [],
+ "review_state": "published",
+ "riferimenti": null,
+ "riferimenti_bando": {
+  "blocks": {
+   "58b86deb-ba45-42d8-a664-23a87fd47c1f": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "58b86deb-ba45-42d8-a664-23a87fd47c1f"
+   ]
+  }
+ },
+ "rights": "",
+ "scadenza_bando": "2027-03-17T12:00:00+00:00",
+ "scadenza_domande_bando": null,
+ "seo_canonical_url": null,
+ "seo_description": null,
+ "seo_noindex": null,
+ "seo_title": null,
+ "subjects": [
+  "Pr Fesr 2021-2027",
+  "Priorita 2",
+  "Bando",
+  "energia"
+ ],
+ "text": {
+  "blocks": {
+   "31e9af20-7bdf-47c0-8a8f-ebbd251f30f5": {
+    "@type": "slate",
+    "plaintext": "Interventi ammissibili",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Interventi ammissibili"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "350f552b-9c71-4ea5-a4de-7f10ea508eda": {
+    "@type": "slate",
+    "plaintext": "La domanda di contributo dovrà essere trasmessa alla Regione tramite applicativo web Sfinge 2020 , dalle ore 10.00 del 18 febbraio 2027 alle ore 13.00 del 17 marzo 2027 . \nL’applicativo web Sfinge 2020 sarà reso disponibile 2 giorni prima dell’apertura dei sopra indicati termini per la sola compilazione e validazione della domanda",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "La domanda di contributo dovrà essere trasmessa alla Regione tramite applicativo web "
+       },
+       {
+        "children": [
+         {
+          "text": "Sfinge 2020"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ", dalle ore "
+       },
+       {
+        "children": [
+         {
+          "text": "10.00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del "
+       },
+       {
+        "children": [
+         {
+          "text": "18 febbraio 2027"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " alle ore "
+       },
+       {
+        "children": [
+         {
+          "text": "13.00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del "
+       },
+       {
+        "children": [
+         {
+          "text": "17 marzo 2027"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ". \nL’applicativo web "
+       },
+       {
+        "children": [
+         {
+          "text": "Sfinge 2020"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://servizifederati.regione.emilia-romagna.it/fesr2020"
+        },
+        "styleName": "with-external-link-icon with-external-link-icon",
+        "type": "link"
+       },
+       {
+        "text": " sarà reso disponibile 2 giorni prima dell’apertura dei sopra indicati termini per la sola compilazione e validazione della domanda"
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "50da230c-80de-491d-a7c6-e77c12633bcf": {
+    "@type": "slate",
+    "plaintext": "Beneficiari",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Beneficiari"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "7ed790f0-0a09-428b-9d0f-feb695b248a4": {
+    "@type": "slate",
+    "plaintext": "Sono ammissibili a contributo gli interventi finalizzati alla fornitura e posa in opera di un impianto o unità di produzione (UP) di energia elettrica da fonti rinnovabili, eventualmente integrati con sistemi di accumulo, destinati a essere messi a servizio di una Comunità Energetica Rinnovabile (CER), costituita in conformità alla direttiva (UE) 2018/2001 e alla normativa nazionale di recepimento.\nSono altresì ammissibili gli interventi di potenziamento di impianti alimentati da fonti rinnovabili già entrati in esercizio, esclusivamente qualora il potenziamento sia realizzato mediante la realizzazione di una o più nuove sezioni d'impianto, funzionalmente autonome rispetto alle sezioni preesistenti e dotate della relativa apparecchiatura di misura, in modo che l'energia elettrica prodotta e immessa in rete dalla nuova sezione sia oggetto di separata misurazione, ai sensi del Testo Integrato sulla Misura Elettrica (TIME) dell'ARERA.\nGli impianti/UP devono essere di proprietà della CER oppure del membro della CER che presenta la domanda di contributo, nel rispetto delle condizioni previste dal bando",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Sono ammissibili a contributo gli interventi finalizzati alla fornitura e posa in opera di un impianto o unità di produzione (UP) di energia elettrica da fonti rinnovabili, eventualmente integrati con sistemi di accumulo, destinati a essere messi a servizio di una Comunità Energetica Rinnovabile (CER), costituita in conformità alla direttiva (UE) 2018/2001 e alla normativa nazionale di recepimento.\nSono altresì ammissibili gli interventi di potenziamento di impianti alimentati da fonti rinnovabili già entrati in esercizio, esclusivamente qualora il potenziamento sia realizzato mediante la realizzazione di una o più nuove sezioni d'impianto, funzionalmente autonome rispetto alle sezioni preesistenti e dotate della relativa apparecchiatura di misura, in modo che l'energia elettrica prodotta e immessa in rete dalla nuova sezione sia oggetto di separata misurazione, ai sensi del Testo Integrato sulla Misura Elettrica (TIME) dell'ARERA.\nGli impianti/UP devono essere di proprietà della CER oppure del membro della CER che presenta la domanda di contributo, nel rispetto delle condizioni previste dal bando\n"
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "91058829-85c6-42e7-ab9e-488ff43412e2": {
+    "@type": "slate",
+    "plaintext": " Bando e modulistica ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Bando e modulistica"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/sostegno-agli-investimenti-delle-comunita-energetiche-rinnovabili-2026/presentazione-domanda/bando-e-modulistica"
+        },
+        "type": "link"
+       },
+       {
+        "text": " "
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "9a13329f-86c1-4331-a386-482071419f6a": {
+    "@type": "slate",
+    "plaintext": "Presentazione domanda",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Presentazione domanda"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "b4da3e3f-a555-4607-ba44-1774ae40434c": {
+    "@type": "slate",
+    "plaintext": "Beneficiarie del contributo sono:\nle Comunità Energetiche Rinnovabili (CER), costituite in conformità con la Dir. 2018/2001/UE e con le norme nazionali di recepimento della stessa (D.Lgs. 199/2021, il DM 414/2023 e il DD 22/2024); \ni singoli membri delle Comunità Energetiche Rinnovabili di cui al precedente punto che al momento della domanda facciano parte di una CER già costituita ai sensi della normativa di cui al primo punto.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Beneficiarie del contributo sono:\nle "
+       },
+       {
+        "children": [
+         {
+          "text": "Comunità Energetiche Rinnovabili"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " (CER), costituite in conformità con la Dir. 2018/2001/UE e con le norme nazionali di recepimento della stessa (D.Lgs. 199/2021, il DM 414/2023 e il DD 22/2024); \ni "
+       },
+       {
+        "children": [
+         {
+          "text": "singoli membri delle Comunità Energetiche Rinnovabili"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " di cui al precedente punto che al momento della domanda facciano parte di una CER già costituita ai sensi della normativa di cui al primo punto."
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "b99bd2b1-fc8e-4ea9-ad7a-aa171da866f7": {
+    "@type": "slate",
+    "plaintext": "I dati dei beneficiari sono pubblicati in formato aperto ed elaborati ai fini della prevenzione di frodi e irregolarità . Obblighi di pubblicazione per i beneficiari di contributi ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "I dati dei beneficiari sono pubblicati in "
+       },
+       {
+        "children": [
+         {
+          "text": "formato aperto"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://fesr.regione.emilia-romagna.it/progetti-attivita/progetti-finanziati/progetti-21-27/dati-in-formato-aperto"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": " ed elaborati ai fini della "
+       },
+       {
+        "children": [
+         {
+          "text": "prevenzione di frodi e irregolarità"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://fesr.regione.emilia-romagna.it/programmi-e-strategie/2021-2027/gestione/organizzazione/arachne-valutazione-del-rischio-di-frode"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": ".\n"
+       },
+       {
+        "children": [
+         {
+          "text": "\nObblighi di pubblicazione per i beneficiari di contributi"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/per-i-beneficiari/obblighi-pubblicazione-beneficiari"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": ""
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "ba95973c-fd4e-46bd-9f80-421783d11658": {
+    "@type": "slate",
+    "plaintext": "Trattamento dei dati",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Trattamento dei dati"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "bc094e47-114c-4306-9ece-1117e946e46d": {
+    "@type": "slate",
+    "plaintext": "Con delibera di Giunta regionale n. 2169 del 14 dicembre 2026 la Regione Emilia-Romagna intende promuovere lo sviluppo di Comunità energetiche rinnovabili (CER), in coerenza con la Legge regionale 5/2022 , attraverso la concessione di contributi economici che contribuiscono a coprire i costi per l’installazione degli impianti di produzione e accumulo dell’energia a servizio delle comunità energetiche stesse e delle relative spese tecniche.\nOltre ai benefici ambientali che la nascita delle CER potrà apportare con l’incremento della produzione di energia da fonti rinnovabili, ci si aspetta che le Comunità possano generare benefici dal punto di vista economico e sociale, soprattutto attraverso il coinvolgimento di soggetti economicamente svantaggiati, al fine di combattere la povertà energetica.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Con "
+       },
+       {
+        "children": [
+         {
+          "text": "delibera di Giunta regionale n. 2169 del 14 dicembre 2026"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=GPG/2026/2299&ENTE=1"
+        },
+        "type": "link"
+       },
+       {
+        "text": " la Regione Emilia-Romagna intende promuovere lo sviluppo di Comunità energetiche rinnovabili (CER), in coerenza con la "
+       },
+       {
+        "children": [
+         {
+          "text": "Legge regionale 5/2022"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://demetra.regione.emilia-romagna.it/al/articolo?urn=er:assemblealegislativa:legge:2022;5"
+        },
+        "styleName": "with-external-link-icon with-external-link-icon",
+        "type": "link"
+       },
+       {
+        "text": ", attraverso la concessione di contributi economici che contribuiscono a coprire i costi per l’installazione degli impianti di produzione e accumulo dell’energia a servizio delle comunità energetiche stesse e delle relative spese tecniche.\nOltre ai benefici ambientali che la nascita delle CER potrà apportare con l’incremento della produzione di energia da fonti rinnovabili, ci si aspetta che le Comunità possano generare benefici dal punto di vista economico e sociale, soprattutto attraverso il coinvolgimento di soggetti economicamente svantaggiati, al fine di combattere la povertà energetica. "
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "bc094e47-114c-4306-9ece-1117e946e46d",
+    "50da230c-80de-491d-a7c6-e77c12633bcf",
+    "b4da3e3f-a555-4607-ba44-1774ae40434c",
+    "31e9af20-7bdf-47c0-8a8f-ebbd251f30f5",
+    "7ed790f0-0a09-428b-9d0f-feb695b248a4",
+    "9a13329f-86c1-4331-a386-482071419f6a",
+    "350f552b-9c71-4ea5-a4de-7f10ea508eda",
+    "91058829-85c6-42e7-ab9e-488ff43412e2",
+    "ba95973c-fd4e-46bd-9f80-421783d11658",
+    "b99bd2b1-fc8e-4ea9-ad7a-aa171da866f7"
+   ]
+  }
+ },
+ "text_extended": {
+  "blocks": {
+   "b13e11b4-107b-4865-b2af-04f24f37d088": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "b13e11b4-107b-4865-b2af-04f24f37d088"
+   ]
+  }
+ },
+ "tipologia_bando": {
+  "title": "Agevolazioni, finanziamenti, contributi",
+  "token": "Agevolazioni, finanziamenti, contributi"
+ },
+ "title": "Sostegno agli investimenti delle Comunità energetiche rinnovabili - 2026",
+ "type_title": "Bando",
+ "ufficio_responsabile": [],
+ "update_note": null,
+ "version": "current",
+ "versioning_enabled": true,
+ "working_copy": null,
+ "working_copy_of": null
+}

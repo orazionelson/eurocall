@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-17239",
+ "conditions": "<p>More information about the call and the application process is available <a href=\"https://www.eitfood.eu/open-calls/seedbed-venture-catalyst-call-for-startups\" rel=\"noopener noreferrer\" target=\"_blank\">here</a>. </p>",
+ "budget": {
+  "total": 480000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "EITFood BP26-28",
+  "name": "EIT Food Business Plan 2026-2028",
+  "topic": "HORIZON-EIT-2025-KIC-IBA-F"
+ },
+ "callTitle": "Seedbed Venture Catalyst Call for Startups"
+}

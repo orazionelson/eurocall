@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17261",
+ "description": "<p>Implementation of the PhotonQBoost Open Call (OC2-2026) under the FSTP scheme: call design and launch, applicant support (info days, helpdesk), eligibility and alignment checks, independent evaluation and ranking, legal validation, Sub-Grant Agreements, onboarding, monitoring of KPIs/milestones, lump-sum payments and reporting. Total FSTP budget €1,438,300 for Solutions, Pilots, Trainings and Services and Missions, with max. €50,000 per SME across all calls.</p>",
+ "conditions": "<p>Apply via the Sploro platform (<a href=\"https://cascadefunding.sploro.eu/apply/explore\" rel=\"noopener noreferrer\" target=\"_blank\">cascadefunding.sploro.eu</a>) with one form per grant type:</p><ol><li><strong><a href=\"https://cascadefunding.sploro.eu/apply/program/photonqboost-open-call-2-2026-for-solutions\" rel=\"noopener noreferrer\" target=\"_blank\">Solutions</a></strong></li><li><strong><a href=\"https://cascadefunding.sploro.eu/apply/program/photonqboost-open-call-2-2026-for-pilots\" rel=\"noopener noreferrer\" target=\"_blank\">Pilots</a></strong></li><li><strong><a href=\"https://cascadefunding.sploro.eu/apply/program/photonqboost-open-call-2-2026-for-missions-(lt)\" rel=\"noopener noreferrer\" target=\"_blank\">Mission to Lithuania</a></strong></li><li><strong><a href=\"https://cascadefunding.sploro.eu/apply/program/photonqboost-open-call-2-2026-for-missions-(fr)\" rel=\"noopener noreferrer\" target=\"_blank\">Mission to France</a></strong></li><li><strong><a href=\"https://cascadefunding.sploro.eu/apply/program/photonqboost-open-call-2-2026-for-trainings-and-services\" rel=\"noopener noreferrer\" target=\"_blank\">Trainings and Services</a></strong></li></ol><p>Deadline: 19 January 2027, 17:00 CET. </p><p>Steps: eligibility check, alignment check, evaluation by two independent evaluators (based on 3 criterions: excellence, impact and implementation), normalisation and ranking, legal validation. </p><p>Results: last week of February 2027.</p><p>Projects start: April 2027.</p><p>Helpdesk: [email omessa]. </p>",
+ "budget": {
+  "total": 1438300,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "PhotonQBoost",
+  "name": "Photonics and Quantum Technologies for Sustainable Industry",
+  "topic": "HORIZON-CL4-2024-RESILIENCE-01-41"
+ },
+ "callTitle": "PhotonQBoost Open Call 2-2026 for Solutions, Pilots, Missions, Trainings and Services"
+}

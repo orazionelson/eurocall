@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17481",
+ "description": "<p>Four 6-month projects are expected to be funded (Apr–Sep 2027), each addressing one topic:</p><ol><li>Adaptive mechanical actuation for diverse soil conditions</li><li>Augmented Reality (AR) interfaces for assistance</li><li>Robotic manipulation in precision agriculture</li><li>Lightweight modules for soft robotic platforms</li><li>Evaluating the influence of mobile robots on animal welfare</li></ol><p>Solutions must align with relevant AGROBOOST technical baselines for future interoperability. Each project will have a consortium mentor.</p>",
+ "conditions": "<p>Apply via the submission tool at <a href=\"https://agro-boost.eu/open-call/\" rel=\"noopener noreferrer\" target=\"_blank\">https://agro-boost.eu/open-call/</a> in English, using the Proposal Template, Declaration of Honour and SME Declaration (if applicable). Applicants can request an optional feasibility check: submit Sections A, B, C and G by 10 Dec 2026, 23:59 CET, feedback by 18 Dec 2026. Final deadline: 25 Jan 2027, 17:00 CET. After an eligibility check, at least 2 independent experts score each proposal against 9 criteria.</p>",
+ "budget": {
+  "total": 240000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "AGROBOOST",
+  "name": "Agricultural Ground-bReaking sOlutions based on roBotics and augmented reality for boOsting sOcial sustainability and competitivenesS while increasing the safeTy of workers",
+  "topic": "HORIZON-CL6-2024-GOVERNANCE-01-7"
+ },
+ "callTitle": "AGROBOOST Open Call 1 (AGROBOOST-OC1)"
+}

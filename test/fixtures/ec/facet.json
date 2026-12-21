@@ -1,0 +1,192 @@
+{
+ "apiVersion": "2.161",
+ "terms": "*",
+ "facets": [
+  {
+   "apiVersion": "2.161",
+   "name": "status",
+   "rawName": "status",
+   "database": "SEDIA",
+   "count": 2,
+   "values": [
+    {
+     "apiVersion": "2.161",
+     "rawValue": "31094502",
+     "value": "Open for submission",
+     "count": 8
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "31094501",
+     "value": "Forthcoming",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "apiVersion": "2.161",
+   "name": "frameworkProgramme",
+   "rawName": "frameworkProgramme",
+   "database": "SEDIA",
+   "count": 26,
+   "values": [
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43108390",
+     "value": "Horizon Europe (HORIZON)",
+     "count": 365
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43353764",
+     "value": "Erasmus  (ERASMUS )",
+     "count": 56
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43152860",
+     "value": "Digital Europe Programme (DIGITAL)",
+     "count": 43
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43251814",
+     "value": "Creative Europe Programme (CREA)",
+     "count": 23
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "111111",
+     "value": "EU External Action - Prospect (RELEX-PROSPECT)",
+     "count": 20
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43251589",
+     "value": "Citizens, Equality, Rights and Values programme (CERV)",
+     "count": 19
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43332642",
+     "value": "EU4Health Programme (EU4H)",
+     "count": 12
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43089234",
+     "value": "Innovation Fund (INNOVFUND)",
+     "count": 11
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "44181033",
+     "value": "European Defence Fund (EDF)",
+     "count": 9
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43298916",
+     "value": "Euratom Research and Training Programme (EURATOM)",
+     "count": 5
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43252476",
+     "value": "Single Market Programme (SMP)",
+     "count": 4
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "45532249",
+     "value": "EU Bodies and Agencies (EUBA)",
+     "count": 4
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43252386",
+     "value": "Justice Programme (JUST)",
+     "count": 3
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43254037",
+     "value": "European Solidarity Corps (ESC)",
+     "count": 3
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43252405",
+     "value": "Programme for the Environment and Climate Action (LIFE)",
+     "count": 2
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "44416173",
+     "value": "Interregional Innovation Investments Instrument (I3)",
+     "count": 2
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "44773066",
+     "value": "Just Transition Mechanism (JTM)",
+     "count": 2
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "52395851",
+     "value": "Call for expression of interest",
+     "count": 2
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "42810547",
+     "value": "EUROPE DIRECT (ED - 2014-2020)",
+     "count": 1
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43251882",
+     "value": "Support for information measures relating to the common agricultural policy (IMCAP)",
+     "count": 1
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43253952",
+     "value": "Humanitarian Aid (HUMA)",
+     "count": 1
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43298203",
+     "value": "Union Civil Protection Mechanism (UCPM)",
+     "count": 1
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43392145",
+     "value": "European Maritime, Fisheries and Aquaculture Fund (EMFAF)",
+     "count": 1
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "43637601",
+     "value": "Pilot Projects & Preparation Actions (PPPA)",
+     "count": 1
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "44773133",
+     "value": "Information Measures for the EU Cohesion policy (IMREG)",
+     "count": 1
+    },
+    {
+     "apiVersion": "2.161",
+     "rawValue": "45876777",
+     "value": "Neighbourhood, Development and International Cooperation Instrument – Global Europe (NDICI)",
+     "count": 1
+    }
+   ]
+  }
+ ]
+}

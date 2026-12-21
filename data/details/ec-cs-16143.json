@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16143",
+ "description": "<p>The Innovation Projects call supports <strong>high-impact, close-to-market innovations at TRL 7</strong>, enabling their progression towards <strong>TRL 9 and full market deployment</strong> in the <strong>Architecture, Audio-Visual Media and Fashion</strong> sectors. Projects should demonstrate a credible commercialisation pathway and contribute to EIT Culture &amp; Creativity objectives and KPIs, including market deployment and intellectual property generation.</p><p>Selected Stage 1 applicants receive a <strong>EUR 20,000 fixed lump sum</strong> during a six-week preparatory phase to develop a Business Development Plan covering areas such as market validation, IP and regulatory mapping and commercialisation strategy. Following Stage 2 evaluation, up to <strong>11 projects</strong> may receive up to <strong>EUR 900,000 each</strong> for an 18-month implementation phase focused on technical development to TRL 9, validation and pilot deployment, market entry, commercialisation, investment readiness and scaling. EIT Culture &amp; Creativity financial support may cover up to <strong>70% of the eligible project costs used to establish the project-based lump sum</strong>.</p>",
+ "conditions": "<p>Applications follow a <strong>two-stage process</strong>. Stage 1 applications must be submitted through the EIT Culture &amp; Creativity online submission platform by <strong>30 October 2026, 17:00 CET</strong>. Following admissibility and eligibility checks, eligible Stage 1 proposals are independently evaluated by <strong>two external experts</strong> against Excellence, Impact, Quality and efficiency of implementation, and EU dimension. Proposals must meet all individual thresholds and achieve at least <strong>23/30 points</strong>. Up to 30 selected applicants will be invited to Stage 2 and receive a EUR 20,000 fixed lump sum to prepare a Business Development Plan.</p><p>Stage 2 is open only to applicants selected following Stage 1. Full proposals must be submitted by <strong>15 March 2027, 17:00 CET</strong> and are evaluated by <strong>four independent external experts: two technical/thematic and two business/financial experts</strong>. Proposals must achieve all applicable thresholds and at least <strong>70/90 points</strong> to proceed to the internal portfolio selection, which includes a hearing and carries up to 40 additional points. Projects must obtain at least <strong>24/40 points</strong> in portfolio selection. Final ranking is based on the combined external quality evaluation and portfolio selection scores, subject to available budget.</p>",
+ "budget": {
+  "total": 10500000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "BP26-28 EITCC",
+  "name": "EITCC BP26-28",
+  "topic": "HORIZON-EIT-2025-KIC-IBA-CC"
+ },
+ "callTitle": "Open call for proposals Innovation projects"
+}

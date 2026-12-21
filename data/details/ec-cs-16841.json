@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-16841",
+ "conditions": "<p>Submission and evaluation procedures are detailed in the Call Announcement available on the FutureFoodS Partnership website and on the submission platform.</p><p>A two-step process will apply, with a mandatory submission of pre-proposals at the first step and submission of full proposals at the second step, via an Electronic Proposal Submission System (EPSS). The submission platform is available at <a href=\"https://futurefoods.ptj.de/\" rel=\"noopener noreferrer\" target=\"_blank\">https://futurefoods.ptj.de</a>.</p>",
+ "budget": {
+  "total": 44000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "FutureFoodS",
+  "name": "European partnership for a sustainable Future of Food Systems",
+  "topic": "HORIZON-CL6-2023-FARM2FORK-01-9"
+ },
+ "callTitle": "GETS - Getting Everyone Together for Sustainable food systems: empowered consumers, innovative sustainable products and trusted value chains"
+}

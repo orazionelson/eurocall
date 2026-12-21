@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-13327",
+ "description": "<p>This support package is meant to facilitate MSc students in fusion who want to go abroad for an internship, thereby stimulating quality of education through exchanges. The internship can take place at a fusion research centre or university involved in fusion research. This place is not limited to Europe. Students registered at universities that are a <a href=\"https://fusenet.eu/members\" rel=\"noopener noreferrer\" target=\"_blank\">FuseNet member</a> and/or are doing their internship at hosts that are a <a href=\"https://fusenet.eu/members\" rel=\"noopener noreferrer\" target=\"_blank\">FuseNet member</a>, and their home university is located in one of the <a href=\"https://euro-fusion.org/eurofusion/members/\" rel=\"noopener noreferrer\" target=\"_blank\">EUROfusion member states</a> can apply for financial support for their internship here.</p><p>The financial support consists of a fixed amount of travel support (depending on the travel distance) and accommodation/living support (depending on the internship duration). The application has to be submitted at least 2 weeks before and within 6 months of the start of the internship. Other sources of funding for the internship (scholarships or grants, compensation or salary from the host institute, funds from other EU support schemes, etc.) need to be specified. Funding can also be restricted in cases where funding has been received from FuseNet in the past (see the terms and conditions on the FuseNet webpage).</p>",
+ "conditions": "<p>The submission of applications is done via the dedicated FuseNet page. The submitted applications are evaluated by the FuseNet Executive Office. Decision to the student is communicated by email, within 2 weeks after complete submission of the application.</p><p>Only in case of doubt regarding eligibility, the FuseNet Executive Office consults the Academic Council of FuseNet (in written procedure). The decision of the Academic Council of FuseNet is final and binding and cannot be discussed or changed again.</p>",
+ "budget": {
+  "total": 100000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EUROfusion",
+  "name": "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium",
+  "topic": "EURATOM-2021-ADHOC-IBA"
+ },
+ "callTitle": "FuseNet Support of Master Students going on an internship abroad"
+}

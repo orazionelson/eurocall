@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-14943",
+ "conditions": "<p>Applications must be submitted only by additional EEN organisations (see Section 4.2) via the online form.</p><p>Application form: <a href=\"https://forms.cloud.microsoft/e/EADwjdMfSu\" rel=\"noopener noreferrer\" target=\"_blank\">EEN2EIC call 4bis - Application form</a></p><p>Applications must be submitted no later than 30 June 2027 at 17:00 CET (Brussels time). This Call is implemented on a rolling basis. Applications may be submitted at any time until 30 June 2027 at 17:00 CET (Brussels time), or until the available budget has been fully allocated. Eligible applications will be evaluated by the EEN2EIC Evaluation Committee, composed of representatives of the EEN2EIC consortium.</p>",
+ "budget": {
+  "total": 3671480,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EEN2EIC",
+  "name": "Support to EIC Accelerator by the Enterprise Europe Network",
+  "topic": "HORIZON-EIC-2021-EEN-01-01"
+ },
+ "callTitle": "Open Call 4bis for the selection of EEN organisations delivering Investment Readiness Services (IRS) and Follow-up Support – EEN2EIC"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16861",
+ "description": "<p>BIOECONOMY GIANTS will fund four 7-month pilots to scale up and pilot high-value bio-based products from secondary or underutilised agricultural, agri-food and forestry biomass. Proposed solutions must already be at TRL 6–8, with their current maturity justified and expected progress described. Projects must actively involve primary producers, strengthen cooperative business models and demonstrate circularity and market potential. Standalone bioenergy and biofuel projects are excluded.</p>",
+ "conditions": "<p>Applications must be submitted in English via <strong><a href=\"https://bioeconomygiants.com/open-call-2/\" rel=\"noopener noreferrer\" target=\"_blank\">https://bioeconomygiants.com/open-call-2/</a></strong>, including Part A (online), the impact pre-assessment (online) and Part B (PDF). Eligible proposals will be assessed by independent experts against five criteria: Concept, Implementation, Consortium Capacity, Scalability &amp; Replicability, and Climate Impact. Each criterion is scored 0–5, with a minimum threshold of 3/5 per criterion and 15/25 overall. The <strong>four highest-ranked proposals</strong> will be selected.</p>",
+ "budget": {
+  "total": 280000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "BIOECONOMY GIANTS",
+  "name": "FosterinG collaboratIon among primAry producers and beyoNd to promoTe Sustainable growth",
+  "topic": "HORIZON-JU-CBE-2024-CSA-01"
+ },
+ "callTitle": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)"
+}

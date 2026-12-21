@@ -1,0 +1,50 @@
+{
+ "id": "ec-EuropeAid_185824_DD_ACT_PH",
+ "budget": {
+  "total": 1800000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "185824",
+ "documents": [
+  {
+   "name": "Guidelines for grant applicants 2026 DHR CfP",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244887&lang=EN"
+  },
+  {
+   "name": "Concept Note - application form",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244888&lang=EN"
+  },
+  {
+   "name": "Full application form",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244889&lang=EN"
+  },
+  {
+   "name": "Budget proposal",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244890&lang=EN"
+  },
+  {
+   "name": "Logical framework",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244891&lang=EN"
+  },
+  {
+   "name": "PADOR Off-line Registration form",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244892&lang=EN"
+  },
+  {
+   "name": "Declaration on Honour on esclusion critera",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244893&lang=EN"
+  },
+  {
+   "name": "Self-evaluation questionaire on SEA-H",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244894&lang=EN"
+  },
+  {
+   "name": "Standard grant contract",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244896&lang=EN"
+  },
+  {
+   "name": "Information on tax regime",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244897&lang=EN"
+  }
+ ]
+}

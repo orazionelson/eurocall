@@ -1,0 +1,74 @@
+{
+ "id": "ec-EuropeAid_188333_DD_ACT_ET",
+ "budget": {
+  "total": 25280000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "188333",
+ "documents": [
+  {
+   "name": "Application form FA (restricted procedure)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253534&lang=EN"
+  },
+  {
+   "name": "Application form CN (restricted procedure)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253533&lang=EN"
+  },
+  {
+   "name": "Guidelines for grant applicants_ restricted (PROSPECT)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253532&lang=EN"
+  },
+  {
+   "name": "Annex B - Budget",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253350&lang=EN"
+  },
+  {
+   "name": "Annex C - Logical framework",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253353&lang=EN"
+  },
+  {
+   "name": "Annex D - Identification Form (public law bodies)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253357&lang=EN"
+  },
+  {
+   "name": "Annex D - Identification Form (private or public with legal form)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253354&lang=EN"
+  },
+  {
+   "name": "Annex D - Identification Form (natural person)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253352&lang=EN"
+  },
+  {
+   "name": "Annex F - PADOR offline registration form",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253351&lang=EN"
+  },
+  {
+   "name": "Annex G - Standard grant contract",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253355&lang=EN"
+  },
+  {
+   "name": "Annex H - Declaration of honour on exclusion and selection criteria",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253348&lang=EN"
+  },
+  {
+   "name": "Annex K - Clarifications on financing not linked to costs",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253347&lang=EN"
+  },
+  {
+   "name": "Annex J - Information on the tax regime applicable to grant contracts",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253356&lang=EN"
+  },
+  {
+   "name": "Appendix - Derogations international organisations",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253349&lang=EN"
+  },
+  {
+   "name": "Annex L - Self-evaluation questionnaire on SEA-H",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253346&lang=EN"
+  },
+  {
+   "name": "e-Calls PADOR privacy statement",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2253358&lang=EN"
+  }
+ ]
+}

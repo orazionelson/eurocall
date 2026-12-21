@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-16721",
+ "conditions": "<p>The &quot;Elérhető&quot; program to provide low-threshold tenders for organizations, that is easily accessible, having a faster evaluation period, and giving solution to urgent issues and needs also. </p><p>The call will be closed temporarily when reaching the half of the total budget before 01/10/2027 and will be re-openned on that date with the second half of the total budget. The projects can last maximum 8 months.</p><p>An organization may submit one application per year/per round.. </p><p>Grant amount: EUR 2 000 - 5 300</p>",
+ "budget": {
+  "total": 265000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "CLD",
+  "name": "Communities for Local Democracy",
+  "topic": "CERV-2024-CITIZENS-VALUES"
+ },
+ "callTitle": "Low threshold - Elérhető"
+}

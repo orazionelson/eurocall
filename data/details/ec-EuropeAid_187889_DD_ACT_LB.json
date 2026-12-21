@@ -1,0 +1,22 @@
+{
+ "id": "ec-EuropeAid_187889_DD_ACT_LB",
+ "budget": {
+  "total": 1500000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "187889",
+ "documents": [
+  {
+   "name": "Annex C9",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2250009&lang=EN"
+  },
+  {
+   "name": "Twinning fiche",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2250008&lang=EN"
+  },
+  {
+   "name": "Integrated Maritime strategy - English translation",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2233796&lang=EN"
+  }
+ ]
+}

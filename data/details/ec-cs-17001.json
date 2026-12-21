@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17001",
+ "description": "<p>This is a in-person training that will take place at Grenoble INP (G-INP), France, and include visits to its research laboratories and key industrial partners: CEA Grenoble, STMicroelectronics, and the European Synchrotron Radiation Facility (ESRF). Grant recipients will also receive specialised training in electronics sustainability and meet G-INP students to foster connections and future mobility opportunities.</p><p>This mobility activity is tentatively scheduled for the first week of February 2027.</p>",
+ "conditions": "<p>Applicants must be enrolled in master's degree programmes in the field of electronics offered by the ETSETB (telecommunications school) at UPC.</p><p>Applications must be submitted through the <a href=\"https://seuelectronica.upc.edu/en\" rel=\"noopener noreferrer\" target=\"_blank\">UPC e-Office</a>.</p><p>The selection committee will evaluate applications according to the following criteria:</p><ol><li>(10p) Academic performance</li><li>(10p) Percentage of credits passed within the field of electronics</li><li>(2p) Positive gender discrimination</li><li>(2p) Situation of vulnerability</li></ol><p>Results will be published on the <a href=\"https://www.tugraz.at/projekte/greenchips-edu/student-opportunities/overview-student-opportunities/scholarship-offers/upc-scholarship-for-mobility\" rel=\"noopener noreferrer\" target=\"_blank\">Greenchips-EDU webpage</a>.</p>",
+ "budget": {
+  "total": 20000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "GreenChips-EDU",
+  "name": "Building a Digitally-Supported Education Ecosystem for Next Generation Microelectronics Experts in Sustainable Chips and Applications for a Green and Circular Economy",
+  "topic": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU"
+ },
+ "callTitle": "UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-14704",
+ "description": "<p>Funding research and innovation projects across the raw materials value chain, including primary and secondary supply, design and production, circularity, and value-chain analysis. Projects should contribute to sustainable raw material supply, efficient use, circular economy practices, and reduced social and environmental impacts.</p>",
+ "conditions": "<p>Two-stage transnational call. Pre-proposals must be submitted by the date indicated as “call deadline” and undergo central and national/regional eligibility checks. Pre-proposals which meet eligibility requirements are evaluated centrally by a panel of independent international experts. Shortlisted consortia are invited to submit full proposals by the date indicated as “call deadline 2” (invitation only), which are again checked for eligibility and evaluated by independent international experts. Proposals may be subject to review by an independent ethics advisory board, whose assessment can lead to a veto on funding ethically non‑compliant projects. Final funding decisions are taken by the participating national/regional funders according to their own procedures.</p>",
+ "budget": {
+  "total": 41000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "RAMP",
+  "name": "Raw Materials Partnership for the Green and Digital Transition",
+  "topic": "HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-64"
+ },
+ "callTitle": "RAMP Joint Transnational Call 2026"
+}

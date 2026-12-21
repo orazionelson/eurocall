@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16621",
+ "description": "<p>The Skills4Deca scholarship supports completion of three e-courses (3 ECTS) on building energy simulation, insulated envelopes and residential renovation, plus full participation in a three-day hackathon. Up to 40 recipients may receive EUR 2,000 gross each: EUR 1,000 after completing at least 25% of the e-course workload and EUR 1,000 after completing all required activities. Payments are subject to verified results and the scholarship agreement.</p>",
+ "conditions": "<p>Information is published on www.skills4deca.eu and on <a href=\"http://www.rtu.lv/\" rel=\"noopener noreferrer\" target=\"_blank\">www.rtu.lv</a>. For EU/DEP eligible-country students. Applicants can apply by submitting an application electronically in Latvian or English. Applicants must score at least 11/15 and meet the minimum scores for each criterion.</p><p>For questions, the main contact is Guna Bebre ([email omessa])</p><p>The Scholarship Award Committee will make a decision within 10 working days after the application deadline.</p>",
+ "budget": {
+  "total": 80000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "Skills4Deca",
+  "name": "Housing Decarbonisation Skills for Climate, Health and Jobs",
+  "topic": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU"
+ },
+ "callTitle": "Skills4Deca – RTU 1st Scholarship Call"
+}

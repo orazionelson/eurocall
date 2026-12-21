@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eurocall · call di finanziamento europee e regionali</title>
+<meta name="description" content="Call di finanziamento aperte e in arrivo, europee e della Regione Emilia-Romagna, ordinate per scadenza.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b5d52" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101615" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5d52'/%3E%3Cpath d='M9 10h14M9 16h10M9 22h14' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-latin.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(fonts/space-grotesk-latin.woff2) format('woff2')}
+:root{
+  --bg:#f6f5f0;--card:#ffffff;--soft:#eeece4;--ink:#1b2220;--muted:#4f5a56;--line:#d6d2c6;--edge:#8a8f87;
+  --brand:#0b5d52;--brand-ink:#ffffff;--link:#0a5a4f;--focus:#c2410c;
+  --open-bg:#d8efe3;--open-ink:#0b4a33;--soon-bg:#fbecc8;--soon-ink:#5e3c00;--new-bg:#e6e0fb;--new-ink:#3a2785;
+  --warn-bg:#fff1c7;--warn-ink:#4f3a00;--warn-line:#d9b13b;--err-bg:#fde3e1;--err-ink:#7f1a12;--err-line:#e0928a;
+  --star:#9a5b00;--shadow:0 1px 2px rgba(20,30,25,.08),0 2px 8px rgba(20,30,25,.05);
+  color-scheme:light;
+}
+:root[data-theme=dark]{
+  --bg:#101615;--card:#18201e;--soft:#212b28;--ink:#e7ece9;--muted:#a9b4af;--line:#2e3936;--edge:#6d7a75;
+  --brand:#5fc4b2;--brand-ink:#06211c;--link:#7fd6c5;--focus:#ffb070;
+  --open-bg:#153a2d;--open-ink:#a6e8c9;--soon-bg:#3d2f0d;--soon-ink:#f5d58a;--new-bg:#2c2658;--new-ink:#d3cbff;
+  --warn-bg:#382d0b;--warn-ink:#f6dd8f;--warn-line:#8a6d1c;--err-bg:#431a1a;--err-ink:#ffbab4;--err-line:#8f3c37;
+  --star:#f5c046;--shadow:none;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Inter,system-ui,-apple-system,'Segoe UI',sans-serif}
+h1,h2,h3,.brand{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.2}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+[tabindex="-1"]:focus{outline:none}
+::placeholder{color:var(--muted);opacity:1}
+.skip{position:absolute;left:-9999px;top:8px;z-index:20;background:var(--card);color:var(--ink);padding:10px 14px;border-radius:8px}
+.skip:focus{left:8px}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+header.top{background:var(--brand);color:var(--brand-ink)}
+header.top .wrap{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
+.brand{font-size:22px;font-weight:700;letter-spacing:-.01em;margin:0}
+.tagline{font-size:13px;margin:0;opacity:.95}
+.top .grow{flex:1;min-width:0}
+.iconbtn{display:inline-grid;place-items:center;min-width:44px;min-height:44px;border-radius:10px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font:600 14px Inter,sans-serif;padding:0 10px}
+.updated{font-size:13px;color:var(--muted);margin:10px 0 0}
+.banner{border:1px solid;border-radius:10px;padding:10px 12px;margin:10px 0 0;font-size:14px}
+.banner.warn{background:var(--warn-bg);color:var(--warn-ink);border-color:var(--warn-line)}
+.banner.err{background:var(--err-bg);color:var(--err-ink);border-color:var(--err-line)}
+.banner.note{background:var(--soft);color:var(--ink);border-color:var(--line)}
+.banner a{color:inherit}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tab{flex:1 0 auto;min-height:48px;padding:0 12px;border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);font:600 15px Inter,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--brand)}
+.tab .n{font-weight:500;font-size:13px}
+main{padding-bottom:40px}
+[hidden]{display:none!important}
+.panel h2{font-size:21px;margin:18px 0 8px}
+.lead{color:var(--muted);margin:4px 0 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--edge);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.btn.quiet{border-color:transparent;background:transparent;color:var(--link);text-decoration:underline;padding:0 6px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+label{font-weight:600;font-size:14px}
+input[type=search],input[type=text],select{font:inherit;font-size:16px;color:inherit;background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:9px 12px;min-height:44px;width:100%}
+.field{display:grid;gap:4px}
+.toolbar{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:14px}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.filters .wide{grid-column:1/-1}
+.check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:500;cursor:pointer}
+.check input{width:22px;height:22px;margin:0;accent-color:var(--brand);flex:none}
+.summary{font-size:14px;color:var(--muted);margin:12px 0 6px}
+ol.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 56px 12px 14px;box-shadow:var(--shadow)}
+.card:hover{border-color:var(--edge)}
+.card h3{font-size:17px;margin:6px 0 2px;font-weight:600}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a::after{content:'';position:absolute;inset:0;border-radius:12px}
+.card h3 a:focus-visible{outline:none}
+.card:has(h3 a:focus-visible){outline:3px solid var(--focus);outline-offset:2px}
+.card h3 a:hover{text-decoration:underline}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--muted)}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;letter-spacing:.01em}
+.chip.open{background:var(--open-bg);color:var(--open-ink)}
+.chip.forthcoming{background:var(--soon-bg);color:var(--soon-ink)}
+.chip.new{background:var(--new-bg);color:var(--new-ink)}
+.chip.plain{background:var(--soft);color:var(--ink);font-weight:600}
+.code{font-size:13px;color:var(--muted);margin:0;overflow-wrap:anywhere}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:8px 0 0;font-size:14px}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0;overflow-wrap:anywhere}
+.due{font-weight:700}
+.soon{color:var(--err-ink);font-weight:700}
+.fav{position:absolute;top:6px;right:6px;z-index:2;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);cursor:pointer;display:grid;place-items:center}
+.fav svg{width:24px;height:24px}
+.fav[aria-pressed=true]{color:var(--star)}
+.fav:hover{background:var(--soft)}
+.empty{padding:20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 12px 12px;margin:0 0 14px;background:var(--card)}
+legend{font-weight:700;padding:0 6px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 12px}
+.hint{font-size:13px;color:var(--muted);margin:4px 0 0}
+.detail h2{font-size:22px;margin:10px 0 4px}
+.detail .facts{font-size:15px;gap:6px 14px;margin:14px 0}
+.detail .actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose{overflow-wrap:anywhere}
+.prose h4{font-size:16px;margin:16px 0 6px}
+.prose h5{font-size:15px;margin:12px 0 4px}
+.prose table{border-collapse:collapse;display:block;overflow-x:auto}
+.prose td,.prose th{border:1px solid var(--line);padding:4px 6px;vertical-align:top}
+details.block{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:10px 0;padding:0 12px}
+details.block>summary{min-height:48px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+details.block[open]>summary{border-bottom:1px solid var(--line)}
+.dl-list{margin:0;padding-left:18px}
+.past{color:var(--muted);text-decoration:line-through}
+.status-msg{min-height:1.5em;font-size:14px;color:var(--muted)}
+footer.foot{border-top:1px solid var(--line);margin-top:24px;padding:14px 0 30px;font-size:13px;color:var(--muted)}
+.welcome{margin-top:6px}
+.welcome .row{margin-top:14px}
+.sources li{margin-bottom:8px}
+@media (min-width:640px){.card h3{font-size:18px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="top">
+  <div class="wrap">
+    <div class="grow">
+      <p class="brand">eurocall</p>
+      <p class="tagline">Call di finanziamento europee e regionali, per scadenza</p>
+    </div>
+    <button class="iconbtn" id="theme-btn" type="button" aria-pressed="false" aria-label="Tema scuro">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 14.5A8.5 8.5 0 0 1 9.5 3a8.5 8.5 0 1 0 11.5 11.5Z"/></svg>
+    </button>
+  </div>
+</header>
+<nav class="tabs" aria-label="Sezioni">
+  <div class="wrap" role="tablist">
+    <button class="tab" role="tab" id="tab-call" aria-controls="p-call" aria-selected="true" data-tab="call">Call</button>
+    <button class="tab" role="tab" id="tab-preferiti" aria-controls="p-preferiti" aria-selected="false" tabindex="-1" data-tab="preferiti">Preferiti <span class="n" id="fav-n"></span></button>
+    <button class="tab" role="tab" id="tab-preferenze" aria-controls="p-preferenze" aria-selected="false" tabindex="-1" data-tab="preferenze">Preferenze</button>
+    <button class="tab" role="tab" id="tab-info" aria-controls="p-info" aria-selected="false" tabindex="-1" data-tab="info">Informazioni</button>
+  </div>
+</nav>
+<main id="main" class="wrap" tabindex="-1">
+  <p class="updated" id="updated">Caricamento dei dati…</p>
+  <div id="banners"></div>
+
+  <section class="panel welcome" id="p-benvenuto" hidden aria-labelledby="h-benvenuto">
+    <h1 id="h-benvenuto" tabindex="-1" style="font-size:24px;margin:16px 0 4px">Benvenuto</h1>
+    <p class="lead">Scegli i programmi che ti interessano e, se vuoi, alcune parole chiave. Dalla prossima apertura vedrai subito le call corrispondenti, dalla scadenza più vicina. Puoi cambiare tutto in Preferenze.</p>
+    <form id="welcome-form">
+      <fieldset><legend>Programmi</legend><div class="grid2" id="w-progs"></div></fieldset>
+      <div class="field">
+        <label for="w-kw">Parole chiave (facoltative, separate da virgole)</label>
+        <input type="text" id="w-kw" autocomplete="off" placeholder="es. energy, heritage, giovani">
+        <p class="hint">Si cercano nel titolo, nel codice e nelle parole chiave della call. I testi europei sono in inglese.</p>
+      </div>
+      <div class="row">
+        <button class="btn primary" type="submit">Mostra le call</button>
+        <button class="btn" type="button" id="w-skip">Salta</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="panel" id="p-call" role="tabpanel" aria-labelledby="tab-call">
+    <p class="banner note" id="notice">L'elenco non è completo: alcune call sono pubblicate solo sui siti dei singoli programmi. Fa fede la pagina ufficiale di ogni call. <a href="#info">Fonti e avvertenze</a></p>
+    <div class="toolbar">
+      <div class="field"><label for="q" class="vh" style="position:absolute;left:-9999px">Cerca</label>
+        <input type="search" id="q" placeholder="Cerca per titolo, codice o tema" autocomplete="off" enterkeyhint="search"></div>
+      <button class="btn" id="filters-btn" type="button" aria-expanded="false" aria-controls="filters">Filtri</button>
+    </div>
+    <div class="filters" id="filters" hidden>
+      <div class="field"><label for="f-prog">Programma</label><select id="f-prog"></select></div>
+      <div class="field"><label for="f-status">Stato</label><select id="f-status">
+        <option value="all">Aperte e in arrivo</option><option value="open">Aperte</option><option value="forthcoming">In arrivo</option></select></div>
+      <div class="field"><label for="f-kind">Tipo</label><select id="f-kind">
+        <option value="all">Tutti i tipi</option><option value="call">Call</option><option value="cascade">Finanziamento a cascata</option><option value="interest">Manifestazione d'interesse</option></select></div>
+      <div class="field"><label for="f-src">Fonte</label><select id="f-src"></select></div>
+      <div class="field"><label for="f-month">Mese di scadenza</label><select id="f-month"></select></div>
+      <label class="check wide" id="f-kw-wrap"><input type="checkbox" id="f-kw"> <span>Solo con le mie parole chiave <span id="f-kw-list" class="hint"></span></span></label>
+      <div class="wide row"><button class="btn" type="button" id="f-reset">Azzera i filtri</button></div>
+    </div>
+    <p class="summary" id="summary" aria-live="polite"></p>
+    <ol class="list" id="list"></ol>
+    <section id="nodl" hidden aria-labelledby="h-nodl">
+      <h2 id="h-nodl">Senza scadenza</h2>
+      <p class="lead">Bandi aperti senza una data di chiusura, ad esempio a sportello fino a esaurimento dei fondi.</p>
+      <ol class="list" id="nodl-list"></ol>
+    </section>
+  </section>
+
+  <section class="panel detail" id="p-dettaglio" hidden aria-live="polite"></section>
+
+  <section class="panel" id="p-preferiti" role="tabpanel" aria-labelledby="tab-preferiti" hidden>
+    <h2>Preferiti</h2>
+    <p class="lead">Salvati solo su questo dispositivo.</p>
+    <ol class="list" id="fav-list"></ol>
+  </section>
+
+  <section class="panel" id="p-preferenze" role="tabpanel" aria-labelledby="tab-preferenze" hidden>
+    <h2>Preferenze</h2>
+    <p class="lead">L'elenco si apre filtrato su questi programmi e parole chiave. Le preferenze restano su questo dispositivo.</p>
+    <fieldset><legend>Programmi</legend><div class="grid2" id="s-progs"></div>
+      <p class="hint">Nessun programma scelto: si vedono tutti.</p></fieldset>
+    <div class="field" style="margin-bottom:14px">
+      <label for="s-kw">Parole chiave, separate da virgole</label>
+      <input type="text" id="s-kw" autocomplete="off">
+    </div>
+    <fieldset><legend>Tema</legend>
+      <label class="check"><input type="radio" name="theme" value="auto"> Come il sistema</label>
+      <label class="check"><input type="radio" name="theme" value="light"> Chiaro</label>
+      <label class="check"><input type="radio" name="theme" value="dark"> Scuro</label>
+    </fieldset>
+    <div class="row">
+      <button class="btn primary" type="button" id="s-save">Salva e mostra le call</button>
+      <button class="btn" type="button" id="s-clear">Cancella i dati salvati</button>
+    </div>
+    <p class="status-msg" id="s-msg" role="status"></p>
+  </section>
+
+  <section class="panel" id="p-info" role="tabpanel" aria-labelledby="tab-info" hidden>
+    <h2>Informazioni</h2>
+    <p><strong>L'elenco non è completo.</strong> Alcune call sono pubblicate solo sui siti dei singoli programmi o delle agenzie nazionali e non compaiono qui. Per condizioni, scadenze e documenti fa fede la pagina ufficiale indicata su ogni scheda.</p>
+    <p>I titoli e i testi delle call europee sono nella versione originale in inglese; l'interfaccia è in italiano. Le scadenze sono indicate nell'ora di Bruxelles, che coincide con quella italiana; se la fonte non riporta l'ora, compare solo la data.</p>
+    <h3>Fonti</h3>
+    <ul class="sources" id="sources"></ul>
+    <h3>Il progetto</h3>
+    <p>eurocall è un progetto indipendente, non affiliato alla Commissione europea né alla Regione Emilia-Romagna. I dati sono letti una volta al giorno dalle fonti pubbliche e pubblicati così come sono, salvo la riduzione dei testi a una formattazione semplice; non sono conservati nomi, email o telefoni dei referenti.</p>
+    <p>La pagina non usa account, cookie né strumenti di tracciamento e non contatta servizi esterni: preferenze, preferiti e data dell'ultima visita restano nel browser di questo dispositivo.</p>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">Progetto indipendente, non affiliato alla Commissione europea né alla Regione Emilia-Romagna. Fa fede la pagina ufficiale di ogni call.</div></footer>
+
+<script id="core">
+// Funzioni pure, senza DOM: usate dalla pagina e dalle prove unitarie (globalThis.EUROCALL).
+(() => {
+  const TZ = 'Europe/Brussels';
+  const parts = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' });
+  /** scarto in minuti di Bruxelles rispetto a UTC nell'istante ms */
+  function offset(ms) {
+    const p = Object.fromEntries(parts.formatToParts(ms).map(x => [x.type, x.value]));
+    const local = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute);
+    return Math.round((local - Math.floor(ms / 60000) * 60000) / 60000);
+  }
+  /** data di Bruxelles (AAAA-MM-GG) dell'istante ms */
+  const dayOf = ms => new Date(ms + offset(ms) * 60000).toISOString().slice(0, 10);
+  /** fine dell'intervallo di una scadenza: l'ora indicata, oppure la mezzanotte di Bruxelles successiva */
+  function deadlineEnd(d) {
+    if (d.length > 10) return Date.parse(d);
+    const next = Date.parse(d + 'T00:00:00Z') + 864e5;
+    return next - offset(next - 72e5) * 60000;
+  }
+  const future = (c, now) => (c.deadlines || []).filter(d => deadlineEnd(d) > now);
+  const nextDeadline = (c, now) => future(c, now)[0] || null;
+  const isExpired = (c, now) => (c.deadlines || []).length > 0 && !future(c, now).length;
+  /** giorni di calendario fra oggi e la scadenza, a Bruxelles */
+  const daysLeft = (d, now) => Math.round((Date.parse(d.slice(0, 10)) - Date.parse(dayOf(now))) / 864e5);
+  const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
+  const MES = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];
+  function fmtDate(d, long) {
+    if (!d) return '';
+    const [y, m, g] = d.slice(0, 10).split('-').map(Number);
+    return `${g} ${(long ? MESI : MES)[m - 1]} ${y}`;
+  }
+  /** "17 mar 2027, ore 17:00" oppure solo la data */
+  const fmtDeadline = (d, long) => fmtDate(d, long) + (d && d.length > 10 ? `, ore ${d.slice(11, 16)}` : '');
+  function fmtStamp(iso) {
+    const ms = Date.parse(iso);
+    if (Number.isNaN(ms)) return '';
+    const l = new Date(ms + offset(ms) * 60000).toISOString();
+    return `${fmtDate(l)}, ${l.slice(11, 16)}`;
+  }
+  function inDays(d, now) {
+    const n = daysLeft(d, now);
+    return n <= 0 ? 'scade oggi' : n === 1 ? 'scade domani' : `tra ${n} giorni`;
+  }
+  const monthKey = d => (d ? d.slice(0, 7) : null);
+  const monthLabel = k => `${MESI[+k.slice(5, 7) - 1]} ${k.slice(0, 4)}`;
+  const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const haystack = c => norm([c.title, c.code, c.kw, c.pl, c.action, c.project].filter(Boolean).join(' '));
+  const kwList = s => [...new Set(String(s || '').split(',').map(x => norm(x).trim()).filter(Boolean))];
+  const matchesKw = (c, kws) => !kws.length || kws.some(k => haystack(c).includes(k));
+  const KIND = { call: 'Call', cascade: 'Finanziamento a cascata', interest: "Manifestazione d'interesse" };
+  const STATUS = { open: 'Aperta', forthcoming: 'In arrivo' };
+  const PROGRAMS = [
+    ['HORIZON', 'Horizon Europe'], ['NEB', 'Nuovo Bauhaus europeo'], ['DIGITAL', 'Europa digitale'], ['LIFE', 'LIFE'],
+    ['ERASMUS', 'Erasmus+'], ['CREA', 'Europa creativa'], ['CERV', 'CERV (cittadini, uguaglianza, diritti e valori)'],
+    ['EU4H', 'EU4Health'], ['INNOVFUND', 'Innovation Fund'], ['SMP', 'Mercato unico (SMP)'], ['CEF', "Meccanismo per collegare l'Europa (CEF)"],
+    ['EDF', 'Fondo europeo per la difesa (EDF)'], ['EURATOM', 'Euratom'], ['ESC', 'Corpo europeo di solidarietà'],
+    ['ALTRI', 'Altri programmi UE'], ['FESR-ER', 'PR FESR Emilia-Romagna'], ['RER', 'Regione Emilia-Romagna'],
+  ];
+  const progLabel = code => (PROGRAMS.find(p => p[0] === code) || [code, code])[1];
+
+  /**
+   * Filtra e ordina. state: { prog: 'mine'|'all'|codice, status, kind, src, month, kwOnly, q }; prefs: { programs, keywords }.
+   * Restituisce { list, nodl, expired }: le call con scadenza, quelle senza scadenza e quante sono scadute.
+   */
+  function select(calls, state, prefs, now) {
+    const kws = kwList((prefs.keywords || []).join(','));
+    const words = norm(state.q).split(/\s+/).filter(Boolean);
+    const out = [], nodl = [];
+    let expired = 0;
+    for (const c of calls) {
+      if (isExpired(c, now)) { expired++; continue }
+      if (state.prog === 'mine' && (prefs.programs || []).length && !c.progs.some(p => prefs.programs.includes(p))) continue;
+      if (state.prog && !['mine', 'all'].includes(state.prog) && !c.progs.includes(state.prog)) continue;
+      if (state.status && state.status !== 'all' && c.status !== state.status) continue;
+      if (state.kind && state.kind !== 'all' && c.kind !== state.kind) continue;
+      if (state.src && state.src !== 'all' && c.src !== state.src) continue;
+      if (state.kwOnly && !matchesKw(c, kws)) continue;
+      if (words.length) { const h = haystack(c); if (!words.every(w => h.includes(w))) continue }
+      const next = nextDeadline(c, now);
+      if (state.month && state.month !== 'all' && monthKey(next) !== state.month) continue;
+      (next ? out : nodl).push(c);
+    }
+    const key = c => deadlineEnd(nextDeadline(c, now));
+    out.sort((a, b) => key(a) - key(b) || a.title.localeCompare(b.title));
+    nodl.sort((a, b) => a.title.localeCompare(b.title));
+    return { list: out, nodl, expired };
+  }
+  const isNew = (c, prevVisit) => !!prevVisit && Date.parse(c.seen) > Date.parse(prevVisit);
+  const isStale = (generated, now) => now - Date.parse(generated) > 3 * 864e5;
+
+  // file .ics per il calendario: un evento per ogni scadenza futura
+  const icsEsc = s => String(s || '').replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+  const icsUtc = ms => new Date(ms).toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+  function fold(line) {
+    const out = [];
+    let cur = '', bytes = 0;
+    for (const ch of line) {
+      const b = new TextEncoder().encode(ch).length;
+      if (bytes + b > (out.length ? 74 : 75)) { out.push(cur); cur = ''; bytes = 0 }
+      cur += ch; bytes += b;
+    }
+    out.push(cur);
+    return out.join('\r\n ');
+  }
+  function ics(c, now) {
+    const ev = future(c, now).map((d, i, a) => {
+      const when = d.length > 10
+        ? [`DTSTART:${icsUtc(Date.parse(d))}`, `DTEND:${icsUtc(Date.parse(d) + 30 * 60000)}`]
+        : [`DTSTART;VALUE=DATE:${d.replace(/-/g, '')}`, `DTEND;VALUE=DATE:${new Date(Date.parse(d) + 864e5).toISOString().slice(0, 10).replace(/-/g, '')}`];
+      const note = [c.code, c.pl, d.length > 10 ? `Scadenza alle ${d.slice(11, 16)}, ora di Bruxelles.` : "Ora non indicata dalla fonte: verificala sulla pagina ufficiale.", `Pagina ufficiale: ${c.url}`].filter(Boolean).join('\n');
+      return ['BEGIN:VEVENT', `UID:${c.id}-${d.slice(0, 10)}@eurocall`, `DTSTAMP:${icsUtc(now)}`, ...when,
+        `SUMMARY:${icsEsc(`Scadenza${a.length > 1 ? ` ${i + 1}/${a.length}` : ''}: ${c.title}`)}`,
+        `DESCRIPTION:${icsEsc(note)}`, `URL:${c.url}`, 'TRANSP:TRANSPARENT',
+        'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-P3D', `DESCRIPTION:${icsEsc('Scadenza fra tre giorni: ' + c.title)}`, 'END:VALARM', 'END:VEVENT'];
+    }).flat();
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//eurocall//IT', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', ...ev, 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+  }
+  globalThis.EUROCALL = { offset, dayOf, deadlineEnd, nextDeadline, isExpired, daysLeft, inDays, fmtDate, fmtDeadline, fmtStamp,
+    monthKey, monthLabel, norm, kwList, matchesKw, select, isNew, isStale, ics, KIND, STATUS, PROGRAMS, progLabel };
+})();
+</script>
+
+<script>
+(() => {
+  const E = globalThis.EUROCALL;
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem('eurocall.' + k); return v == null ? d : JSON.parse(v) } catch (e) { return d } },
+    set(k, v) { try { localStorage.setItem('eurocall.' + k, JSON.stringify(v)) } catch (e) {} },
+    clear() { try { Object.keys(localStorage).filter(k => k.startsWith('eurocall.')).forEach(k => localStorage.removeItem(k)) } catch (e) {} },
+  };
+  const DEFAULT_FILTERS = { prog: 'mine', status: 'all', kind: 'all', src: 'all', month: 'all', kwOnly: true };
+  let data = null, prefs = store.get('prefs', null), filters = { ...DEFAULT_FILTERS, ...store.get('filters', {}) };
+  let favs = store.get('favs', {});
+  const prevVisit = store.get('visit', null);
+  const now = () => Date.now();
+
+  // tema
+  const media = matchMedia('(prefers-color-scheme: dark)');
+  function applyTheme() {
+    const t = (prefs && prefs.theme) || store.get('theme', 'auto');
+    const dark = t === 'dark' || (t === 'auto' && media.matches);
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    const b = $('#theme-btn');
+    b.setAttribute('aria-pressed', String(dark));
+    b.setAttribute('aria-label', 'Tema scuro');
+    document.querySelectorAll('input[name=theme]').forEach(r => { r.checked = r.value === t });
+  }
+  media.addEventListener?.('change', applyTheme);
+  function setTheme(t) { store.set('theme', t); if (prefs) { prefs.theme = t; store.set('prefs', prefs) } applyTheme() }
+  $('#theme-btn').addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
+  applyTheme();
+
+  // HTML dei dettagli: già ripulito dalla raccolta, ricontrollato qui con un elenco di tag ammessi
+  const OK = new Set(['P', 'BR', 'UL', 'OL', 'LI', 'STRONG', 'EM', 'A', 'H4', 'H5', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TH', 'TD']);
+  function cleanHtml(html) {
+    const t = document.createElement('template');
+    t.innerHTML = String(html || '');
+    const walk = n => {
+      for (const c of [...n.childNodes]) {
+        if (c.nodeType === 1) {
+          if (!OK.has(c.tagName)) { if (/^(SCRIPT|STYLE|IFRAME|OBJECT|EMBED|SVG|MATH|TEMPLATE)$/i.test(c.tagName)) c.remove(); else { walk(c); c.replaceWith(...c.childNodes) } continue }
+          const href = c.tagName === 'A' ? c.getAttribute('href') : null;
+          for (const a of [...c.attributes]) c.removeAttribute(a.name);
+          if (c.tagName === 'A') {
+            if (href && /^https?:\/\//i.test(href)) { c.setAttribute('href', href); c.setAttribute('rel', 'noopener noreferrer'); c.setAttribute('target', '_blank') }
+            else { walk(c); c.replaceWith(...c.childNodes); continue }
+          }
+          walk(c);
+        } else if (c.nodeType !== 3) c.remove();
+      }
+    };
+    walk(t.content);
+    return t.innerHTML;
+  }
+
+  const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>';
+  const STAR_O = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>';
+  const srcShort = id => data?.sources?.[id]?.short || id;
+  const progNames = c => c.progs.map(p => (p === 'NEB' ? 'NEB' : p === 'ALTRI' ? c.pl : E.progLabel(p))).join(' · ');
+
+  function card(c, t) {
+    const next = E.nextDeadline(c, t), others = E.isExpired(c, t) ? [] : (c.deadlines || []).filter(d => E.deadlineEnd(d) > t).length - 1;
+    const fav = !!favs[c.id];
+    const days = next ? E.daysLeft(next, t) : null;
+    const due = next ? `<span class="due">${esc(E.fmtDeadline(next))}</span> · <span class="${days <= 7 ? 'soon' : ''}">${esc(E.inDays(next, t))}</span>${others > 0 ? ` · +${others} ${others === 1 ? 'altra scadenza' : 'altre scadenze'}` : ''}`
+      : E.isExpired(c, t) ? 'scaduta' : 'nessuna scadenza indicata';
+    return `<li class="card" data-id="${esc(c.id)}">
+      <div class="meta"><span class="chip ${esc(c.status)}">${esc(E.STATUS[c.status] || c.status)}</span>${E.isNew(c, prevVisit) ? '<span class="chip new">Nuova</span>' : ''}<span>${esc(progNames(c))}</span></div>
+      <h3><a href="#call/${encodeURIComponent(c.id)}"${c.lang === 'en' ? ' lang="en"' : ''}>${esc(c.title)}</a></h3>
+      ${c.code ? `<p class="code">${esc(c.code)}</p>` : ''}
+      <dl class="facts">
+        <dt>Scadenza</dt><dd>${due}</dd>
+        ${c.status === 'forthcoming' && c.opens ? `<dt>Apertura</dt><dd>${esc(E.fmtDeadline(c.opens))}</dd>` : ''}
+        <dt>Tipo</dt><dd>${esc(E.KIND[c.kind] || c.kind)}${c.action ? ` · <span${c.lang === 'en' ? ' lang="en"' : ''}>${esc(c.action)}</span>` : ''}</dd>
+        <dt>Fonte</dt><dd>${esc(srcShort(c.src))}</dd>
+      </dl>
+      <button class="fav" type="button" aria-pressed="${fav}" aria-label="Preferito: ${esc(c.title)}" data-fav="${esc(c.id)}">${fav ? STAR : STAR_O}</button>
+    </li>`;
+  }
+
+  // filtri
+  function fillSelect(sel, opts, value) {
+    sel.innerHTML = opts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join('');
+    sel.value = opts.some(o => o[0] === value) ? value : opts[0][0];
+    return sel.value;
+  }
+  function buildFilters() {
+    const t = now(), live = data.calls.filter(c => !E.isExpired(c, t));
+    const count = (f) => live.filter(f).length;
+    const progs = E.PROGRAMS.filter(([p]) => count(c => c.progs.includes(p)));
+    const mine = (prefs?.programs || []).length;
+    filters.prog = fillSelect($('#f-prog'), [...(mine ? [['mine', `I miei programmi (${mine})`]] : []), ['all', 'Tutti i programmi'],
+      ...progs.map(([p, l]) => [p, `${l} (${count(c => c.progs.includes(p))})`])], filters.prog);
+    filters.src = fillSelect($('#f-src'), [['all', 'Tutte le fonti'], ...Object.entries(data.sources).map(([id, s]) => [id, s.short])], filters.src);
+    const months = [...new Set(live.map(c => E.monthKey(E.nextDeadline(c, t))).filter(Boolean))].sort();
+    filters.month = fillSelect($('#f-month'), [['all', 'Tutti i mesi'], ...months.map(m => [m, E.monthLabel(m)])], filters.month);
+    $('#f-status').value = filters.status; $('#f-kind').value = filters.kind;
+    const kws = prefs?.keywords || [];
+    $('#f-kw-wrap').hidden = !kws.length;
+    $('#f-kw').checked = !!filters.kwOnly;
+    $('#f-kw-list').textContent = kws.length ? `(${kws.join(', ')})` : '';
+  }
+  function activeFilters() {
+    let n = 0;
+    if (filters.prog !== 'all' && !(filters.prog === 'mine')) n++;
+    for (const k of ['status', 'kind', 'src', 'month']) if (filters[k] !== 'all') n++;
+    return n;
+  }
+  function renderList() {
+    if (!data) return;
+    const t = now();
+    const r = E.select(data.calls, { ...filters, kwOnly: filters.kwOnly && (prefs?.keywords || []).length > 0, q: $('#q').value }, prefs || {}, t);
+    $('#list').innerHTML = r.list.map(c => card(c, t)).join('') || `<li class="empty">Nessuna call corrisponde ai filtri. <button class="btn quiet" type="button" data-reset>Azzera i filtri</button></li>`;
+    $('#nodl').hidden = !r.nodl.length;
+    $('#nodl-list').innerHTML = r.nodl.map(c => card(c, t)).join('');
+    const mine = filters.prog === 'mine' && (prefs?.programs || []).length;
+    const kwOn = filters.kwOnly && (prefs?.keywords || []).length;
+    $('#summary').textContent = `${r.list.length} call, dalla scadenza più vicina` +
+      (r.nodl.length ? `, ${r.nodl.length} senza scadenza` : '') +
+      (mine || kwOn ? ` · filtrate sulle tue preferenze` : '') +
+      (r.expired ? ` · ${r.expired} nascoste perché già scadute` : '');
+    const n = activeFilters();
+    $('#filters-btn').textContent = n ? `Filtri (${n})` : 'Filtri';
+  }
+  function saveFilters() { const { q, ...f } = filters; store.set('filters', f) }
+  for (const [id, key] of [['#f-prog', 'prog'], ['#f-status', 'status'], ['#f-kind', 'kind'], ['#f-src', 'src'], ['#f-month', 'month']])
+    $(id).addEventListener('change', e => { filters[key] = e.target.value; saveFilters(); renderList() });
+  $('#f-kw').addEventListener('change', e => { filters.kwOnly = e.target.checked; saveFilters(); renderList() });
+  $('#q').addEventListener('input', renderList);
+  function resetFilters() { filters = { ...DEFAULT_FILTERS }; $('#q').value = ''; saveFilters(); buildFilters(); renderList() }
+  $('#f-reset').addEventListener('click', resetFilters);
+  $('#filters-btn').addEventListener('click', () => {
+    const f = $('#filters'), open = f.hidden;
+    f.hidden = !open; $('#filters-btn').setAttribute('aria-expanded', String(open));
+    if (open) $('#f-prog').focus();
+  });
+
+  // preferiti
+  function toggleFav(id) {
+    const c = data?.calls.find(x => x.id === id);
+    if (favs[id]) delete favs[id];
+    else if (c) favs[id] = { title: c.title, code: c.code, url: c.url, lang: c.lang, pl: c.pl, deadlines: c.deadlines, src: c.src };
+    store.set('favs', favs);
+    document.querySelectorAll(`[data-fav="${CSS.escape(id)}"]`).forEach(b => { b.setAttribute('aria-pressed', String(!!favs[id])); b.innerHTML = favs[id] ? STAR : STAR_O });
+    const db = document.querySelector('#d-fav');
+    if (db && db.dataset.id === id) db.textContent = favs[id] ? 'Togli dai preferiti' : 'Aggiungi ai preferiti', db.setAttribute('aria-pressed', String(!!favs[id]));
+    favCount();
+  }
+  function favCount() { const n = Object.keys(favs).length; $('#fav-n').textContent = n ? `(${n})` : '' }
+  function renderFavs() {
+    const t = now(), ids = Object.keys(favs);
+    if (!ids.length) { $('#fav-list').innerHTML = '<li class="empty">Nessun preferito. Tocca la stella su una call per salvarla qui.</li>'; return }
+    const live = ids.map(id => data?.calls.find(c => c.id === id)).filter(Boolean)
+      .sort((a, b) => (E.deadlineEnd(E.nextDeadline(a, t) || '9999-12-31')) - (E.deadlineEnd(E.nextDeadline(b, t) || '9999-12-31')));
+    const gone = ids.filter(id => !data?.calls.some(c => c.id === id));
+    $('#fav-list').innerHTML = live.map(c => card(c, t)).join('') + gone.map(id => { const f = favs[id]; return `<li class="card">
+      <div class="meta"><span class="chip plain">Non più nell'elenco</span><span>${esc(f.pl || '')}</span></div>
+      <h3${f.lang === 'en' ? ' lang="en"' : ''}>${esc(f.title)}</h3>${f.code ? `<p class="code">${esc(f.code)}</p>` : ''}
+      <p class="hint">La call è chiusa o non compare più nella fonte. <a href="${esc(f.url)}" rel="noopener noreferrer" target="_blank">Pagina ufficiale</a></p>
+      <button class="fav" type="button" aria-pressed="true" aria-label="Preferito: ${esc(f.title)}" data-fav="${esc(id)}">${STAR}</button></li>` }).join('');
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-fav]');
+    if (b) { e.preventDefault(); toggleFav(b.dataset.fav); if (current === 'preferiti') renderFavs(); return }
+    if (e.target.closest('[data-reset]')) resetFilters();
+  });
+
+  // dettaglio
+  let lastCard = null;
+  function fmtMoney(n, cur) { return new Intl.NumberFormat('it-IT', { style: 'currency', currency: cur || 'EUR', maximumFractionDigits: 0 }).format(n) }
+  function budgetText(b) {
+    if (!b) return 'Non indicato';
+    const parts = [];
+    if (b.total) parts.push(`${fmtMoney(b.total, b.currency)} in totale`);
+    if (b.min && b.max && b.min !== b.max) parts.push(`da ${fmtMoney(b.min, b.currency)} a ${fmtMoney(b.max, b.currency)} per progetto`);
+    else if (b.max) parts.push(`${fmtMoney(b.max, b.currency)} per progetto`);
+    if (b.grants) parts.push(`${b.grants} ${b.grants === 1 ? 'progetto previsto' : 'progetti previsti'}`);
+    return parts.join(' · ') || 'Non indicato';
+  }
+  async function showDetail(id) {
+    const p = $('#p-dettaglio');
+    const c = data?.calls.find(x => x.id === id);
+    if (!c) { p.innerHTML = `<p><a class="btn" href="#call">← Torna all'elenco</a></p><p class="empty">Call non trovata: potrebbe essere chiusa o rimossa dalla fonte.</p>`; return }
+    const t = now(), src = data.sources[c.src] || {};
+    const en = c.lang === 'en' ? ' lang="en"' : '';
+    let d = null, err = false;
+    p.innerHTML = head(null);
+    try {
+      const r = await fetch(`data/details/${encodeURIComponent(c.id)}.json`, { cache: 'no-cache' });
+      if (!r.ok) throw new Error(r.status);
+      d = await r.json();
+    } catch (e) { err = true }
+    if (location.hash !== '#call/' + encodeURIComponent(id)) return;
+    p.innerHTML = head(d) + body(d);
+    p.querySelector('h2').focus();
+    function head(d) {
+      const fut = (c.deadlines || []).filter(x => E.deadlineEnd(x) > t);
+      const stages = d?.deadlineModel === 'two-stage' && c.deadlines.length === 2;
+      const dls = (c.deadlines || []).map((x, i) => `<li class="${E.deadlineEnd(x) > t ? '' : 'past'}">${esc(E.fmtDeadline(x, true))}${stages ? ` (${i + 1}ª fase)` : ''}${E.deadlineEnd(x) > t ? ` · ${esc(E.inDays(x, t))}` : ' · passata'}</li>`).join('');
+      const noTime = c.deadlines.some(x => x.length === 10);
+      const fav = !!favs[c.id];
+      return `<p><a class="btn" href="#call" id="d-back">← Torna all'elenco</a></p>
+        <div class="meta"><span class="chip ${esc(c.status)}">${esc(E.STATUS[c.status])}</span>${E.isNew(c, prevVisit) ? '<span class="chip new">Nuova</span>' : ''}<span class="chip plain">${esc(E.KIND[c.kind])}</span></div>
+        <h2 tabindex="-1"${en}>${esc(c.title)}</h2>
+        ${c.code ? `<p class="code">${esc(c.code)}</p>` : ''}
+        ${c.lang === 'en' ? '<p class="hint">Testi nella versione originale in inglese.</p>' : ''}
+        <dl class="facts">
+          <dt>Programma</dt><dd>${esc(progNames(c))}</dd>
+          ${(d?.callTitle && d.callTitle !== c.title) || (d?.callIdentifier && d.callIdentifier !== c.code) ? `<dt>Bando</dt><dd${en}>${esc([d.callTitle !== c.title ? d.callTitle : '', d.callIdentifier && d.callIdentifier !== c.code ? `(${d.callIdentifier})` : ''].filter(Boolean).join(' '))}</dd>` : ''}
+          ${d?.project ? `<dt>Progetto UE</dt><dd${en}>${esc([d.project.acronym, d.project.name].filter(Boolean).join(' – '))}${d.project.topic ? ` · ${esc(d.project.topic)}` : ''}</dd>` : ''}
+          <dt>Stato</dt><dd>${esc(E.STATUS[c.status])}${d?.state ? ` · per la fonte: ${esc(d.state)}` : ''}</dd>
+          <dt>Apertura</dt><dd>${c.opens ? esc(E.fmtDeadline(c.opens, true)) : 'Non indicata'}</dd>
+          <dt>${c.deadlines.length > 1 ? 'Scadenze' : 'Scadenza'}</dt><dd>${dls ? `<ul class="dl-list">${dls}</ul>` : 'Nessuna scadenza: aperto fino a nuova comunicazione o a esaurimento dei fondi'}
+            ${noTime && fut.length ? '<p class="hint">La fonte non riporta l\'ora: verificala sulla pagina ufficiale.</p>' : fut.length ? '<p class="hint">Ora di Bruxelles, uguale a quella italiana.</p>' : ''}</dd>
+          ${c.action ? `<dt>Azione</dt><dd${en}>${esc(c.action)}</dd>` : ''}
+          <dt>Budget</dt><dd>${d ? esc(budgetText(d.budget)) : '…'}</dd>
+          ${d?.recipients ? `<dt>Destinatari</dt><dd>${esc(d.recipients.join(', '))}</dd>` : ''}
+          <dt>Fonte</dt><dd><a href="${esc(src.home)}" rel="noopener noreferrer" target="_blank">${esc(src.label || c.src)}</a></dd>
+        </dl>
+        <div class="actions">
+          <a class="btn primary" href="${esc(c.url)}" rel="noopener noreferrer" target="_blank">Pagina ufficiale</a>
+          <button class="btn" type="button" id="d-share">Condividi</button>
+          ${fut.length ? '<button class="btn" type="button" id="d-ics">Aggiungi al calendario</button>' : ''}
+          <button class="btn" type="button" id="d-fav" data-id="${esc(c.id)}" aria-pressed="${fav}">${fav ? 'Togli dai preferiti' : 'Aggiungi ai preferiti'}</button>
+        </div>
+        <p class="status-msg" id="d-msg" role="status"></p>`;
+    }
+    function body(d) {
+      if (err) return '<p class="banner err">Non è stato possibile leggere la descrizione. Consulta la pagina ufficiale.</p>';
+      const sec = [];
+      if (d.summary) sec.push(`<p><strong>${esc(d.summary)}</strong></p>`);
+      if (d.description) sec.push(`<h3>Descrizione</h3><div class="prose"${en}>${cleanHtml(d.description)}</div>`);
+      if (d.conditions) sec.push(`<details class="block"><summary>${c.kind === 'cascade' ? 'Candidatura e condizioni' : 'Condizioni e documenti'}</summary><div class="prose"${en}>${cleanHtml(d.conditions)}</div></details>`);
+      if (d.updates?.length) sec.push(`<details class="block"><summary>Aggiornamenti (${d.updates.length})</summary>${d.updates.map(u => `<div class="prose"><p class="hint">${esc(E.fmtDate(u.date, true))}</p><div${en}>${cleanHtml(u.html)}</div></div>`).join('')}</details>`);
+      if (d.documents?.length) sec.push(`<details class="block"><summary>Documenti (${d.documents.length})</summary><ul>${d.documents.map(x => `<li><a href="${esc(x.url)}" rel="noopener noreferrer" target="_blank"${en}>${esc(x.name)}</a></li>`).join('')}</ul></details>`);
+      sec.push(`<p class="hint">Fonte: ${esc(src.label || c.src)}, dati letti il ${esc(E.fmtStamp(src.lastSuccess || data.generated))}. Fa fede la pagina ufficiale.</p>`);
+      return sec.join('');
+    }
+  }
+  $('#p-dettaglio').addEventListener('click', async e => {
+    const id = location.hash.startsWith('#call/') ? decodeURIComponent(location.hash.slice(6)) : null;
+    const c = data?.calls.find(x => x.id === id);
+    if (!c) return;
+    const msg = $('#d-msg');
+    if (e.target.id === 'd-fav') toggleFav(c.id);
+    if (e.target.id === 'd-ics') {
+      const blob = new Blob([E.ics(c, now())], { type: 'text/calendar;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob); a.download = `${(c.code || c.id).replace(/[^\w.-]+/g, '_')}.ics`;
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+      msg.textContent = 'File del calendario scaricato.';
+    }
+    if (e.target.id === 'd-share') {
+      const url = location.href.split('#')[0] + '#call/' + encodeURIComponent(c.id);
+      try {
+        if (navigator.share) { await navigator.share({ title: c.title, url }); return }
+        await navigator.clipboard.writeText(url); msg.textContent = 'Link copiato negli appunti.';
+      } catch (err) { if (err && err.name !== 'AbortError') msg.textContent = 'Link: ' + url }
+    }
+  });
+
+  // schede e indirizzi
+  const TABS = ['call', 'preferiti', 'preferenze', 'info'];
+  let current = 'call';
+  function show(hash) {
+    let [name, arg] = hash.split('/');
+    if (!prefs && (name === '' || name === 'call') && !arg) name = 'benvenuto';
+    const detail = name === 'call' && arg;
+    const tab = TABS.includes(name) ? name : name === 'benvenuto' ? null : 'call';
+    current = name === 'benvenuto' ? 'benvenuto' : tab;
+    document.querySelectorAll('.tab').forEach(b => { const on = b.dataset.tab === tab; b.setAttribute('aria-selected', String(on)); b.tabIndex = on || (!tab && b.dataset.tab === 'call') ? 0 : -1 });
+    $('#p-benvenuto').hidden = name !== 'benvenuto';
+    $('#p-call').hidden = tab !== 'call' || !!detail;
+    $('#p-dettaglio').hidden = !detail;
+    for (const t of ['preferiti', 'preferenze', 'info']) $('#p-' + t).hidden = tab !== t;
+    if (name === 'benvenuto') { renderProgs('#w-progs', []); $('#h-benvenuto').focus({ preventScroll: true }) }
+    if (detail) { lastCard = decodeURIComponent(arg); if (data) showDetail(lastCard); scrollTo(0, 0) }
+    else if (tab === 'call' && lastCard) {
+      const a = document.querySelector(`.card[data-id="${CSS.escape(lastCard)}"] h3 a`);
+      lastCard = null;
+      if (a) a.focus();
+    }
+    if (tab === 'preferiti') renderFavs();
+    if (tab === 'preferenze') fillPrefs();
+  }
+  window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+  document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { location.hash = b.dataset.tab }));
+  $('[role=tablist]').addEventListener('keydown', e => {
+    const tabs = [...document.querySelectorAll('.tab')], i = tabs.indexOf(document.activeElement);
+    if (i < 0) return;
+    let j = null;
+    if (e.key === 'ArrowRight') j = (i + 1) % tabs.length;
+    if (e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
+    if (e.key === 'Home') j = 0;
+    if (e.key === 'End') j = tabs.length - 1;
+    if (j == null) return;
+    e.preventDefault(); tabs[j].focus(); location.hash = tabs[j].dataset.tab;
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && location.hash.startsWith('#call/')) location.hash = 'call' });
+
+  // preferenze e primo avvio
+  function renderProgs(sel, chosen) {
+    const t = now(), live = data ? data.calls.filter(c => !E.isExpired(c, t)) : [];
+    const list = E.PROGRAMS.filter(([p]) => !data || live.some(c => c.progs.includes(p)) || chosen.includes(p));
+    $(sel).innerHTML = list.map(([p, l]) => { const n = live.filter(c => c.progs.includes(p)).length;
+      return `<label class="check"><input type="checkbox" value="${esc(p)}"${chosen.includes(p) ? ' checked' : ''}> <span>${esc(l)}${data ? ` <span class="hint">(${n})</span>` : ''}</span></label>` }).join('');
+  }
+  const chosen = sel => [...document.querySelectorAll(`${sel} input:checked`)].map(i => i.value);
+  const parseKw = s => [...new Set(s.split(',').map(x => x.trim()).filter(Boolean))].slice(0, 20);
+  function savePrefs(p) {
+    prefs = { theme: store.get('theme', 'auto'), ...p };
+    store.set('prefs', prefs);
+    filters = { ...filters, prog: 'mine', kwOnly: true }; saveFilters();
+    if (data) { buildFilters(); renderList() }
+  }
+  $('#welcome-form').addEventListener('submit', e => { e.preventDefault(); savePrefs({ programs: chosen('#w-progs'), keywords: parseKw($('#w-kw').value) }); location.hash = 'call' });
+  $('#w-skip').addEventListener('click', () => { savePrefs({ programs: [], keywords: [] }); location.hash = 'call' });
+  function fillPrefs() {
+    renderProgs('#s-progs', prefs?.programs || []);
+    $('#s-kw').value = (prefs?.keywords || []).join(', ');
+    applyTheme();
+  }
+  document.querySelectorAll('input[name=theme]').forEach(r => r.addEventListener('change', () => setTheme(r.value)));
+  $('#s-save').addEventListener('click', () => { savePrefs({ programs: chosen('#s-progs'), keywords: parseKw($('#s-kw').value) }); location.hash = 'call' });
+  $('#s-clear').addEventListener('click', () => {
+    store.clear(); prefs = null; favs = {}; filters = { ...DEFAULT_FILTERS }; favCount(); applyTheme();
+    $('#s-msg').textContent = 'Preferenze, filtri, preferiti e data dell\'ultima visita sono stati cancellati.';
+    if (data) { buildFilters(); renderList() }
+  });
+
+  // dati
+  function renderHeader() {
+    const t = now();
+    $('#updated').innerHTML = `Dati aggiornati al <strong>${esc(E.fmtStamp(data.generated))}</strong>`;
+    const b = [];
+    if (E.isStale(data.generated, t)) b.push(`<p class="banner warn" role="status">I dati hanno più di tre giorni: l'aggiornamento automatico potrebbe non essere riuscito. Controlla le scadenze sulle pagine ufficiali.</p>`);
+    for (const s of Object.values(data.sources)) if (!s.ok) b.push(`<p class="banner err" role="status">Ultimo aggiornamento non riuscito per ${esc(s.short)}: restano i dati del ${esc(s.lastSuccess ? E.fmtStamp(s.lastSuccess) : 'precedente aggiornamento')}.</p>`);
+    $('#banners').innerHTML = b.join('');
+    $('#sources').innerHTML = Object.entries(data.sources).map(([id, s]) => {
+      const live = data.calls.filter(c => c.src === id && !E.isExpired(c, t)).length;
+      const exp = data.calls.filter(c => c.src === id && E.isExpired(c, t)).length;
+      const portal = s.portal ? ` La stessa ricerca del portale restituisce ${s.portal.total} risultati (${s.portal.open ?? '?'} aperti, ${s.portal.forthcoming ?? '?'} in arrivo)${exp ? `; qui ne compaiono ${live}, perché ${exp} ${exp === 1 ? 'ha' : 'hanno'} tutte le scadenze già passate` : ''}.` : ` Qui compaiono ${live} bandi aperti o in arrivo.`;
+      return `<li><a href="${esc(s.home)}" rel="noopener noreferrer" target="_blank">${esc(s.label)}</a>, testi in ${s.lang === 'en' ? 'inglese' : 'italiano'}. ${s.ok ? `Letta il ${esc(E.fmtStamp(s.lastSuccess))}.` : `Ultima lettura non riuscita (${esc(s.error)}); dati del ${esc(E.fmtStamp(s.lastSuccess))}.`}${portal}</li>`;
+    }).join('');
+  }
+  async function load() {
+    try {
+      const r = await fetch('data/calls.json', { cache: 'no-cache' });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      data = await r.json();
+    } catch (e) {
+      $('#updated').textContent = '';
+      $('#banners').innerHTML = '<p class="banner err" role="alert">Non è stato possibile leggere i dati. Riprova più tardi.</p>';
+      return;
+    }
+    renderHeader(); buildFilters(); renderList(); favCount();
+    store.set('visit', new Date().toISOString());
+    show(location.hash.slice(1));
+  }
+  favCount();
+  show(location.hash.slice(1));
+  load();
+})();
+</script>
+</body>
+</html>

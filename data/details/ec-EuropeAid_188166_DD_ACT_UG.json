@@ -1,0 +1,74 @@
+{
+ "id": "ec-EuropeAid_188166_DD_ACT_UG",
+ "budget": {
+  "total": 20000000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "188166",
+ "documents": [
+  {
+   "name": "Clarification cfp 188166",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252376&lang=EN"
+  },
+  {
+   "name": "Information session presentation",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252118&lang=EN"
+  },
+  {
+   "name": "Information session",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252067&lang=EN"
+  },
+  {
+   "name": "Annex J- Tax regime",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252071&lang=EN"
+  },
+  {
+   "name": "Annex A2- Grant application form - Full Application",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252073&lang=EN"
+  },
+  {
+   "name": "Annex A1 - Grant application form concept note",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252061&lang=EN"
+  },
+  {
+   "name": "Guidelines for Grant Applicants",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252063&lang=EN"
+  },
+  {
+   "name": "Annex B - Budget",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252065&lang=EN"
+  },
+  {
+   "name": "Annex C - Logical framework",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252069&lang=EN"
+  },
+  {
+   "name": "Annex D - Identification Form (public law bodies)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252072&lang=EN"
+  },
+  {
+   "name": "Annex D - Identification Form (private or public with legal form)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252068&lang=EN"
+  },
+  {
+   "name": "Annex F - PADOR offline registration form",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252066&lang=EN"
+  },
+  {
+   "name": "Annex G - Standard grant contract",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252070&lang=EN"
+  },
+  {
+   "name": "Annex H - Declaration of honour on exclusion and selection criteria",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252064&lang=EN"
+  },
+  {
+   "name": "Annex L - Self-evaluation questionnaire on SEA-H",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252062&lang=EN"
+  },
+  {
+   "name": "e-Calls PADOR privacy statement",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252074&lang=EN"
+  }
+ ]
+}

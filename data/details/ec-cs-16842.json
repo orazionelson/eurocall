@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16842",
+ "description": "<p><em>The ‘Cultural Horizons’ programme is designed to increase the access of Ukrainians, particularly displaced persons, to culture and cultural heritage, by supporting cultural and artistic projects developed through EU-Ukrainian partnerships.</em></p><p>Project “Cultural Horizons” is the result of a collaboration between the Ukrainian Cultural Foundation (Ukraine) and Cultural Vistas gGmbH (Germany). Co-funded by the European Union.</p>",
+ "conditions": "<p>The aim of the is to support the call rofessional mobility of Ukrainian artists and cultural and creative professionals by providing opportunities to work, study, conduct research, participate in exchange programmes and educational initiatives both within the European Union and in Ukraine.</p><p><em>Eligibility: Ukrainian artists, cultural practitioners, cultural managers, researchers, and other cultural and creative sector professionals</em></p><p><em>Min. Grant: 2500 € (130 000 UAH)</em></p><p><em>Max. Grant: 5500 € (280 000 UAH)</em></p>",
+ "budget": {
+  "total": 220000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "Cultural Horizons",
+  "name": "Cultural Horizons",
+  "topic": "CREA-CULT-2025-COOP-UA-2"
+ },
+ "callTitle": "Cultural Horizons: Artistic Mobility"
+}

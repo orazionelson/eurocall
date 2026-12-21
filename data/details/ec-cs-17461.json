@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17461",
+ "description": "<p>Besides funding, selected SMEs receive: a 2-day Bootcamp in Greece; mentoring, technical alignment and stakeholder engagement with LSDs and consortium partners (Growth: 5+ workshops, 1 matchmaking, 18h 1-to-1 advice; Harvest: 5+ workshops, 2 matchmakings, 21h 1-to-1 advice); access to the FARM360 Platform and LSDs for testing; investor and corporate matchmaking; and visibility at the FARM360TECH SUSTAIN Gala.</p>",
+ "conditions": "<p>Apply in English via the FARM360TECH <a href=\"https://share.hsforms.com/1ljojhXHhRkuXbR_HcYR3nAf4os\" rel=\"noopener noreferrer\" target=\"_blank\">online form</a> by 29 January 2027, 17:00 CET, with Annexes 1-3. After admissibility and eligibility checks, evaluators score proposals on Excellence (35), Integration &amp; deployment (20), Impact (30) and Implementation (15). Thresholds: 60/100 overall and 50% per criterion. At least 75% of places go to SMEs in less developed regions. Results by 14 March 2027; appeals within 5 working days. Full rules in the <a href=\"https://farm360tech.eu/wp-content/uploads/FARM360TECH_Open_call_document_Final.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Open Call document</a>.</p>",
+ "budget": {
+  "total": 2.12,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "FARM360TECH",
+  "name": "A 360-degree Digital Approach to Sustainable Agriculture",
+  "topic": "I3-2024-INV2a"
+ },
+ "callTitle": "FARM360TECH Open Call for Innovative Agritech SMEs"
+}

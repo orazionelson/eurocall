@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-10941",
+ "description": "<p>We support the competitiveness of the European cybersecurity sector through research and development activities, thus better protecting Estonian and EU society and the business environment from cyberattacks that cause billions of euros in damage!</p>",
+ "conditions": "<p>Application is open for:</p><p>I Cyber accelerator from 12. May until 13. July 2025</p><p>II Cyber Accelerator from 1. May 2026 until 2. July 2026</p><p>III Cyber accelerator from 1. May 2027 until 2. July 2027</p><p>Start-ups can submit applications on the Tehnopol Startup Incubator website: https://www.startupincubator.ee/en/cyberaccelerator/</p><p>To apply, the following requirements must be met:</p><ol><li>Scalable business idea focused on cybersecurity</li><li>Competent team with the necessary skills</li><li>Minimum viable product (MVP) or the ability to develop one during the accelerator program</li><li>Registered company in Estonia (e-residents and startup visa owners are also eligible)</li></ol><p>The start-up´s business idea must focus on cybersecurity, especially in relation to emerging technologies and trends in the cybersecurity domain, such as automation, AI, anti-social manipulation, cybersecurity related to the transitioning of quantum resistant cryptographic algorithms, or cybersecurity of space technologies.</p><p>The applicant is required to submit a project plan as part of their application. The application is sent to the evaluation committee once it has been verified that it satisfies all requirements. An evaluation committee of at least five members evaluates the application in accordance with the selection criteria that are accessible on the Tehnopol Startup Incubator Cyber Accelerator Program website.</p>",
+ "budget": {
+  "total": 1080000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "NCCEE2",
+  "name": "Cybersecurity Community Building and Continuation of the Estonian Coordination Centre Activities",
+  "topic": "DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION"
+ },
+ "callTitle": "Financial support for start-ups registered in Estonia for developing new cybersecurity tools or services (Cyber Accelerator)"
+}

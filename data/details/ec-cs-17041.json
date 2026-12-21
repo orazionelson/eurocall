@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17041",
+ "description": "<p><strong>CodeSupply</strong> aggregates and curates comprehensive software metadata, including origin and licensing information, security vulnerabilities, and quality metrics from distributed, authoritative data sources across programming ecosystems and software typesusing an open source data license.</p><p>We are seeking project proposals <strong>between 5.000 and 50.000 euro's </strong>that deliver additional FOSS components.</p>",
+ "conditions": "<p>Projects can be submitted through <a href=\"https://nlnet.nl/propose\" rel=\"noopener noreferrer\" target=\"_blank\">https://NLnet.nl/propose</a>, please check the <a href=\"https://nlnet.nl/codesupply/guideforapplicants\" rel=\"noopener noreferrer\" target=\"_blank\">guide for applicants</a> and our <a href=\"https://nlnet.nl/foundation/policies/generativeAI/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">Generative AI policy</a> <strong>before</strong> you start writing a proposal - this might save you a lot of work. Anyone can apply, including private individuals and organisations of any type, provided that your proposal has a <a href=\"https://nlnet.nl/OIS/european-dimension/\" rel=\"noopener noreferrer\" target=\"_blank\">clear European dimension</a>. All outcomes should become available under a free and open license.</p><p>There is a <a href=\"https://nlnet.nl/codesupply/guideforapplicants/index.html#criteria-for-awarding-financial-support\" rel=\"noopener noreferrer\" target=\"_blank\">two stage evaluation process followed by an external review</a>.</p>",
+ "budget": {
+  "total": 300000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "CodeSupply",
+  "name": "Open source, federated, and digitally sovereign database of software package metadata to strengthen software supply chain security.",
+  "topic": "HORIZON-CL4-2025-03-HUMAN-16"
+ },
+ "callTitle": "CodeSupply open call (2027-01Y)"
+}

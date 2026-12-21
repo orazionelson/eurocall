@@ -1,0 +1,22 @@
+{
+ "id": "ec-EuropeAid_187968_DD_ACT_ME",
+ "budget": {
+  "total": 1150000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "187968",
+ "documents": [
+  {
+   "name": "Invitation Letter",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2236192&lang=EN"
+  },
+  {
+   "name": "Annex C9 Twinning Fiche",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2236191&lang=EN"
+  },
+  {
+   "name": "Annex C1 Twinning Fiche",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2236190&lang=EN"
+  }
+ ]
+}

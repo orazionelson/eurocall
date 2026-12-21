@@ -1,0 +1,58 @@
+{
+ "id": "ec-EuropeAid_188041_DD_ACT_JO",
+ "budget": {
+  "total": 35000000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "188041",
+ "documents": [
+  {
+   "name": "Guidelines",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2242583&lang=EN"
+  },
+  {
+   "name": "Grant Application form Concept Note",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2242582&lang=EN"
+  },
+  {
+   "name": "Grant Application form Full Application",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2242581&lang=EN"
+  },
+  {
+   "name": "Annex B - Budget",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2237535&lang=EN"
+  },
+  {
+   "name": "Annex C - Logical framework",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2237538&lang=EN"
+  },
+  {
+   "name": "Annex D - Identification Form (private or public with legal form)",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2237539&lang=EN"
+  },
+  {
+   "name": "Annex F - PADOR offline registration form",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2237536&lang=EN"
+  },
+  {
+   "name": "Annex G - Standard grant contract",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2237540&lang=EN"
+  },
+  {
+   "name": "Annex H - Declaration of honour on exclusion and selection criteria",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2237533&lang=EN"
+  },
+  {
+   "name": "Annex J - Information on the tax regime applicable to grant contracts",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2237541&lang=EN"
+  },
+  {
+   "name": "Annex L - Self-evaluation questionnaire on SEA-H",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2237531&lang=EN"
+  },
+  {
+   "name": "e-Calls PADOR privacy statement",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2237543&lang=EN"
+  }
+ ]
+}

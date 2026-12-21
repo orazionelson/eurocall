@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16941",
+ "description": "<p>The call is structured in <strong>seven thematic lots</strong> designed to support European ocean priorities, including the EU Mission “Restore our Ocean and Waters”, the EU Ocean Pact, or the EU Green Deal. The maximum budget is €700,000. An indicative budget of €100,000 is available for each lot. Multiple proposals may be selected within the same lot, and applicants should request funding that is proportionate to the proposed work. Ambitious proposals are encouraged with duly justified funding. </p>",
+ "conditions": "<p><em>The assessment panel will rate all eligible proposals, taking into account the excellence, impact, implementation, usability, stakeholder engagement, and the added value of integrating the proposal to EDITO. The evaluation panel will establish a ranking list. All applicants will be informed of the funding decision, and feedback will be provided to unsuccessful applicants.</em> </p>",
+ "budget": {
+  "total": 700000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EDITO 2",
+  "name": "EUropean DIgital Twin Ocean phase 2",
+  "topic": "HORIZON-MISS-2024-OCEAN-IBA"
+ },
+ "callTitle": "INTEGRATION OF INNOVATIVE OCEAN SOLUTIONS INTO EDITO"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16801",
+ "description": "<p>The implementation of the grant project must address the priorities of the CERV programme - raising awareness of rights and values by supporting civil society organisations; strengthening the protection and promotion of Union values, including respect for the rule of law; contributing to the realisation of democratic values, including by fostering dialogue, transparency and good governance, including in cases of shrinking space for society Civil. </p>",
+ "conditions": "<p><strong>Link to the application platform: </strong><a href=\"https://siecsplot.pl/splot-wartosci/\" rel=\"noopener noreferrer\" target=\"_blank\">https://siecsplot.pl/splot-wartosci/</a> </p><p>The value of the requested grant: <strong>EUR 10,000</strong> - <strong>EUR 15,000. </strong></p><p>Entities eligible to apply for a grant must meet the following 4 subjective criteria in total:</p><p>1 Entities eligible to apply for a grant are civil society organizations registered and based in Poland:</p><p>2 The Grantee may not be excluded from the possibility of applying for funding</p><p>3 The Grantee acts with respect for the EU values.</p><p>4 The Grantee is not related to the Operator</p>",
+ "budget": {
+  "total": 587926.6,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "SPLOT wartosci 2.0",
+  "name": "SPLOT watosci 2.0",
+  "topic": "CERV-2024-CITIZENS-VALUES"
+ },
+ "callTitle": "Call for proposals for large grants No. 4/SPLOT/GD/2026"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17141",
+ "description": "<p>The call targets the use of HPC to solve specific business challenges of SMEs with no prior use of HPC.The selected business experiments should demonstrate to other SMEs that business challenges can be solved and positive business impact realised through the use of HPC-based computational methods (including modelling and simulation, data analytics, AI). </p><p>Requirements for the business experiments are detailed in the full call announcement available for download on the project website (URL above).</p>",
+ "conditions": "<p>Proposal submission possible from January 14, 2027 at 10:00 CET. The call will close at the earliest of either (a) the point in time when 200 proposals have been received, or (b) 17:00 CET, January 20, 2027. Proposal submission only in electronic form using the templates and the submission tool via</p><p>https://www.ffplus-project.eu/en/open-call/business-experiments/</p><p>The full announcement can be downloaded from that webpage and explains all eligibility criteria and the evaluation criteria &amp; process.</p>",
+ "budget": {
+  "total": 4000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "FFplus",
+  "name": "Fortissimo Plus",
+  "topic": "DIGITAL-EUROHPC-JU-2023-SME-01-01"
+ },
+ "callTitle": "Third call for business experiments addressing the uptake of HPC by SMEs"
+}

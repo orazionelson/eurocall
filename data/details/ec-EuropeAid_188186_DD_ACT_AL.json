@@ -1,0 +1,18 @@
+{
+ "id": "ec-EuropeAid_188186_DD_ACT_AL",
+ "budget": {
+  "total": 2000000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "188186",
+ "documents": [
+  {
+   "name": "ANNEX C1 Twinning Fiche",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2245832&lang=EN"
+  },
+  {
+   "name": "ANNEX C9 Standard Twinning",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2245831&lang=EN"
+  }
+ ]
+}

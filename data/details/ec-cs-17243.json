@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-17243",
+ "conditions": "<p>StandICT.eu will run 6 Open Call cycles. Each call will be open for 60 days. At the end of the sixty-day period all proposals received through TRUST-GRANTS™ platform will be screened for eligibility, evaluated by an external pool of evaluators (EPE), scored, and ranked for funding.</p><p>This process takes approximately 35 days, at the end of which all applicants shall be notified with the result of the evaluation process and provided with access to a Consensus Report compiled by the EPE.</p>",
+ "budget": {
+  "total": 650000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "StandICT.eu 2029",
+  "name": "ICT Standardisation Observatory and Support Facility in Europe",
+  "topic": "HORIZON-CL4-2024-HUMAN-03-04"
+ },
+ "callTitle": "Open Call 4 - Short Term and Long Term Funding to support ICT standardisation"
+}

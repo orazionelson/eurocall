@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17281",
+ "description": "<p>Funded sub-projects may<strong> last up to 9 months.</strong> </p><p>NASCHA supports SME-led testing, <strong>validation and demonstration of innovative hydrogen solutions, value-chain integration, gap filling, and replication in new sectors</strong>. </p><p><strong>Eligible activitie</strong>s include prototyping, system integration, technical optimisation, safety and certification, market analysis and business-model development. </p><p>Applicants must clearly address relevant technological or operational challenges identified in <strong>Annex 1 – Technical Specifications</strong>.</p>",
+ "conditions": "<p><strong>About</strong></p><p><strong>NASCHA is an EU I3 project</strong> advancing renewable hydrogen technologies in<strong> Croatia, Slovenia and Friuli Venezia Giulia</strong>.</p><p>Its <strong>five pilots</strong> address sustainable irrigation, urban energy storage, island resilience, flexible refuelling and composite hydrogen storage. </p><p>Through cascade funding, NASCHA supports eligible SMEs and start-ups in<strong> testing and validating innovative solutions</strong>, filling value-chain gaps and enabling market uptake.</p><p>Applications must be submitted in English. </p><p><strong>Info: <a href=\"http://www.nascha.eu/\" rel=\"noopener noreferrer\" target=\"_blank\">www.nascha.eu</a></strong></p>",
+ "budget": {
+  "total": 600000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "NASCHA",
+  "name": "NORTH ADRIATIC SMART COMMUNITIES HYDROGEN ACCELERATOR",
+  "topic": "I3-2024-INV2a"
+ },
+ "callTitle": "First Open Call"
+}

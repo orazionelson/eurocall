@@ -1,0 +1,22 @@
+{
+ "id": "ec-EuropeAid_188187_DD_ACT_DZ",
+ "budget": {
+  "total": 1100000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "188187",
+ "documents": [
+  {
+   "name": "Cadre logique simplifié",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244752&lang=EN"
+  },
+  {
+   "name": "ANNEXE C1-fiche de jumelage MADRP",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244751&lang=EN"
+  },
+  {
+   "name": "ANNEXE C9-Avis publication jumelage",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2244750&lang=EN"
+  }
+ ]
+}

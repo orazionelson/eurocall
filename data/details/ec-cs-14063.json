@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-14063",
+ "description": "<p>Project cost categories may include:</p><p>• External services and procurement (e.g. testing, certification, consulting, specialised technical services)</p><p>• Equipment, components and consumables</p><p>• Personnel costs of staff directly involved in the project</p><p>• Prototype development, pilot testing and validation activities</p>",
+ "conditions": "<p>This open call aims to support European SMEs operating in the Mobility, Transport and Automotive ecosystem to redefine their manufacturing or industrial processes, carrying out improvements in current operations and/or incorporating new methods or systems which allow them to be more digital, green and resilient. The call is split into two cut-offs or application periods: the 1st one, launched on the 13th May 2026, will be opened for 2 months, while the 2nd one is expected to be launched in May 2027</p><p><strong>Eligible candidates</strong></p><p>The Open call is addressed to SMEs working in the MTA ecosystem and located in EU Member States or SMP associated countries. SMEs can apply individually or in consortium (2-3 SMEs from different NUTS2 regions)</p><p><strong>Submission process</strong></p><p>Applications to the RESIST II process innovation open call must be submitted electronically vía the following <a href=\"https://0273250431.wiin.io/en/applications/resist-ii-process-innovation-open-call-1st-cut-off\" rel=\"noopener noreferrer\" target=\"_blank\">online platform</a>. Eligible candidates must fill in the corresponding application form and upload the required annexes (resilience check + declaration of honour)</p><p><strong>Evaluation process in three stages</strong></p><ol><li>Verification of the admissibility and eligibility of applications</li><li>Analysis of eligible proposals by at least 3 independent experts and scoring according to the 4 evaluation criteria specified in the Guide for applicants. Applications will then be ranked in descending order based on the scores obtained and the established tie-breaking rules</li><li>The resulting ranking list must be reviewed by the consortium partners for its validation</li></ol>",
+ "budget": {
+  "total": 800000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "RESIST II",
+  "name": "Resilience through Sustainable processes and production for the European automotive InduSTry",
+  "topic": "SMP-COSME-2024-CLUSTER-01"
+ },
+ "callTitle": "RESIST II PROCESS INNOVATION OPEN CALL"
+}

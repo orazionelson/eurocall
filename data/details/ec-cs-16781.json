@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-16781",
+ "conditions": "<p>Leadership in Offshore Renewable Energy Summer Internship, TUS Limerick (Ireland). Max amount of €7,200 per recipient, this is a fixed stipend paid monthly, subject to in-person attendance. For EU/EEA/eligible-country nationals with bachelor's degree or experience. Application only via <a href=\"https://www.f6s.com/digiwind-tus-summer-internship/apply\" rel=\"noopener noreferrer\" target=\"_blank\">F6S platform</a>. For more information review the Guidelines for applicants: https://digiwind.org/wp-content/uploads/2026/10/DIGIWIND_TUS-Open-Call_Summer_Internship_Guidelines-for-applicants.pdf</p>",
+ "budget": {
+  "total": 86400,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "DigiWind",
+  "name": "Digital Masters of Wind and Energy Systems",
+  "topic": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU"
+ },
+ "callTitle": "DigiWind TUS Open Call Summer Internship"
+}

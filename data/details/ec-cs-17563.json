@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17563",
+ "description": "<p>The call will support multi-partner innovation projects that bridge research excellence, market needs, and commercialization pathways in AI and robotics. Proposals are expected to demonstrate strong collaboration across the European innovation ecosystem, including startups, AI Factories, EDIHs, SMEs, corporates, universities, and relevant EU-funded initiatives. Projects should demonstrate advanced maturity (TRL 6-8), clear market access pathways, and credible scale-up potential.</p>",
+ "conditions": "<p>Applications: </p><ol><li>must be submitted before the call deadline. </li><li>must be submitted using the forms provided inside the electronic submission system </li><li>must be complete and contain all parts and mandatory annexes and supporting documents. The structure and presentation must correspond to the instructions given in the forms. </li><li>must be readable, accessible and printable. </li><li>must respect the page limit applicable to the call. If an application exceeds the limits, excess pages will not be taken into consideration by the evaluators. </li><li>contain a short pitch video (max. 90 seconds). </li><li>are written in English. </li><li>include a valid Participant Identification Code (PIC) for the applicant organisation at the time of submission. </li></ol>",
+ "budget": {
+  "total": 1800000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EIT INNOBC",
+  "name": "INNOVATION AND BUSINESS CREATION XKIC 2026-2028",
+  "topic": "HORIZON-EIT-2025-KIC-IBA-INBC"
+ },
+ "callTitle": "FACTORYX"
+}

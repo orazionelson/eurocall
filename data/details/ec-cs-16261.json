@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-16261",
+ "conditions": "<p>For all details on the scope and the requirements of the call as well as national/regional specific requirements please refer to the full call text published on ERA4Health website (<a href=\"https://era4health.eu/calls/iics4all2027.php\" rel=\"noopener noreferrer\" target=\"_blank\">LINK IICS4all 2027</a>).</p>",
+ "budget": {
+  "total": 29573700,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "ERA4Health",
+  "name": "Fostering a European Research Area for Health Research",
+  "topic": "HORIZON-HLTH-2022-DISEASE-03-01"
+ },
+ "callTitle": "Multi-national Investigator-Initiated Clinical Studies in Cardiovascular, Autoimmune, Metabolic, and Non-Communicable Respiratory Diseases, including Underrepresented Populations (IICS4all 2027)"
+}

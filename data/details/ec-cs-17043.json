@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17043",
+ "description": "<p><strong>Restack </strong>will helps deliver, mature and scale <strong>operational internet commons</strong> across the technology stack to form <a href=\"https://digital-strategy.ec.europa.eu/en/library/white-paper-how-master-europes-digital-infrastructure-needs\" rel=\"noopener noreferrer\" target=\"_blank\">Connected Collaborative Computing networks</a> (3C): from libre chips to middleware without vendor lock-in, from productivity tools to 'local-first' infrastructure — and of course including end user applications needed to consume those networked services.</p><p>We are seeking project proposals <strong>between 5.000 and 50.000 euro's </strong>that help strengthen the <strong><a href=\"https://nlnet.nl/OIS\" rel=\"noopener noreferrer\" target=\"_blank\">open internet stack</a> </strong>through such building blocks.</p>",
+ "conditions": "<p>Projects can be submitted through <a href=\"https://nlnet.nl/propose\" rel=\"noopener noreferrer\" target=\"_blank\">https://NLnet.nl/propose</a>, please check the <a href=\"https://nlnet.nl/restack/guideforapplicants\" rel=\"noopener noreferrer\" target=\"_blank\">guide for applicants</a> and our <a href=\"https://nlnet.nl/foundation/policies/generativeAI/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">Generative AI policy</a> <strong>before</strong> you start writing a proposal - this might save you a lot of work. Anyone can apply, including private individuals and organisations of any type, provided that your proposal has a <a href=\"https://nlnet.nl/OIS/european-dimension/\" rel=\"noopener noreferrer\" target=\"_blank\">clear European dimension</a>. All outcomes should become available under a free and open license.</p><p>There is a <a href=\"https://nlnet.nl/restack/guideforapplicants/#criteria-for-awarding-financial-support\" rel=\"noopener noreferrer\" target=\"_blank\">two stage evaluation process followed by an external review</a>.</p>",
+ "budget": {
+  "total": 7000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "Restack",
+  "name": "Delivering a strong, reproducible next generation Open Internet Stack through strategic digital commons",
+  "topic": "HORIZON-CL4-2025-03-DATA-11"
+ },
+ "callTitle": "Restack Open Call (2027-01R)"
+}

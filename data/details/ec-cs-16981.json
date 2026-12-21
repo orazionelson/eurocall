@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-16981",
+ "conditions": "<p>Tuition waivers for the 2-year MSc in Artificial Intelligence with Affective Computing. Who: EU/EEA/associated-country nationals admitted to the programme. Max per student: half waiver EUR 3,000/yr; full EUR 6,000/yr; Excellence = full waiver + EUR 900/month x Eurostat cost-of-living coefficient. Tuition and living costs only. Merit ranking via the enrolment application. Full call: https://masterschool.28digital.eu/fileadmin/2026/masterschool/fees-funding/2027_FSTP_EMAI4EU.pdf</p>",
+ "budget": {
+  "total": 588000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EMAI4EU",
+  "name": "EMotion Artificial Intelligence specialists for EUrope",
+  "topic": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU"
+ },
+ "callTitle": "Recruitment cycle Cohort 2027"
+}

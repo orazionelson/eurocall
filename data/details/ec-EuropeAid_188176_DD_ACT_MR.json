@@ -1,0 +1,34 @@
+{
+ "id": "ec-EuropeAid_188176_DD_ACT_MR",
+ "budget": {
+  "total": 2600000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "188176",
+ "documents": [
+  {
+   "name": "Ligne directrice AàP Prévention des conflits...",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252347&lang=FR"
+  },
+  {
+   "name": "Annex C - Logical framework",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252349&lang=FR"
+  },
+  {
+   "name": "Annex B - Budget",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252348&lang=FR"
+  },
+  {
+   "name": "Annex D - Identification Form (public law bodies)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252350&lang=FR"
+  },
+  {
+   "name": "Annex D - Identification Form (private or public with",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252351&lang=FR"
+  },
+  {
+   "name": "Annex D - Identification Form (natural person)",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252352&lang=FR"
+  }
+ ]
+}

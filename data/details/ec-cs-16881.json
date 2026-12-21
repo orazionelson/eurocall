@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16881",
+ "description": "<p>The 2nd Open Call will fund up to 16 top-ranked projects aligned with AMALTEA’s mission to modernise the building facade sector.</p><p>Applicants <strong>individual SMEs (including start-ups) </strong>can receive up to <strong>100.000€ for software solutions (9 months Support Programme) and up to 200.000€ for hardware solutions (12 months Support Programme).</strong> Funding is provided as a fixed lump sum, covering up to 70% of eligible costs for SMEs, non-profit legal entities may be funded up to 100% of their eligible costs.</p>",
+ "conditions": "<p><strong>Applicants can submit a proposal through the following website: <a href=\"https://opportunities.getonepass.eu/open-opportunities/amaltea/2nd-opencall\" rel=\"noopener noreferrer\" target=\"_blank\">https://opportunities.getonepass.eu/open-opportunities/amaltea/2nd-opencall</a></strong></p><p>The selection of the Open Call proposals will be carried out through a five-step process:</p><ol><li>Step one: An initial check</li><li>Step two: In/Out Scope Screening</li><li>Step three: External Evaluation</li><li>Step four: Consensus meeting</li><li>Step five: Jury Day</li></ol><p>Selected beneficiaries will undergo a final eligibility check and sign the Sub-grant Agreement before joining the programme.</p>",
+ "budget": {
+  "total": 2500000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "AMALTEA",
+  "name": "Advancing Green Deal Principles in sMart FacAde TechnoLogies for the construcTion sEctor based on AI, Data & Robotics",
+  "topic": "HORIZON-CL4-2024-DIGITAL-EMERGING-01-04"
+ },
+ "callTitle": "AMALTEA 2nd Open Call - Call for SMEs & Start-ups: Innovative Solutions for Sustainable Construction"
+}

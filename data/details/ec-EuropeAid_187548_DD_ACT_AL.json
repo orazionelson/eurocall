@@ -1,0 +1,22 @@
+{
+ "id": "ec-EuropeAid_187548_DD_ACT_AL",
+ "budget": {
+  "total": 1000000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "187548",
+ "documents": [
+  {
+   "name": "Annex C1a Simplified Logical Framework",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2245287&lang=EN"
+  },
+  {
+   "name": "Annex C9 Standard Twinning",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2206887&lang=EN"
+  },
+  {
+   "name": "Annex C1 Twinning Fiche",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2206890&lang=EN"
+  }
+ ]
+}

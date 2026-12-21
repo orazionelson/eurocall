@@ -1,0 +1,42 @@
+{
+ "id": "ec-EuropeAid_187805_ID_ACT_MA",
+ "budget": {
+  "total": 1000000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "187805",
+ "documents": [
+  {
+   "name": "Fiche de jumelage FR",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2228954&lang=EN"
+  },
+  {
+   "name": "annex C9",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2228960&lang=EN"
+  },
+  {
+   "name": "Résumé",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2228950&lang=EN"
+  },
+  {
+   "name": "calendrier indicatif",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2230575&lang=EN"
+  },
+  {
+   "name": "Fiche de jumelage FR",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2228954&lang=FR"
+  },
+  {
+   "name": "annex C9",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2228960&lang=FR"
+  },
+  {
+   "name": "Résumé",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2228950&lang=FR"
+  },
+  {
+   "name": "calendrier indicatif",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2230575&lang=FR"
+  }
+ ]
+}

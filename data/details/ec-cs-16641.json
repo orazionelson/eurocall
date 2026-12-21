@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16641",
+ "description": "<p><a href=\"https://eithealth.eu/opportunity/innovation-validation/\" rel=\"noopener noreferrer\" target=\"_blank\">Innovation Validation Call 2027</a></p>",
+ "conditions": "<p>Step 1: register your organisation in the EU Funding &amp; tender opportunities portal to obtain the nine-digit Participant Identification Code (PIC number). If you do not know if your organisation already has a PIC number, you can verify directly on the EU Portal whether your organisation is already registered. </p><p>• Step 2: apply to the call via EIT Health’s application platform <a href=\"https://apply.eithealth.eu/s_Login.jsp\" rel=\"noopener noreferrer\" target=\"_blank\">EIT Health Application Platform</a> </p>",
+ "budget": {
+  "total": 5100000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EIT Health 26-28",
+  "name": "EIT Health Business Plan 2026-2028",
+  "topic": "HORIZON-EIT-2025-KIC-IBA-H"
+ },
+ "callTitle": "Innovation Validation Call 2027"
+}

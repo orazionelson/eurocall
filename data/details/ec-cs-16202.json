@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-16202",
+ "description": "<p>URJC's UPRAISE Cycle 1 offers 9 grants (€15,000 total) for enrolled students' international learning and mobility: 2 PhD grants and 2 studies/internship/thesis grants, up to €2,500 each; 5 Winter/Summer School or BIP grants, up to €1,000 each. Grants cover 50% of eligible costs; students fund the rest from own or compatible non-EU sources. Activities must align with UPRAISE themes. Lump sums are paid 80% at the start and 20% after verification of completion.</p>",
+ "conditions": "<p>URJC's UPRAISE call offers 9 grants for international mobility: PhD stays, studies, internships, theses, and Winter/Summer Schools or BIPs. Grants cover 50% of eligible costs, up to €2,500 for mobility or €1,000 for schools/BIPs. Eligible URJC students must propose activities aligned with advanced digital skills. Deadlines: 11 January 2027 for Winter School grants (C1.3); 29 January 2027 for PhD stays and studies, internship or thesis grants (C1.1 and C1.2). Full conditions and application form: <a href=\"https://ciberimaginario.es/project/upraise-urjc/\" rel=\"noopener noreferrer\" target=\"_blank\">https://ciberimaginario.es/project/upraise-urjc/</a></p>",
+ "budget": {
+  "total": 15000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "UPRAISE",
+  "name": "Virtual Worlds Innovation Masters: Shaping Future Digital Skills Europe",
+  "topic": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY"
+ },
+ "callTitle": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027 – Universidad Rey Juan Carlos (URJC)"
+}

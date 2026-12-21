@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17181",
+ "description": "<p>Proposals must address at least one (1) of the following:</p><ol><li>Sub-theme 1: Risk and impact assessment and cultural heritage risk preparedness and management </li><li>Sub-theme 2: Managing the loss and damage of cultural heritage impacted by climate change-induced natural hazards</li><li>Sub-theme 3: Traditional, local and Indigenous knowledge systems and practices as resources and frameworks for societal resilience in the context of climate change</li><li>Sub-theme 4: Sustainable governance of the cultural heritage sector</li></ol>",
+ "conditions": "<p>A two-step process will apply, with a mandatory submission of pre-proposals at the first step and submission of full proposals at the second step, via an Electronic Proposal Submission System (EPSS). The submission platform is available at <a href=\"https://epss.proposals.ee/rch/\" rel=\"noopener noreferrer\" target=\"_blank\">RCH EPSS</a>.</p><p>Submission and evaluation procedures are detailed in the Call Announcement available on the RCH Partnership website and on the submission platform.</p>",
+ "budget": {
+  "total": 36512611,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "RCH",
+  "name": "European Partnership for Resilient Cultural Heritage",
+  "topic": "HORIZON-CL2-2025-03-HERITAGE-01"
+ },
+ "callTitle": "Foundations for climate-resilient cultural heritage - Assessing and managing impact and risk, dealing with damage and loss"
+}

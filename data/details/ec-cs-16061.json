@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-16061",
+ "conditions": "<p>Applicants are invited to submit proposals using the<a href=\"https://6740820.app.netsuite.com/app/login/secure/privatelogin.nl?c=6740820\" rel=\"noopener noreferrer\" target=\"_blank\"> EIT Urban Mobility Programmes Portal (NetSuite).</a></p><p>Proposals will be evaluated based on pre-defined evaluation criteria and following the evaluation process described in Section 5 “Evaluation and selection process” of the Call Manual.</p>",
+ "budget": {
+  "total": 18000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "EITUM-BP26-28",
+  "name": "EIT Urban Mobility Business Plan 2026-2028",
+  "topic": "HORIZON-EIT-2025-KIC-IBA-UM"
+ },
+ "callTitle": "Strategic Innovation Open Call"
+}

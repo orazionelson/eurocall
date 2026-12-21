@@ -1,0 +1,26 @@
+{
+ "id": "ec-EuropeAid_187959_DD_ACT_UA",
+ "budget": {
+  "total": 1500000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "187959",
+ "documents": [
+  {
+   "name": "Twinning fiche ESBU_UA 24 UF JH 01 26",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2240205&lang=EN"
+  },
+  {
+   "name": "Annex C9_UA 24 UF JH 01 26",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2240206&lang=EN"
+  },
+  {
+   "name": "Annex C6_UA 24 UF JH 01 26",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2240207&lang=EN"
+  },
+  {
+   "name": "Annex C7_UA 24 UF JH 01 26",
+   "url": "https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2240208&lang=EN"
+  }
+ ]
+}

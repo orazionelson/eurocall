@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17061",
+ "description": "<p>The DIGISOC Scholarship Programme is designed to provide financial support to students participating in the DIGISOC Joint Master’s Programme.</p><p><strong>Disclaimer</strong> This Call for Application and the financial support awarded under it do not constitute an EU action. The Call is launched and administered by the Palacky University in Olomouc in its own name and under its own responsibility. The publication of this Call in the EU Funding &amp; Tenders Portal is made solely for information and visibility purposes.</p>",
+ "conditions": "<p>Detailed information about the Purpose, amount and duration of the DIGISOC Scholarship, the Eligibility Criteria, the Application process, the Awarding Criteria and Evaluation Procedure used by the Evaluation Committee, the Requirements for receiving the scholarship and, finally, the Financial and Disbursement Procedures can be found on the DIGISOC website at this link:</p><p>https://digitalsociety4innovation.eu/wp-content/uploads/2026/10/UPOL-Call-for-Application-DIGISOC-Scholarship-YEAR-1-final.pdf </p>",
+ "budget": {
+  "total": 50000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EURIDICE",
+  "name": "EURopean Inclusive education for Digital society, social Innovation and global CitizEnship",
+  "topic": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU"
+ },
+ "callTitle": "DIGISOC Scholarship Programme - Call for Application - Academic Year 2026/2027 - Issued by the Palacky University in Olomouc (UPOL)"
+}

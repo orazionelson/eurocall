@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17606",
+ "description": "<p>The consortium leader will provide specialised cybersecurity services to three to five eligible SMEs in Romania to support their preparation for compliance with the requirements of the Cyber Resilience Act (Regulation (EU) 2024/2847). Depending on the approved service package, these services may include CRA applicability and gap assessments, technical security assessments, a review of secure software development practices, and training. The maximum project duration is six months.</p><p>Each SME receives the minimis aid in the form of services. The grant covers up to 75% of the approved eligible service value, with the SME contributing at least 25%. Based on the maximum eligible value of each service package and a funding rate of 75%, the corresponding amounts per SME are as follows:</p><ol><li><strong>P1</strong> – EUR 10 000,00 in services, comprising EUR 7 500,00 in aid and an SME contribution of EUR 2 500,00.</li><li><strong>P2</strong> – EUR 25 000,00 in services, comprising EUR 18 750,00 in aid and an SME contribution of EUR 6 250,00.</li><li><strong>P3</strong> – EUR 45 000,00 in services, comprising EUR 33 750,00 in aid and an SME contribution of EUR 11 250,00.</li><li><strong>P4</strong> – EUR 60 000,00 in services, comprising EUR 45 000,00 in aid and an SME contribution of EUR 15 000,00.</li></ol><p>In addition, the final beneficiary SME must cover the following costs in full from its own resources:</p><ol><li>VAT on the services, which is not eligible for funding;</li><li>mandatory project-related information and publicity costs, which are not eligible for funding.</li></ol>",
+ "conditions": "<p>The consortium leader must submit a single application on behalf of the consortium using the link provided on the <a href=\"https://ncc.gov.ro/1/oportunitati-de-finantare/\" rel=\"noopener noreferrer\" target=\"_blank\">NCC-RO website</a>. The application must be signed by the consortium leader’s legal representative using a qualified electronic signature and submitted no later than <strong>1 February 2027 at 16:00:00 CET ( 17:00:00 EET, Bucharest time)</strong>.</p><p>NCC-RO will check applications for administrative compliance and eligibility. Applications that pass these checks undergo a technical and financial evaluation in accordance with the criteria set out in the Applicant Guide.</p>",
+ "budget": {
+  "total": 2000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "NCC-RO",
+  "name": "Strengthening the capacities of the National Coordination Center NCC-RO",
+  "topic": "DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION"
+ },
+ "callTitle": "NCC-RO Open Call 1 – Financial Support for Initial Cyber Resilience Act Compliance Assessments"
+}

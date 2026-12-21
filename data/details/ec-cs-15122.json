@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-15122",
+ "conditions": "<p>The DUT Partnership steps up the game to tackle urban challenges. Through research and innovation and capacity building we enable local authorities and municipalities, service and infrastructure providers, and citizens to translate global strategies into local action.</p><p>We develop the skills and tools to make urban change happen and boost the urgently needed urban transformations towards a sustainable future with enhanced quality of life in cities.</p><p>In Stage 1, the transnational application (pre-proposal) must be submitted via the <a href=\"https://uefiscdi-direct.ro/\" rel=\"noopener noreferrer\" target=\"_blank\">transnational submission</a> system by <strong>13:00 CET on November 17, 2026. </strong>Some participating Funding Agencies may have additional (sometimes differing) national submissions. The submitted pre-proposals will be checked for national and transnational eligibility. Eligible pre-proposals will be evaluated by an independent panel of experts. Finally, based on the ranking lists put together by these experts, a number of pre-proposals will be invited to submit a full proposal in Stage 2.</p><p>In Stage 2, the transnational application (full proposal) must be submitted via the <a href=\"https://uefiscdi-direct.ro/\" rel=\"noopener noreferrer\" target=\"_blank\">transnational submission</a> system by <strong>13:00 PM CEST on April 15, 2027</strong>. Some participating Funding Agencies may have additional (sometimes differing) national submissions. The submitted full proposals will be checked for national and transnational eligibility. Eligible full proposals will be evaluated by an independent panel of experts. Finally, based on the ranking lists put together by these experts, a number of full proposals will be suggested for funding.</p>",
+ "budget": {
+  "total": 80000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "DUT",
+  "name": "European Partnership Driving Urban Transitions",
+  "topic": "HORIZON-CL5-2021-D2-01-16"
+ },
+ "callTitle": "Driving Urban Transitions (DUT) Call 2026"
+}

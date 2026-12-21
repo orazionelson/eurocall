@@ -1,0 +1,982 @@
+{
+ "@components": null,
+ "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia",
+ "@type": "Bando",
+ "UID": "5b37c20f73014be9b1478552014e8e6f",
+ "allow_discussion": false,
+ "apertura_bando": "2026-10-12T09:00:00",
+ "approfondimento": [],
+ "area_responsabile": [],
+ "bando_state": [
+  "open",
+  "Attivo"
+ ],
+ "changeNote": "",
+ "chiusura_procedimento_bando": null,
+ "cig": null,
+ "contributors": [],
+ "created": "2023-10-18T12:07:29+00:00",
+ "creators": [],
+ "description": "Pr Fesr 2021-2027 Priorità 2 - Contributi alle imprese e alle Esco",
+ "design_italia_meta_type": "Bando",
+ "destinatari": [
+  {
+   "title": "Grandi imprese",
+   "token": "Grandi imprese"
+  },
+  {
+   "title": "Micro imprese",
+   "token": "Micro imprese"
+  },
+  {
+   "title": "Piccole imprese",
+   "token": "Piccole imprese"
+  },
+  {
+   "title": "Medie imprese",
+   "token": "Medie imprese"
+  }
+ ],
+ "effective": "2023-11-08T09:04:00+00:00",
+ "ente_bando": null,
+ "exclude_from_nav": false,
+ "exclude_from_search": false,
+ "expires": null,
+ "finanziato": true,
+ "id": "fondo-energia",
+ "is_folderish": true,
+ "items": [
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/presentazione-domanda-1",
+   "@type": "Bando Folder Deepening",
+   "Date": "2023-11-08T10:04:00+01:00",
+   "Subject": [],
+   "UID": "d0ecf0e011e24c02b7390a20b9f941fb",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2023-11-08T09:04:00+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": true,
+   "id": "presentazione-domanda-1",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Presentazione domanda",
+   "type_title": "Cartella Approfondimento"
+  }
+ ],
+ "items_total": 1,
+ "language": {
+  "title": "Italiano (it)",
+  "token": "it"
+ },
+ "layout": "view",
+ "lock": null,
+ "materie": [],
+ "modified": "2026-11-27T14:32:18+00:00",
+ "next_item": {},
+ "opengraph_description": null,
+ "opengraph_image": null,
+ "opengraph_title": null,
+ "parent": {
+  "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023",
+  "@type": "Document",
+  "Date": "2023-03-09T15:22:00+01:00",
+  "Subject": [],
+  "UID": "9ebdb1fe2506415ebd77dbd29ad321d9",
+  "[elevated]": null,
+  "description": "",
+  "design_italia_meta_type": "Pagina",
+  "effective": "2023-03-09T14:22:00+00:00",
+  "enhanced_links_enabled": null,
+  "getObjSize": null,
+  "has_children": true,
+  "id": "2023",
+  "image_field": null,
+  "image_scales": {},
+  "mime_type": null,
+  "review_state": "published",
+  "title": "2023",
+  "type_title": "Pagina"
+ },
+ "preview_caption": null,
+ "preview_image": {
+  "content-type": "image/jpeg",
+  "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-768-1d4026738629464f68bf142102c1052b.jpeg",
+  "filename": "5a80d010-e648-4e63-993e-5296033e65c7.jpeg",
+  "height": 376,
+  "scales": {
+   "great": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-1200-a8f89dd475bc4f72dd2f6bc15ab6aad8.jpeg",
+    "height": 376,
+    "width": 768
+   },
+   "huge": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-1600-273cc12947a88f406320ea12fa2e2e3f.jpeg",
+    "height": 376,
+    "width": 768
+   },
+   "icon": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-32-541ecb5bf472f628aa7a0be8c359bd16.jpeg",
+    "height": 15,
+    "width": 32
+   },
+   "large": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-800-9a40a7f2d6df083af6570bcd1d5351eb.jpeg",
+    "height": 376,
+    "width": 768
+   },
+   "larger": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-1000-d607b1fe2dd675d3c0b729fb04d00971.jpeg",
+    "height": 376,
+    "width": 768
+   },
+   "listing": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-16-9e85add84bcf59f6f5dd43e0bbd597e2.jpeg",
+    "height": 7,
+    "width": 16
+   },
+   "midi": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-300-cbdc4f42a430e38e6a0bd2a1a6fe9411.jpeg",
+    "height": 146,
+    "width": 300
+   },
+   "mini": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-200-cdf93e78d6a28c882c8e94ae53a4be9a.jpeg",
+    "height": 97,
+    "width": 200
+   },
+   "preview": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-400-97f6dfbeae24cdeccb2d0b15159a234e.jpeg",
+    "height": 195,
+    "width": 400
+   },
+   "teaser": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-600-92c32f426a910a7f63b2f4666c447f84.jpeg",
+    "height": 293,
+    "width": 600
+   },
+   "thumb": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-128-b75454139d8409cc864430822a1bbf60.jpeg",
+    "height": 62,
+    "width": 128
+   },
+   "tile": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/@@images/preview_image-64-052050252f0f7e7b497727f673b0511a.jpeg",
+    "height": 31,
+    "width": 64
+   }
+  },
+  "size": 38101,
+  "width": 768
+ },
+ "previous_item": {},
+ "relatedItems": [],
+ "review_state": "published",
+ "riferimenti": null,
+ "riferimenti_bando": {
+  "blocks": {
+   "fa29ded9-5a11-4761-9055-1af68fea288a": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "fa29ded9-5a11-4761-9055-1af68fea288a"
+   ]
+  }
+ },
+ "rights": null,
+ "scadenza_bando": "2027-01-28T11:00:00+00:00",
+ "scadenza_domande_bando": null,
+ "seo_canonical_url": null,
+ "seo_description": null,
+ "seo_noindex": null,
+ "seo_title": null,
+ "subjects": [
+  "Strumenti finanziari",
+  "energia",
+  "FESR",
+  "Pr Fesr 2021-2027",
+  "Priorita 2"
+ ],
+ "text": {
+  "blocks": {
+   "121739ee-4923-4af9-8978-e07d74764d08": {
+    "@type": "slate",
+    "plaintext": "\nSono ammesse le seguenti tipologie di intervento:\nEfficientamento energetico delle imprese\nRealizzazione di impianti di produzione di energia da fonti rinnovabili per l’autoconsumo\nMiglioramento ed adeguamento sismico in associazione ad interventi energetici\nCircolarità dei processi e lo sviluppo di impianti di economia circolare\n",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "Sono ammesse le seguenti tipologie di intervento:"
+         }
+        ],
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "text": "Efficientamento energetico delle imprese"
+         }
+        ],
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "text": "Realizzazione di impianti di produzione di energia da fonti rinnovabili per l’autoconsumo"
+         }
+        ],
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "text": "Miglioramento ed adeguamento sismico in associazione ad interventi energetici"
+         }
+        ],
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "text": "Circolarità dei processi e lo sviluppo di impianti di economia circolare"
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "31a7fff8-529c-4f52-81db-e7cb89c9e787": {
+    "@type": "slate",
+    "plaintext": "I destinatari dell’agevolazione sono rappresentati dalle imprese di qualsiasi dimensione e dalle Esco.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "I destinatari dell’agevolazione sono rappresentati dalle imprese di qualsiasi dimensione e dalle Esco."
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "3a844501-770e-46c9-9473-523d299f600f": {
+    "@type": "slate",
+    "plaintext": "La Regione Emilia-Romagna ha costituito con delibera di Giunta regionale n. 194 del 13 febbraio 2023 , il Fondo regionale Multiscopo di finanza agevolata, che per il settore energia intende sostenere gli interventi di green economy, volti a favorire i processi di efficientamento energetico nelle imprese, l’autoproduzione di energia da fonti rinnovabili al fine di aumentarne la competitività, l’adeguamento sismico degli edifici e lo sviluppo di processi di economia circolare.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "La Regione Emilia-Romagna ha costituito con "
+       },
+       {
+        "children": [
+         {
+          "text": "delibera di Giunta regionale n. 194 del 13 febbraio 2023"
+         }
+        ],
+        "data": {
+         "target": null,
+         "title": null,
+         "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=GPG/2022/2372&ENTE=1"
+        },
+        "type": "link"
+       },
+       {
+        "text": ", il "
+       },
+       {
+        "children": [
+         {
+          "text": "Fondo regionale Multiscopo"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " di finanza agevolata, che per il settore energia intende sostenere gli interventi di green economy, volti a favorire i processi di efficientamento energetico nelle imprese, l’autoproduzione di energia da fonti rinnovabili al fine di aumentarne la competitività, l’adeguamento sismico degli edifici e lo sviluppo di processi di economia circolare."
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "3a9a124e-d82b-4820-a12e-1d1a6372a9ff": {
+    "@type": "slate",
+    "plaintext": "✅ compilare la domanda;\n✅ caricare la documentazione richiesta;\n✅ salvare e verificare tutti i dati inseriti. Dal 12 ottobre 2026 sarà invece possibile procedere con l' invio definitivo della domanda , che determinerà l'acquisizione del protocollo e l'ordine cronologico di presentazione",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "✅ compilare la domanda;\n✅ caricare la documentazione richiesta;\n✅ salvare e verificare tutti i dati inseriti.\n"
+       },
+       {
+        "children": [
+         {
+          "text": "Dal 12 ottobre 2026"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " sarà invece possibile procedere con l'"
+       },
+       {
+        "children": [
+         {
+          "text": "invio definitivo della domanda"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ", che determinerà l'acquisizione del protocollo e l'ordine cronologico di presentazione"
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "3b9f9b4a-5569-48cf-995f-8ef0ed59cc9a": {
+    "@type": "slate",
+    "plaintext": " Compilazione domanda on line  Linee guida e modulistica    Webinar di presentazione del bando dell'11/11/2026 ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Compilazione domanda on line"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fondoenergia.artigiancredito.it/account/login/?backurl=%7e%2fdomanda-online%2f%3fidC%3d61749&backurlchk=1091896479&idC=61757"
+        },
+        "type": "link"
+       },
+       {
+        "text": "\n"
+       },
+       {
+        "children": [
+         {
+          "text": "Linee guida e modulistica "
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fondoenergia.artigiancredito.it/modulistica/?idC=61742"
+        },
+        "type": "link"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": ""
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " \n"
+       },
+       {
+        "children": [
+         {
+          "text": "Webinar di presentazione del bando dell'11/11/2026"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2023/fondo-energia/presentazione-domanda-1/webinar-di-presentazione-del-bando-11-11-2026"
+        },
+        "type": "link"
+       },
+       {
+        "text": " "
+       }
+      ],
+      "styleName": "blockquote-card",
+      "type": "blockquote"
+     }
+    ]
+   },
+   "3e6a3a5b-6f97-4bec-b3d7-c1033b36d613": {
+    "@type": "slate",
+    "plaintext": "Il Fondo interviene concedendo finanziamenti a tasso agevolato con provvista mista, derivante per il 75% dalle risorse pubbliche del Fondo e per il restante 25% da risorse messe a disposizione degli Istituti di credito convenzionati. I finanziamenti, nella forma tecnica di mutuo chirografario, possono avere la durata massima di 96 mesi (incluso un preammortamento massimo di 18 mesi), ed importo ricompreso tra un minimo di 25mila euro ad un massimo di 1 milione di euro. È finanziabile il 100% del progetto presentato. L’onere effettivo degli interessi a carico dell’impresa beneficiaria, è pari alla media ponderata fra i due seguenti tassi:",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Il Fondo interviene concedendo finanziamenti a tasso agevolato con provvista mista, derivante per il "
+       },
+       {
+        "children": [
+         {
+          "text": "75%"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " dalle "
+       },
+       {
+        "children": [
+         {
+          "text": "risorse pubbliche"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del Fondo e per il restante "
+       },
+       {
+        "children": [
+         {
+          "text": "25%"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " da risorse messe a disposizione degli "
+       },
+       {
+        "children": [
+         {
+          "text": "Istituti di credito convenzionati.\n"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": "I finanziamenti, nella forma tecnica di mutuo chirografario, possono avere la "
+       },
+       {
+        "children": [
+         {
+          "text": "durata"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " massima di "
+       },
+       {
+        "children": [
+         {
+          "text": "96 mesi"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " (incluso un preammortamento massimo di 18 mesi), ed importo ricompreso tra un minimo di 25mila euro ad un massimo di 1 milione di euro. È finanziabile il 100% del progetto presentato. L’onere effettivo degli interessi a carico dell’impresa beneficiaria, è pari alla media ponderata fra i due seguenti tassi:"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "3fb63265-ad1e-4976-851e-cf61c6fac392": {
+    "@type": "slate",
+    "plaintext": "\nTasso di interesse pari allo 0,00% a valere sulla parte di finanziamento avente provvista pubblica (75%);\nTasso di interesse pari all’Euribor 6 mesi mmp + spread massimo del 4,99% per la parte di finanziamento con provvista bancaria (25%).\n",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "Tasso di interesse pari allo 0,00% a valere sulla parte di finanziamento avente provvista pubblica (75%);"
+         }
+        ],
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "text": "Tasso di interesse pari all’Euribor 6 mesi mmp + spread massimo del 4,99% per la parte di finanziamento con provvista bancaria (25%)."
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "5dcb976f-3412-4ede-a44c-09d8fc536e1e": {
+    "@type": "slate",
+    "plaintext": "Progetti finanziabili",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Progetti finanziabili"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "6de44b61-3a41-4985-a686-b35750c08b2d": {
+    "@type": "slate",
+    "plaintext": "Le domande possono essere presentate a partire dalle ore 11 del 12 ottobre 2026 , fino alle ore 12 del 28 gennaio 2027   salvo chiusura anticipata per esaurimento fondi.\nPer agevolare imprese, consulenti e professionisti nella predisposizione delle richieste di finanziamento, da quest'anno sarà possibile precaricare le domande in piattaforma prima dell'apertura dello sportello . Dal 5 ottobre 2026 alle ore 11:00 sarà attiva la procedura che consentirà di:",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Le domande possono essere presentate a partire dalle "
+       },
+       {
+        "children": [
+         {
+          "text": "ore 11"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del "
+       },
+       {
+        "children": [
+         {
+          "text": "12 ottobre 2026"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ", fino alle "
+       },
+       {
+        "children": [
+         {
+          "text": "ore 12"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del "
+       },
+       {
+        "children": [
+         {
+          "text": "28 gennaio 2027"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": ""
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " salvo chiusura anticipata per esaurimento fondi.\nPer agevolare imprese, consulenti e professionisti nella predisposizione delle richieste di finanziamento, da quest'anno sarà possibile "
+       },
+       {
+        "children": [
+         {
+          "text": "precaricare le domande in piattaforma prima dell'apertura dello sportello"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ".\n"
+       },
+       {
+        "children": [
+         {
+          "text": "Dal 5 ottobre 2026 alle ore 11:00"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " sarà attiva la procedura che consentirà di:"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "8e31f0a7-69f4-4b52-a9e9-95f5ff526bfa": {
+    "@type": "callout_block",
+    "color": "danger",
+    "icon": "it-info-circle",
+    "style": "base",
+    "text": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "Il Comitato di Gestione del Fondo Multiscopo "
+         },
+         {
+          "children": [
+           {
+            "text": "ha approvato la proroga"
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": " dei termini per la presentazione delle domande attualmente fissata al 30/11/2026.\nIl "
+         },
+         {
+          "children": [
+           {
+            "text": "nuovo termine"
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": " per la presentazione delle domande è fissato "
+         },
+         {
+          "children": [
+           {
+            "text": "alle ore 12:00 del 28 gennaio 2027"
+           }
+          ],
+          "type": "b"
+         },
+         {
+          "text": ", salvo esaurimento anticipato delle risorse disponibili"
+         },
+         {
+          "children": [
+           {
+            "text": "\n"
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": ""
+         }
+        ],
+        "styleName": null,
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "text": ""
+         },
+         {
+          "children": [
+           {
+            "text": ""
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": "Per agevolare imprese, consulenti e professionisti nella predisposizione delle richieste di finanziamento, da quest'anno sarà possibile "
+         },
+         {
+          "children": [
+           {
+            "text": "precaricare le domande in piattaforma prima dell'apertura dello sportello"
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": ".\n"
+         },
+         {
+          "children": [
+           {
+            "text": "Dal 5 ottobre 2026 alle ore 11:00"
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": " sarà attiva la procedura che consentirà di:\n✅ compilare la domanda;\n✅ caricare la documentazione richiesta;\n✅ salvare e verificare tutti i dati inseriti.\n"
+         },
+         {
+          "children": [
+           {
+            "text": "Dal 12 ottobre 2026"
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": " sarà invece possibile procedere con l'"
+         },
+         {
+          "children": [
+           {
+            "text": "invio definitivo della domanda"
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": ", che determinerà l'acquisizione del protocollo e l'ordine cronologico di presentazione\n"
+         }
+        ],
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "text": ""
+         },
+         {
+          "children": [
+           {
+            "text": ""
+           }
+          ],
+          "type": "strong"
+         },
+         {
+          "text": "Precisazioni sulle caratteristiche del regime di aiuti - "
+         },
+         {
+          "children": [
+           {
+            "text": "Determinazione n. 26159 del 12/12/2023"
+           }
+          ],
+          "data": {
+           "target": null,
+           "title": null,
+           "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=leggi&cod_protocollo=DPG/2023/26944&ENTE=1"
+          },
+          "type": "link"
+         },
+         {
+          "text": " "
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ],
+    "title": "Avvisi"
+   },
+   "9cf61877-2ad4-42c6-b4b6-9bb7d2c89bd4": {
+    "@type": "slate",
+    "plaintext": "\nI dati dei beneficiari sono pubblicati in formato aperto ed elaborati ai fini della prevenzione di frodi e irregolarità\nObblighi di pubblicazione per i beneficiari di contributi\n",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "I dati dei beneficiari sono pubblicati in "
+         },
+         {
+          "children": [
+           {
+            "text": "formato aperto"
+           }
+          ],
+          "data": {
+           "target": null,
+           "title": null,
+           "url": "https://fesr.regione.emilia-romagna.it/2021-2027/progetti/dati-dei-progetti-in-formato-aperto"
+          },
+          "type": "link"
+         },
+         {
+          "text": " ed elaborati ai fini della "
+         },
+         {
+          "children": [
+           {
+            "text": "prevenzione di frodi e irregolarità"
+           }
+          ],
+          "data": {
+           "target": null,
+           "title": null,
+           "url": "https://fesr.regione.emilia-romagna.it/por-fesr/arachne-valutazione-del-rischio-di-frode"
+          },
+          "type": "link"
+         }
+        ],
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "children": [
+           {
+            "text": "Obblighi di pubblicazione per i beneficiari di contributi"
+           }
+          ],
+          "data": {
+           "target": null,
+           "title": null,
+           "url": "https://fesr.regione.emilia-romagna.it/opportunita/obblighi-pubblicazione-beneficiari/obblighi-pubblicazione-beneficiari"
+          },
+          "type": "link"
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "c116e81e-0b11-4f15-b56a-310d41a058bd": {
+    "@type": "slate",
+    "plaintext": "Il Fondo concede anche un contributo a fondo perduto per il rimborso delle spese tecniche sostenute dall’impresa per la preparazione ed il supporto tecnico del progetto, pari ad un massimo del 12,5% della quota pubblica del finanziamento",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Il Fondo concede anche un contributo a fondo perduto per il rimborso delle spese tecniche sostenute dall’impresa per la preparazione ed il supporto tecnico del progetto, pari ad un massimo del 12,5% della quota pubblica del finanziamento"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "d4bf769d-d97a-40d9-ae2b-831958d9c517": {
+    "@type": "slate",
+    "hidden": false,
+    "plaintext": "Trattamento dei dati",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Trattamento dei dati"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "d93cf17b-8041-41d8-977d-319e6a52add8": {
+    "@type": "slate",
+    "plaintext": "Presentazione domanda",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Presentazione domanda"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "ed44c593-e140-4539-ba42-0544a1f76cbb": {
+    "@type": "slate",
+    "plaintext": "Beneficiari",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Beneficiari"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "f844f539-64c3-4503-9750-4401200c021d": {
+    "@type": "slate",
+    "plaintext": "Contributo concedibile",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Contributo concedibile"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "8e31f0a7-69f4-4b52-a9e9-95f5ff526bfa",
+    "3a844501-770e-46c9-9473-523d299f600f",
+    "ed44c593-e140-4539-ba42-0544a1f76cbb",
+    "31a7fff8-529c-4f52-81db-e7cb89c9e787",
+    "5dcb976f-3412-4ede-a44c-09d8fc536e1e",
+    "121739ee-4923-4af9-8978-e07d74764d08",
+    "f844f539-64c3-4503-9750-4401200c021d",
+    "3e6a3a5b-6f97-4bec-b3d7-c1033b36d613",
+    "3fb63265-ad1e-4976-851e-cf61c6fac392",
+    "c116e81e-0b11-4f15-b56a-310d41a058bd",
+    "d93cf17b-8041-41d8-977d-319e6a52add8",
+    "6de44b61-3a41-4985-a686-b35750c08b2d",
+    "3a9a124e-d82b-4820-a12e-1d1a6372a9ff",
+    "3b9f9b4a-5569-48cf-995f-8ef0ed59cc9a",
+    "d4bf769d-d97a-40d9-ae2b-831958d9c517",
+    "9cf61877-2ad4-42c6-b4b6-9bb7d2c89bd4"
+   ]
+  }
+ },
+ "text_extended": {
+  "blocks": {
+   "708ae2e9-cf6e-4622-9941-b62f5e49d78d": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "708ae2e9-cf6e-4622-9941-b62f5e49d78d"
+   ]
+  }
+ },
+ "tipologia_bando": {
+  "title": "Agevolazioni, finanziamenti, contributi",
+  "token": "Agevolazioni, finanziamenti, contributi"
+ },
+ "title": "Fondo Energia",
+ "type_title": "Bando",
+ "ufficio_responsabile": [],
+ "update_note": null,
+ "version": "current",
+ "versioning_enabled": true,
+ "working_copy": null,
+ "working_copy_of": null
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17044",
+ "description": "<p>With this JTC, EP PerMed will fund research projects in human health on Cell and Gene Therapies (CGT) for PM approaches. <strong>Proposals must focus on the</strong> <strong>development and validation of an innovative and novel CGT for PM.</strong></p><p>At least one of the following approaches must be employed:</p><ol><li><strong>Somatic cell therapeutics</strong>;</li><li><strong>Gene therapeutics</strong>;</li><li><strong>Combined cell- and gene therapeutics</strong>;</li><li><strong>Novel biological products.</strong></li></ol><p>For the entire scope, please consult the Call Text: <strong><a href=\"https://www.eppermed.eu/funding-projects/calls/jtc2027/\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.eppermed.eu/funding-projects/calls/jtc2027/</a></strong>.</p>",
+ "conditions": "<p><strong>All information and documents concerning the EP PerMed Joint Transnational Call (JTC) 2027, including the call text outlining the aims and scope of the call, the Guidelines for Applicants document, the pre-proposal form, etc. can be found here: <a href=\"https://www.eppermed.eu/funding-projects/calls/jtc2027/\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.eppermed.eu/funding-projects/calls/jtc2027/</a></strong>. </p><p>Electronic submission system: <strong><a href=\"https://ptoutline.eu/app/eppermed2027\" rel=\"noopener noreferrer\" target=\"_blank\">https://ptoutline.eu/app/eppermed2027</a>.</strong></p><p>Deadline to submit pre-proposals: <strong>20 January 2027 (14:00, CET)</strong></p><p>Deadline to submit full proposals: <strong>25 May 2027 (14:00, CEST)</strong></p>",
+ "budget": {
+  "total": 37000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EP PerMed",
+  "name": "European Partnership for Personalised Medicine",
+  "topic": "HORIZON-HLTH-2023-CARE-08-01"
+ },
+ "callTitle": "Cell and Gene Therapy for Personalised Medicine (CGT4PM2027)"
+}

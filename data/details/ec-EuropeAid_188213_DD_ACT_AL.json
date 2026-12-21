@@ -1,0 +1,22 @@
+{
+ "id": "ec-EuropeAid_188213_DD_ACT_AL",
+ "budget": {
+  "total": 2000000,
+  "currency": "EUR"
+ },
+ "callIdentifier": "188213",
+ "documents": [
+  {
+   "name": "Annex C1 - Twinning Fiche",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252644&lang=EN"
+  },
+  {
+   "name": "Annex C1 a - Twinning Fiche - Simplified Logical Framework",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252646&lang=EN"
+  },
+  {
+   "name": "Annex C9 - Twinning Fiche - Publication of the Call",
+   "url": "https://webgate.ec.europa.eu/prospect/noauth/externalDocumentDownload.htm?id=2252647&lang=EN"
+  }
+ ]
+}

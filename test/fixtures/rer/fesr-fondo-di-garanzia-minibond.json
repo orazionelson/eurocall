@@ -1,0 +1,604 @@
+{
+ "@components": null,
+ "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond",
+ "@type": "Bando",
+ "UID": "aad6b39746264f039ca653bae88ca21c",
+ "allow_discussion": false,
+ "apertura_bando": null,
+ "approfondimento": [],
+ "area_responsabile": [],
+ "bando_state": [
+  "open",
+  "Attivo"
+ ],
+ "changeNote": "",
+ "chiusura_procedimento_bando": null,
+ "cig": null,
+ "contributors": [],
+ "created": "2024-02-29T15:20:54+00:00",
+ "creators": [],
+ "description": "Pr Fesr 2021-2027, Priorità 1 e 2 - Agevolazioni per le imprese",
+ "design_italia_meta_type": "Bando",
+ "destinatari": [
+  {
+   "title": "Piccole imprese",
+   "token": "Piccole imprese"
+  },
+  {
+   "title": "Medie imprese",
+   "token": "Medie imprese"
+  }
+ ],
+ "effective": "2024-03-11T10:05:00+00:00",
+ "ente_bando": null,
+ "exclude_from_nav": false,
+ "exclude_from_search": false,
+ "expires": null,
+ "finanziato": true,
+ "id": "fondo-di-garanzia-minibond",
+ "is_folderish": true,
+ "items": [],
+ "items_total": 0,
+ "language": {
+  "title": "Italiano (it)",
+  "token": "it"
+ },
+ "layout": "view",
+ "lock": null,
+ "materie": [],
+ "modified": "2026-02-26T10:07:23+00:00",
+ "next_item": {},
+ "opengraph_description": null,
+ "opengraph_image": null,
+ "opengraph_title": null,
+ "parent": {
+  "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024",
+  "@type": "Document",
+  "Date": "2024-02-06T10:56:00+01:00",
+  "Subject": [],
+  "UID": "07f5743b242e450ea6a7f8e1d54a6e25",
+  "[elevated]": null,
+  "description": "",
+  "design_italia_meta_type": "Pagina",
+  "effective": "2024-02-06T09:56:00+00:00",
+  "enhanced_links_enabled": null,
+  "getObjSize": null,
+  "has_children": true,
+  "id": "2024",
+  "image_field": null,
+  "image_scales": {},
+  "mime_type": null,
+  "review_state": "published",
+  "title": "2024",
+  "type_title": "Pagina"
+ },
+ "preview_caption": null,
+ "preview_image": {
+  "content-type": "image/jpeg",
+  "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-768-1e13749ee3fa032ca1dc7f299fe85849.jpeg",
+  "filename": "b08cb9fe-2a61-4046-aef7-5ae6b2662e8f.jpeg",
+  "height": 512,
+  "scales": {
+   "great": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-1200-c8564865264292ee8eb6f6c4e87f1394.jpeg",
+    "height": 512,
+    "width": 768
+   },
+   "huge": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-1600-902df8bc35e4eec92493ffe9bdab0521.jpeg",
+    "height": 512,
+    "width": 768
+   },
+   "icon": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-32-bf17b2d6680731a00c68871535beabef.jpeg",
+    "height": 21,
+    "width": 32
+   },
+   "large": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-800-a763b919e76c4772be7bac399135fd83.jpeg",
+    "height": 512,
+    "width": 768
+   },
+   "larger": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-1000-fd444f7d885406cdbb894cc48811c686.jpeg",
+    "height": 512,
+    "width": 768
+   },
+   "listing": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-16-3c821cd1a16563edeaa4945db895fda1.jpeg",
+    "height": 10,
+    "width": 16
+   },
+   "midi": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-300-de9c320b1c0f1a94f6bfcbbf6d98ce76.jpeg",
+    "height": 200,
+    "width": 300
+   },
+   "mini": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-200-d56c4aa267e96fbb57d40106ecac9717.jpeg",
+    "height": 133,
+    "width": 200
+   },
+   "preview": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-400-ab5252bfc69603251d3c11349e793e0f.jpeg",
+    "height": 266,
+    "width": 400
+   },
+   "teaser": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-600-f5f76f4283b83ca394ebf90ced5b268f.jpeg",
+    "height": 400,
+    "width": 600
+   },
+   "thumb": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-128-4b7d7d84e80d3a50f5672874433d68ab.jpeg",
+    "height": 85,
+    "width": 128
+   },
+   "tile": {
+    "download": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2024/fondo-di-garanzia-minibond/@@images/preview_image-64-9936e5aa6db041a81585093478b79b55.jpeg",
+    "height": 42,
+    "width": 64
+   }
+  },
+  "size": 39265,
+  "width": 768
+ },
+ "previous_item": {},
+ "relatedItems": [],
+ "review_state": "published",
+ "riferimenti": null,
+ "riferimenti_bando": {
+  "blocks": {
+   "8078e57a-b43b-4158-9c64-4394eaabde9e": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "8078e57a-b43b-4158-9c64-4394eaabde9e"
+   ]
+  }
+ },
+ "rights": null,
+ "scadenza_bando": null,
+ "scadenza_domande_bando": null,
+ "seo_canonical_url": null,
+ "seo_description": null,
+ "seo_noindex": null,
+ "seo_title": null,
+ "subjects": [
+  "Strumenti finanziari",
+  "FESR",
+  "Pr Fesr 2021-2027",
+  "Priorita 2",
+  "Priorita 1",
+  "Finanza"
+ ],
+ "text": {
+  "blocks": {
+   "00c0e4c3-7060-4ba3-86be-a823ca7c4135": {
+    "@type": "slate",
+    "plaintext": "\nMinibond emessi da Imprese operanti in Emilia-Romagna e garantiti dal cash collateral vengono sottoscritti o acquistati da uno Spv - Special purpose vehicle (società veicolo - società di cartolarizzazione del credito) Società che ha per oggetto esclusivo l'acquisto di finanziamenti o altre attività finanziarie cedute da banche o da altri intermediari (finanziatori cedenti) e che, a fronte di queste operazioni, emette titoli negoziabili sul mercato che li costituisce in portafoglio e ne finanzia la sottoscrizione o l’acquisizione mediante l’emissione di note le quali vengono sottoscritte dagli Investitori.\nLo strumento è attuato attraverso la logica di portafoglio secondo la quale i minibond vengono sottoscritti da un Spv e ha la finalità di rendere disponibili alle Imprese risorse finanziarie.\n",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": "Minibond emessi da Imprese operanti in Emilia-Romagna e garantiti dal cash collateral vengono sottoscritti o acquistati da uno Spv - Special purpose vehicle (società veicolo - società di cartolarizzazione del credito) Società che ha per oggetto esclusivo l'acquisto di finanziamenti o altre attività finanziarie cedute da banche o da altri intermediari (finanziatori cedenti) e che, a fronte di queste operazioni, emette titoli negoziabili sul mercato che li costituisce in portafoglio e ne finanzia la sottoscrizione o l’acquisizione mediante l’emissione di note le quali vengono sottoscritte dagli Investitori."
+         }
+        ],
+        "type": "li"
+       },
+       {
+        "children": [
+         {
+          "text": "Lo strumento è attuato attraverso la logica di portafoglio secondo la quale i minibond vengono sottoscritti da un Spv e ha la finalità di rendere disponibili alle Imprese risorse finanziarie."
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     }
+    ]
+   },
+   "02e3b658-a051-425b-a183-abef8784e991": {
+    "@type": "slate",
+    "plaintext": " Obblighi di pubblicazione per i beneficiari di contributi ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Obblighi di pubblicazione per i beneficiari di contributi"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/per-i-beneficiari/obblighi-pubblicazione-beneficiari"
+        },
+        "type": "link"
+       },
+       {
+        "text": " "
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "2a080b42-fdef-4929-a1d8-168ad510d055": {
+    "@type": "slate",
+    "plaintext": "Presentazione domanda",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Presentazione domanda"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "5d4d6af8-8564-410d-97d9-d151b647c527": {
+    "@type": "slate",
+    "plaintext": "La Regione Emilia-Romagna ha costituito con delibera di Giunta regionale n. 291 del 28 febbraio 2023 , il Fondo regionale di garanzia Minibond di finanza agevolata, finalizzato a sostenere con risorse pubbliche il collocamento presso investitori istituzionali di un portafoglio di Minibond (Basket bond Emilia-Romagna) emessi da Imprese dell’Emilia-Romagna.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "La Regione Emilia-Romagna ha costituito con "
+       },
+       {
+        "children": [
+         {
+          "text": "delibera di Giunta regionale n. 291 del 28 febbraio 2023"
+         }
+        ],
+        "data": {
+         "target": null,
+         "title": null,
+         "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=GPG/2023/238&ENTE=1"
+        },
+        "type": "link"
+       },
+       {
+        "text": ", il Fondo regionale di garanzia Minibond di finanza agevolata, finalizzato a sostenere con risorse pubbliche il collocamento presso investitori istituzionali di un portafoglio di Minibond (Basket bond Emilia-Romagna) emessi da Imprese dell’Emilia-Romagna."
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "73491fad-6c7b-4c36-a04a-473a901790dd": {
+    "@type": "slate",
+    "plaintext": "I destinatari dell’agevolazione sono rappresentati da PMI aventi le caratteristiche indicate nella documentazione indicata dall’Arranger sul sito dedicato e secondo la tabella 1 allegato A alla Delibera regionale n. 291/2023",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "I destinatari dell’agevolazione sono rappresentati da PMI aventi le caratteristiche indicate nella documentazione indicata dall’Arranger sul sito dedicato e secondo la tabella 1 allegato A alla Delibera regionale n. 291/2023"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "a2fa7407-17de-45ce-9959-d7054c497ea1": {
+    "@type": "slate",
+    "plaintext": "Beneficiari",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Beneficiari"
+       }
+      ],
+      "type": "h5"
+     }
+    ]
+   },
+   "b29cdfce-d67f-473c-b02f-e80b88589ee9": {
+    "@type": "slate",
+    "plaintext": "Trattamento dei dati",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Trattamento dei dati"
+       }
+      ],
+      "type": "h5"
+     }
+    ]
+   },
+   "bcb5ff16-6071-41ba-b1d1-70cc1ddba123": {
+    "@type": "slate",
+    "plaintext": "Agevolazione",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Agevolazione"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "bf9d2429-e227-4104-b934-48e10c03fcd6": {
+    "@type": "slate",
+    "plaintext": "I dati dei beneficiari sono pubblicati in formato aperto ed elaborati ai fini della prevenzione di frodi e irregolarità ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "I dati dei beneficiari sono pubblicati in "
+       },
+       {
+        "children": [
+         {
+          "text": "formato aperto"
+         }
+        ],
+        "data": {
+         "target": null,
+         "title": null,
+         "url": "https://fesr.regione.emilia-romagna.it/progetti-attivita/progetti-finanziati/progetti-21-27"
+        },
+        "type": "link"
+       },
+       {
+        "text": " ed elaborati ai fini della "
+       },
+       {
+        "children": [
+         {
+          "text": "prevenzione di frodi e irregolarità"
+         }
+        ],
+        "data": {
+         "target": null,
+         "title": null,
+         "url": "https://fesr.regione.emilia-romagna.it/programmi-e-strategie/2021-2027/gestione/organizzazione/arachne-valutazione-del-rischio-di-frode"
+        },
+        "type": "link"
+       },
+       {
+        "text": ""
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "cd865ca2-338f-41eb-9ede-80d661c2d0f9": {
+    "@type": "slate",
+    "plaintext": "L’Operazione ammessa a finanziamento è la seguente:",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "L’Operazione ammessa a finanziamento è la seguente:"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "dfb7f36e-8151-44bd-a211-df899185e22f": {
+    "@type": "slate",
+    "plaintext": "Le domande per la manifestazione di interesse possono essere presentate al gestore utilizzando il link al sito http://www.basketbondemiliaromagna.it a partire dalle ore 10 del 14/03/2024 , fino a nuova comunicazione",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Le domande per la manifestazione di interesse possono essere presentate al gestore utilizzando il link al sito "
+       },
+       {
+        "children": [
+         {
+          "text": "http://www.basketbondemiliaromagna.it"
+         }
+        ],
+        "data": {
+         "target": null,
+         "title": null,
+         "url": "http://www.basketbondemiliaromagna.it"
+        },
+        "type": "link"
+       },
+       {
+        "text": " a partire dalle "
+       },
+       {
+        "children": [
+         {
+          "text": "ore 10"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " del "
+       },
+       {
+        "children": [
+         {
+          "text": "14/03/2024"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ", fino a nuova comunicazione"
+       }
+      ],
+      "type": "p"
+     }
+    ]
+   },
+   "eb59aa3e-3487-4e74-92c7-e9f0e87593cb": {
+    "@type": "callout_block",
+    "color": "danger",
+    "icon": "it-info-circle",
+    "style": "base",
+    "text": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "25/02/2026"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": " - Come previsto dal punto 3) della "
+       },
+       {
+        "children": [
+         {
+          "text": "Determinazione n. 3774/2026"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "enhanced_link_infos": null,
+         "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=DPG/2026/4084&ENTE=1"
+        },
+        "type": "link"
+       },
+       {
+        "text": " del 23/02/2026 \"AGGIORNAMENTO DELLA CHECK LIST PER LE VERIFICHE PERIODICHE DELFONDO DI GARANZIA MINIBOND ISTITUITO CON D.G.R. 291 DEL 28/02/2023\" si provvede alla pubblicazione del testo e relativo allegato."
+       }
+      ],
+      "type": "paragraph"
+     },
+     {
+      "children": [
+       {
+        "text": "Con "
+       },
+       {
+        "children": [
+         {
+          "text": "delibera n. 1662 del 20/10/2025"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "enhanced_link_infos": null,
+         "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=GPG/2025/1571&ENTE=1"
+        },
+        "type": "link"
+       },
+       {
+        "text": " la Giunta regionale ha esteso alla priorità 1 del PR FESR Emilia-Romagna 2021-2027 lo strumento \"Basket bond Emilia-Romagna\" costituito con propria deliberazione n. 291/2023. Le imprese che vorranno emettere il minibond a valere su questa misura lo potranno fare anche con progetti di investimento coerenti alla priorità 1 del PR FESR 21-27;\nha esteso fino al 31/12/2026 il periodo nel quale le imprese potranno emettere il minibond;\nha istituito una sovvenzione su alcune spese sostenute dalle imprese che emettono il minibond, di cui il modulo di domanda si trova in allegato alla determinazione dirigenziale n. 22715 del 18/11/2025."
+       }
+      ],
+      "type": "p"
+     },
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": ""
+         },
+         {
+          "children": [
+           {
+            "text": "Modulo di domanda"
+           }
+          ],
+          "data": {
+           "dataElement": "",
+           "enhanced_link_infos": null,
+           "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=DPG/2025/23529&ENTE=1"
+          },
+          "type": "link"
+         },
+         {
+          "text": "\nDeterminazione n. 22715/2025"
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "type": "ul"
+     },
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Precisazioni sulle caratteristiche del regime di aiuti"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://servizissiir.regione.emilia-romagna.it/deliberegiunta/servlet/AdapterHTTP?action_name=ACTIONRICERCADELIBERE&operation=downloadTesto&codProtocollo=DPG/2024/1192&ENTE=1"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": "Determinazione n. 1248/2024   "
+       }
+      ],
+      "type": "p"
+     }
+    ],
+    "title": "Avviso"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "eb59aa3e-3487-4e74-92c7-e9f0e87593cb",
+    "5d4d6af8-8564-410d-97d9-d151b647c527",
+    "a2fa7407-17de-45ce-9959-d7054c497ea1",
+    "73491fad-6c7b-4c36-a04a-473a901790dd",
+    "bcb5ff16-6071-41ba-b1d1-70cc1ddba123",
+    "cd865ca2-338f-41eb-9ede-80d661c2d0f9",
+    "00c0e4c3-7060-4ba3-86be-a823ca7c4135",
+    "2a080b42-fdef-4929-a1d8-168ad510d055",
+    "dfb7f36e-8151-44bd-a211-df899185e22f",
+    "b29cdfce-d67f-473c-b02f-e80b88589ee9",
+    "bf9d2429-e227-4104-b934-48e10c03fcd6",
+    "02e3b658-a051-425b-a183-abef8784e991"
+   ]
+  }
+ },
+ "text_extended": {
+  "blocks": {},
+  "blocks_layout": {
+   "items": []
+  }
+ },
+ "tipologia_bando": {
+  "title": "Agevolazioni, finanziamenti, contributi",
+  "token": "Agevolazioni, finanziamenti, contributi"
+ },
+ "title": "Fondo di garanzia Minibond",
+ "type_title": "Bando",
+ "ufficio_responsabile": [],
+ "update_note": null,
+ "version": "current",
+ "versioning_enabled": true,
+ "working_copy": null,
+ "working_copy_of": null
+}

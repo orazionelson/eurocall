@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17121",
+ "description": "<p>This call provides Financial Support to Third Parties in the form of institutional scholarships for the 2026/2027 academic year of the Master's Degree in Immersive Technologies and Artificial Intelligence delivered by ISTEC Lisboa. The Master's lasts two years (120 ECTS), but the scholarship covers only one academic year. The call aims to reduce financial barriers and promote diversity, inclusion and participation in advanced digital skills education.</p>",
+ "conditions": "<p>ISTEC Lisboa offers 10 scholarships of €950.00 each as tuition-fee reductions for the 2026/2027 academic year of its Master's, promoting VIC's goals of diversity, inclusion and equal opportunity. Support applies to that year only. Applicants must meet ISTEC's academic and admission requirements, as published on its website. Applications must be submitted by 5 January 2027, 23:59 CET, via <a href=\"https://academic-offer.vic-eu.com/scholarships/\" rel=\"noopener noreferrer\" target=\"_blank\">https://academic-offer.vic-eu.com/scholarships/</a>. Applications will be processed in accordance with GDPR.</p>",
+ "budget": {
+  "total": 9500,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "VIC",
+  "name": "Virtual Innovation Consortium",
+  "topic": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY"
+ },
+ "callTitle": "VIC FSTP – ISTEC Lisboa Master's Degree Scholarships 2026 – 2027"
+}

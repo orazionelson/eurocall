@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-14841",
+ "conditions": "<p>The full submission and evaluation process is described in the call document, accessible via the following website:</p><p>https://28digital.eu/co-creation-accelerator-2026-2027/</p>",
+ "budget": {
+  "total": 3200000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "EIT Digital 2026-27",
+  "name": "EIT Digital 2026-2027 MoC Activities",
+  "topic": "HORIZON-EIT-2025-MOC-IBA"
+ },
+ "callTitle": "Co-Creation Accelerator 2026-2027"
+}

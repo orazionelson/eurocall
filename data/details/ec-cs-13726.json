@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-13726",
+ "conditions": "<p>Applications must be submitted via the EIT Urban Mobility <strong><a href=\"https://programmes-portal.eiturbanmobility.eu/\" rel=\"noopener noreferrer\" target=\"_blank\">Programmes Portal</a></strong> (<strong>NetSuite</strong>). </p><p>For more details on how to apply, please consult the Call Manual (section 7. Proposal submission Process) and the Guidelines for applicants. </p>",
+ "budget": {
+  "total": 90000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "EITUM-BP26-28",
+  "name": "EIT Urban Mobility Business Plan 2026-2028",
+  "topic": "HORIZON-EIT-2025-KIC-IBA-UM"
+ },
+ "callTitle": "Student Entrepreneur Grant Scheme (SEGS)"
+}

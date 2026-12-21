@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-16962",
+ "conditions": "<p>Tuition waivers for the 2-year MSc in Embedded Systems Design. Who: EU/EEA/associated-country nationals admitted to the programme. Max per student: half waiver EUR 3,000/yr; full EUR 6,000/yr; Excellence = full waiver + EUR 900/month x Eurostat cost-of-living coefficient. Tuition and living costs only. Merit ranking via the enrolment application. Full call: <a href=\"https://masterschool.28digital.eu/fileadmin/2026/masterschool/fees-funding/2027_FSTP_RESCHIP4EU.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">https://masterschool.28digital.eu/fileadmin/2026/masterschool/fees-funding/2027_FSTP_RESCHIP4EU.pdf</a></p>",
+ "budget": {
+  "total": 360000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "RESCHIP4EU",
+  "name": "Reinforcing Skills in Chips Design for Europe",
+  "topic": "DIGITAL-2023-SKILLS-04-SEMICONDUCTORS"
+ },
+ "callTitle": "Recruitment Cycle Cohort 2027"
+}

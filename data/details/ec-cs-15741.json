@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-15741",
+ "description": "<p>Two-entity consortia, including an SME, must replicate O-CEI methods through large-scale pilots addressing one of four challenges: blackouts, supply-chain disruption, DLT or open-source virtualisation/home energy management. Proposals need available data and infrastructure, a blueprint and layout using an O-CEI orchestrator, market feasibility, cross-pilot exchange and benchmarking. </p><p>For more information, consult <strong>Guide for Applicants</strong> and <strong>Technical Guidelines.</strong></p>",
+ "conditions": "<p>Submissions must be carried out by the Coordinator of a Consortium composed up to 2 entities. The application must be in English, and all mandatory sections must be completed.</p><p>A maximum of two proposals per entity will be allowed, always conditioned that they are conducted by different teams within the organisation.</p><p>The link for submission is here: https://opportunities.getonepass.eu/open-opportunities/o-cei/2nd-opencall</p><p>For further information, see the ‘<a href=\"https://docs.google.com/document/d/1oWKqQO3i0QmAkjSNuVrE6NT-HPhpVxh0/edit?usp=drive_web&amp;ouid=112624817733086052832&amp;rtpof=true\" rel=\"noopener noreferrer\" target=\"_blank\">Guide for Applicants</a>’.</p>",
+ "budget": {
+  "total": 1600000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "O-CEI",
+  "name": "Open CloudEdgeIoT Platform Uptake in Large Scale Cross-Domain Pilots",
+  "topic": "HORIZON-CL4-2024-DATA-01-03"
+ },
+ "callTitle": "O-CEI 2nd OPEN CALL FOR UPTAKE PROJECTS"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "ec-EUBA-EFSA-2027-ENREL-01",
+ "description": "<p>Scope:</p><p>Only <a href=\"https://efsa.my.site.com/competentorganisations/s/competentorganisation/CompetentOrganisation__c/00B1v000009LqfIEAS\" rel=\"noopener noreferrer\" target=\"_blank\">competent organisations</a>, based on designations by Member States, are eligible to apply to the call.</p><p>The call seeks to identify consortia of hosting sites and fellow sending organisations, both of which must be competent organisations under Article 36 of the Regulation (EC) 178/2002, EFSA’s Founding Regulation. The sending organisation will propose a fellow to be trained under a work programme offered by the other consortium partner, who will act as hosting site and will be responsible for the training of the fellow. Hosting sites are expected to have a strong capacity and broad experience in one or more activities relevant to food safety risk assessment. The focus of the EU-FORA fellowship programme will be targeted to activities falling within EFSA’s remit.</p>",
+ "conditions": "<h4>Conditions</h4><h4>1. Admissibility conditions: Proposal page limit and layout</h4><p>1. Eligibility criteria: as described in section 2.2 of the call for proposals document </p><h4>2. Eligible countries</h4><p>2. Eligibility criteria: as described in section 2.2 of the call for proposals document. o be eligible, applicants must be on the list of competent organisations designated by the Member States in accordance with Article 36 of Regulation (EC) 178/2002 and Commission Regulation (EC) 2230/2004. This list is regularly updated by EFSA Management Board and is available for consultation using this link <a href=\"https://efsa.my.site.com/competentorganisations/s/competentorganisation/CompetentOrganisation__c/00B1v000009LqfIEAS\" rel=\"noopener noreferrer\" target=\"_blank\">https://efsa.my.site.com/competentorganisations/s/competentorganisation/CompetentOrganisation__c/00B1v000009LqfIEAS</a></p><h4>3. Other eligibility conditions</h4><p>3. Other eligibility conditions as described in section 2.2 of the call for proposals document </p><h4>4. Financial and operational capacity and exclusion</h4><p>4. Financial and operational capacity: as described in section 2.4 of the call for proposals document </p><h4>5a. Evaluation and award: Submission and evaluation processes</h4><p>5a. Evaluation and Award criteria: as described in section 2 and 2.5 of the call for proposals document. Submission modalities: as described in section 3 of the call for proposals document </p><h4>5b. Evaluation and award: Award criteria, scoring and thresholds</h4><p>5b. Evaluation and Award criteria: as described in section 2 and 2.5 of the call for proposals document </p><h4>5c. Evaluation and award: Indicative timeline for evaluation and grant agreement</h4><p>5c. described in section 'Indicative procedure timetable' page 2 of the call for proposals document</p><h4>6. Legal and financial set-up of the grants</h4><p>6. as described in section 1.5 of the call for proposals document and in the Draft Grant agreement</p><h4>Call document and annexes:</h4> <p><a href=\"https://www.efsa.europa.eu/sites/default/files/documents/fin/call_for_proposals_corrigendum_1_euba-efsa-2027-enrel-01.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Call for proposal Corrigendum 1</a></p><p><a href=\"https://www.efsa.europa.eu/sites/default/files/documents/fin/draft_direct_agreement_eu_fora.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Draft grant agreement</a></p><p><a href=\"https://www.efsa.europa.eu/sites/default/files/documents/fin/2027-2028_eu-fora_requests_for_partners_14.12.2026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">2027-2028_EU-FORA_Requests for partners (14.12.2026)</a></p><p><a href=\"https://www.efsa.europa.eu/sites/default/files/documents/fin/corrigendum_1_euba-efsa-2027-enrel-01.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Corrigendum 1</a></p><h4>Additional documents:</h4> <p><a href=\"https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=OJ:L_202402509\" rel=\"noopener noreferrer\" target=\"_blank\">EU Financial Regulation 2024/2509</a></p><p><a href=\"https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/rules-lev-lear-fca_en.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Rules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment</a></p><p><a href=\"https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_en.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">EU Grants AGA — Annotated Model Grant Agreement</a></p><p><a href=\"https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/om_en.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Funding &amp; Tenders Portal Online Manual</a></p><p><a href=\"https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/ftp/tc_en.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Funding &amp; Tenders Portal Terms and Conditions</a></p><p><a href=\"https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/ftp/privacy-statement_en.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Funding &amp; Tenders Portal Privacy Statement</a></p>",
+ "budget": {
+  "currency": "EUR",
+  "total": 825000
+ },
+ "deadlineModel": "single-stage",
+ "updates": [
+  {
+   "date": "2026-12-15",
+   "html": "<p>Corrigendum 1 and an updated request for partners have been published.</p>"
+  },
+  {
+   "date": "2026-12-03",
+   "html": "<p><em>An updated request for partners has been published under 'Topic conditions and documents'.</em></p>"
+  },
+  {
+   "date": "2026-11-16",
+   "html": "<p>A request for partners has been published under 'Topic conditions and documents'.</p>"
+  },
+  {
+   "date": "2026-11-04",
+   "html": "The submission session is now available for: EUBA-EFSA-2027-ENREL-01"
+  }
+ ],
+ "callIdentifier": "EUBA-EFSA-2027-ENREL-01",
+ "callTitle": "Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme"
+}

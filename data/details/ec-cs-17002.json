@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17002",
+ "description": "<p>Research and innovation proposals submitted under the EUP OHAMR 2027 Joint Transnational Call must address one of the 3 Call topics. More information on the Call topics can be found on the EUP OHAMR website: https://ohamr.eu/</p>",
+ "conditions": "<ol><li>The call will follow a <strong>two-step</strong> evaluation process (pre-proposal/full proposal) with eligibility check and scientific evaluation at each step.</li><li>Applications must be submitted to the <strong><a href=\"https://ptoutline.eu/app/OHAMR_JTC-2027\" rel=\"noopener noreferrer\" target=\"_blank\">EUP OHAMR submission platform</a></strong> and follow the <strong>EUP OHAMR pre-proposal/full proposal template</strong>.</li><li>Additional submission on national platforms may be required.</li><li>Funding recommendations will be made by the Call Steering Committee based on the ranking lists and available national/regional and EU funding.</li></ol>",
+ "budget": {
+  "total": 30900000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "OHAMR",
+  "name": "European Partnership One Health AntiMicrobial Resistance",
+  "topic": "HORIZON-HLTH-2024-DISEASE-09-01"
+ },
+ "callTitle": "Understand, Model and Stop AMR Transmission"
+}

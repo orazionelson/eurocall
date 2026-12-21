@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-11702",
+ "conditions": "<p>Bulgarian Fund for Women (BFW) launches ReAction – Rapid Response Grants with a total budget of €300,000. The call is open-ended: civil society organisations (CSOs) in Bulgaria may apply at any time until March 2028 or until funds are fully allocated. </p><p><strong>Who can apply: </strong></p><p>• Public benefit associations or foundations registered in Bulgaria, independent of political, state, religious, or commercial interests. </p><p>• Priority is given to small, grassroots, rural and underfunded CSOs, including those representing women, LGBTIQ+ people, minorities, refugees, or working on climate justice. </p><p><strong>What is funded: </strong></p><p>Rapid response grants of <strong>up to €10,000</strong> (max. 12 months) to address:</p><p>• Crisis situations and attacks on organisations; </p><p>• Urgent advocacy or mobilisation opportunities; </p><p>• Holistic security for activists; </p><p>• Organisational transition in emergencies; </p><p>• Emergency support for marginalised communities. </p><p><strong>Application process: </strong></p><p>• Applications are submitted online via BFW’s Salesforce platform: <a href=\"https://bulgarianfundforwomenfoundation.my.site.com/grants/s/login/?ec=302&amp;startURL=%2Fgrants%2Fs%2F\" rel=\"noopener noreferrer\" target=\"_blank\">Apply here</a>. </p><p>• Information about the process can be found <a href=\"https://bgfundforwomen.org/2025/09/05/bfw-obyavyava-programa-reakcia/\" rel=\"noopener noreferrer\" target=\"_blank\">here</a>. </p><p><strong>Evaluation criteria: </strong></p><p>Applications will be assessed on: </p><p>• Relevance to programme objectives;</p><p>• Urgency and need for immediate action; </p><p>• Realism and feasibility of proposed response; </p><p>• Contribution to resilience, equality, and EU values; </p><p>• Leadership and participation of affected groups. </p><p><strong>Helpdesk</strong>: [email omessa]</p>",
+ "budget": {
+  "total": 300000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "BIRDS in BG - 2",
+  "name": "Building Inclusive Resilient Democratic Society in Bulgaria - 2",
+  "topic": "CERV-2024-CITIZENS-VALUES"
+ },
+ "callTitle": "ReAction – Rapid Response Grants"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-17238",
+ "conditions": "<p>More information on the conditions of the call and the application process is available <a href=\"https://www.eitfood.eu/open-calls/proof-of-concept-technology-validation-call\" rel=\"noopener noreferrer\" target=\"_blank\">here</a>. </p>",
+ "budget": {
+  "total": 930000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EITFood BP26-28",
+  "name": "EIT Food Business Plan 2026-2028",
+  "topic": "HORIZON-EIT-2025-KIC-IBA-F"
+ },
+ "callTitle": "Proof of Concept & Technology Validation Call"
+}

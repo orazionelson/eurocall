@@ -1,0 +1,589 @@
+{
+ "@components": null,
+ "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2025/fondo-speciale-di-garanzia-per-laccesso-al-credito",
+ "@type": "Bando",
+ "UID": "065498eea87b4d24a649d445428e9ddb",
+ "allow_discussion": false,
+ "apertura_bando": null,
+ "approfondimento": [],
+ "area_responsabile": [],
+ "bando_state": [
+  "open",
+  "Attivo"
+ ],
+ "changeNote": "",
+ "chiusura_procedimento_bando": null,
+ "cig": null,
+ "contributors": [],
+ "created": "2025-01-31T13:13:18+00:00",
+ "creators": [],
+ "description": "Pr Fesr 2021-2027 Priorità 1 – Azioni 1.1.1; 1.2.3; 1.3.1; 1.3.4 – e nell’ambito della Priorità 2 – Azioni 2.1.2; 2.2.2; 2.2.3",
+ "design_italia_meta_type": "Bando",
+ "destinatari": [
+  {
+   "title": "Liberi professionisti",
+   "token": "Liberi professionisti"
+  },
+  {
+   "title": "Piccole imprese",
+   "token": "Piccole imprese"
+  },
+  {
+   "title": "Medie imprese",
+   "token": "Medie imprese"
+  }
+ ],
+ "effective": "2025-02-28T09:18:52+00:00",
+ "ente_bando": null,
+ "exclude_from_nav": false,
+ "exclude_from_search": false,
+ "expires": null,
+ "finanziato": false,
+ "id": "fondo-speciale-di-garanzia-per-laccesso-al-credito",
+ "is_folderish": true,
+ "items": [
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2025/fondo-speciale-di-garanzia-per-laccesso-al-credito/esiti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2025-02-28T10:18:53+01:00",
+   "Subject": [],
+   "UID": "9518563d1c914abfac938728f65b124b",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2025-02-28T09:18:53+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "esiti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Esiti",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2025/fondo-speciale-di-garanzia-per-laccesso-al-credito/comunicazioni",
+   "@type": "Bando Folder Deepening",
+   "Date": "2025-02-28T10:18:53+01:00",
+   "Subject": [],
+   "UID": "523c4c6a7864413aaaeac487de08f007",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2025-02-28T09:18:53+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": false,
+   "id": "comunicazioni",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Comunicazioni",
+   "type_title": "Cartella Approfondimento"
+  },
+  {
+   "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2025/fondo-speciale-di-garanzia-per-laccesso-al-credito/documenti",
+   "@type": "Bando Folder Deepening",
+   "Date": "2025-01-31T14:27:00+01:00",
+   "Subject": [],
+   "UID": "88b35c5d65704c60a6b83899d014c332",
+   "[elevated]": null,
+   "description": "",
+   "design_italia_meta_type": "Cartella Approfondimento",
+   "effective": "2025-01-31T13:27:00+00:00",
+   "enhanced_links_enabled": null,
+   "getObjSize": "0 KB",
+   "has_children": true,
+   "id": "documenti",
+   "image_field": "",
+   "image_scales": null,
+   "mime_type": "text/plain",
+   "review_state": "published",
+   "title": "Documenti",
+   "type_title": "Cartella Approfondimento"
+  }
+ ],
+ "items_total": 3,
+ "language": {
+  "title": "Italiano (it)",
+  "token": "it"
+ },
+ "layout": "view",
+ "lock": null,
+ "materie": null,
+ "modified": "2025-12-01T16:22:01+00:00",
+ "next_item": {},
+ "opengraph_description": null,
+ "opengraph_image": null,
+ "opengraph_title": null,
+ "parent": {
+  "@id": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2025",
+  "@type": "Document",
+  "Date": "2025-01-17T16:07:00+01:00",
+  "Subject": [],
+  "UID": "ec82a704b9c04dd297dcad7eda89b197",
+  "[elevated]": null,
+  "description": "",
+  "design_italia_meta_type": "Pagina",
+  "effective": "2025-01-17T15:07:00+00:00",
+  "enhanced_links_enabled": null,
+  "getObjSize": null,
+  "has_children": true,
+  "id": "2025",
+  "image_field": null,
+  "image_scales": {},
+  "mime_type": null,
+  "review_state": "published",
+  "title": "2025",
+  "type_title": "Pagina"
+ },
+ "preview_caption": null,
+ "preview_image": null,
+ "previous_item": {},
+ "relatedItems": [],
+ "review_state": "published",
+ "riferimenti": null,
+ "riferimenti_bando": {
+  "blocks": {
+   "d1c6e66b-7b08-4db2-acd7-e6133327716e": {
+    "@type": "slate"
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "d1c6e66b-7b08-4db2-acd7-e6133327716e"
+   ]
+  }
+ },
+ "rights": "",
+ "scadenza_bando": null,
+ "scadenza_domande_bando": "2029-01-31T22:59:00",
+ "seo_canonical_url": null,
+ "seo_description": null,
+ "seo_noindex": null,
+ "seo_title": null,
+ "subjects": [
+  "Pr Fesr 2021-2027",
+  "Strumenti finanziari",
+  "Priorita 1",
+  "Priorita 2"
+ ],
+ "text": {
+  "blocks": {
+   "12ebe5e5-46f4-4a11-a639-a97ae704302a": {
+    "@type": "slate",
+    "plaintext": " Consulta online la sezione speciale Emilia-Romagna del Fondo di garanzia  L’elenco dei soggetti autorizzati ad operare col Fondo PMI ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Consulta online la sezione speciale Emilia-Romagna del Fondo di garanzia"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://www.fondidigaranzia.it/le-sezioni-del-fondo/sezione-speciale-regione-emilia-romagna-pr-fesr-2021-2027/"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "L’elenco dei soggetti autorizzati ad operare col Fondo PMI"
+         }
+        ],
+        "data": {
+         "dataElement": null,
+         "url": "https://www.fondidigaranzia.it/wp-content/uploads/2022/11/20221125_Elenco_Soggetti_Garanti_Autorizzati.pdf"
+        },
+        "styleName": null,
+        "type": "link"
+       },
+       {
+        "text": " "
+       }
+      ],
+      "styleName": "blockquote-card",
+      "type": "blockquote"
+     }
+    ]
+   },
+   "21787c19-6670-4a81-9255-1eb7e3cbea69": {
+    "@type": "slate",
+    "plaintext": "Le operazioni finanziarie sostenute riguardano gli investimenti necessari per avviare progetti di sviluppo aziendale, come le fasi iniziali dell’attività, l’espansione e il rafforzamento della capacità produttiva nonché la competitività sul mercato, campagne di marketing, ingresso in nuovi mercati, realizzazione di nuovi prodotti, conseguimento di nuovi brevetti. Sarà inoltre possibile agevolare interventi in ambito energetico per l’efficientamento delle imprese e/o la produzione di energie rinnovabili. Tutti gli investimenti devono essere riferiti a progetti avviati in Emilia-Romagna.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Le operazioni finanziarie sostenute riguardano gli investimenti necessari per avviare progetti di sviluppo aziendale, come le fasi iniziali dell’attività, l’espansione e il rafforzamento della capacità produttiva nonché la competitività sul mercato, campagne di marketing, ingresso in nuovi mercati, realizzazione di nuovi prodotti, conseguimento di nuovi brevetti. Sarà inoltre possibile agevolare interventi in ambito energetico per l’efficientamento delle imprese e/o la produzione di energie rinnovabili. Tutti gli investimenti devono essere riferiti a progetti avviati in Emilia-Romagna."
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "2a0d8e15-0da8-4c32-8a30-fb89d9072028": {
+    "@type": "slate",
+    "plaintext": "Beneficiari",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Beneficiari"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "3446e926-9661-42d7-92c3-9818c4e7d952": {
+    "@type": "slate",
+    "plaintext": "La Regione Emilia-Romagna ha assegnato 4,8 milioni di euro di Fondi europei - Pr Fesr 2021-2027per alimentare la sezione speciale Emilia-Romagna del Fondo di Garanzia per le P.m.i, già istituita nel corso della passata programmazione e gestita dal Ministero delle imprese e del made in Italy. Il nuovo accordo è stato siglato con l'obiettivo di rendere possibile e più veloce per aziende e professionisti regionali il reperimento di liquidità per realizzare investimenti. \nCon il Fondo di garanzia Special-ER per le piccole e medie imprese, sarà possibile riassicurare gli investimenti delle Pmi emiliano romagnole fino al 90% della quota garantita dai Consorzi Fidi, rendendo più facile l’accesso al credito da parte di aziende e professionisti.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "La Regione Emilia-Romagna ha assegnato "
+       },
+       {
+        "children": [
+         {
+          "text": "4,8 milioni"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " di euro di Fondi europei - Pr Fesr 2021-2027per alimentare la"
+       },
+       {
+        "children": [
+         {
+          "text": " sezione speciale Emilia-Romagna del Fondo di Garanzia per le P.m.i, già istituita nel corso della passata programmazione"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " e gestita dal Ministero delle imprese e del made in Italy. Il nuovo accordo è stato siglato con l'obiettivo di rendere possibile e più veloce per aziende e professionisti regionali il reperimento di liquidità per realizzare investimenti. \nCon il "
+       },
+       {
+        "children": [
+         {
+          "text": "Fondo di garanzia Special-ER"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " per le piccole e medie imprese, sarà possibile riassicurare gli investimenti delle Pmi emiliano romagnole fino al 90% della quota garantita dai Consorzi Fidi, rendendo più facile l’accesso al credito da parte di aziende e professionisti."
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "4bd8451c-578b-4932-98e4-ec5ef6af8dd7": {
+    "@type": "slate",
+    "plaintext": "Documenti",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Documenti"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "888d7046-b6cd-4006-8fc8-c285555d4225": {
+    "@type": "slate",
+    "plaintext": "Il Fondo Special-ER non ha una precisa scadenza, ma è attivo fino ad esaurimento delle risorse. Per fare domanda di finanziamento è necessario rivolgersi a uno dei consorzi fidi convenzionati con il Ministero delle imprese e del made in Italy.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Il Fondo Special-ER non ha una precisa scadenza, ma è attivo fino ad esaurimento delle risorse. Per fare "
+       },
+       {
+        "children": [
+         {
+          "text": "domanda"
+         }
+        ],
+        "type": "b"
+       },
+       {
+        "text": " di finanziamento è necessario rivolgersi a uno dei consorzi fidi convenzionati con il Ministero delle imprese e del made in Italy. "
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "9ce055cd-9df3-4518-91c9-f1182230f003": {
+    "@type": "slate",
+    "plaintext": "Interventi ammessi",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Interventi ammessi"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "a06e5bce-c360-4303-9156-2bd6ff91ffe4": {
+    "@type": "slate",
+    "plaintext": "Possono accedere al Fondo le PMI : le micro, piccole e medie imprese, così come definite dalla vigente normativa comunitaria, iscritte al Registro delle imprese e i professionisti : le persone fisiche titolari di partita IVA esercenti attività di impresa, arti o professioni.",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Possono accedere al Fondo le "
+       },
+       {
+        "children": [
+         {
+          "text": "PMI"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ": le micro, piccole e medie imprese, così come definite dalla vigente normativa comunitaria, iscritte al Registro delle imprese e i "
+       },
+       {
+        "children": [
+         {
+          "text": "professionisti"
+         }
+        ],
+        "type": "strong"
+       },
+       {
+        "text": ": le persone fisiche titolari di partita IVA esercenti attività di impresa, arti o professioni."
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "a85bcef1-1e0a-46bb-bfd5-a90a7ad5d4bb": {
+    "@type": "slate",
+    "plaintext": "Trattamento dei dati",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Trattamento dei dati"
+       }
+      ],
+      "type": "h5"
+     }
+    ]
+   },
+   "bc273097-a7d3-46c2-9a6f-00cc0b0e7a02": {
+    "@type": "slate",
+    "plaintext": "I dati dei beneficiari sono pubblicati in formato aperto ed elaborati ai fini della prevenzione di frodi e irregolarità .",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "I dati dei beneficiari sono pubblicati "
+       },
+       {
+        "children": [
+         {
+          "text": "in formato aperto"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fesr.regione.emilia-romagna.it/progetti-attivita/progetti-finanziati/progetti-14-20"
+        },
+        "type": "link"
+       },
+       {
+        "text": " ed elaborati ai fini della "
+       },
+       {
+        "children": [
+         {
+          "text": "prevenzione di frodi e irregolarità"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "url": "https://fesr.regione.emilia-romagna.it/programmi-e-strategie/2021-2027/gestione/organizzazione/arachne-valutazione-del-rischio-di-frode"
+        },
+        "type": "link"
+       },
+       {
+        "text": ".  "
+       }
+      ],
+      "styleName": null,
+      "type": "p"
+     }
+    ]
+   },
+   "cc05c5f7-5aa5-468c-826a-9111cb51fbb9": {
+    "@type": "slate",
+    "plaintext": " Accordo  Atto aggiuntivo ",
+    "value": [
+     {
+      "children": [
+       {
+        "text": ""
+       },
+       {
+        "children": [
+         {
+          "text": "Accordo"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "enhanced_link_infos": {
+          "getObjSize": "297.8 KB",
+          "mime_type": "application/pdf"
+         },
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2025/fondo-speciale-di-garanzia-per-laccesso-al-credito/documenti/accordo.pdf/@@download/file"
+        },
+        "type": "link"
+       },
+       {
+        "text": "\n"
+       },
+       {
+        "children": [
+         {
+          "text": "Atto aggiuntivo"
+         }
+        ],
+        "data": {
+         "dataElement": "",
+         "enhanced_link_infos": {
+          "getObjSize": "623.4 KB",
+          "mime_type": "application/pdf"
+         },
+         "url": "https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2025/fondo-speciale-di-garanzia-per-laccesso-al-credito/documenti/allegato-a.pdf/@@download/file"
+        },
+        "type": "link"
+       },
+       {
+        "text": "  "
+       }
+      ],
+      "styleName": "blockquote-card",
+      "type": "blockquote"
+     }
+    ]
+   },
+   "e544d587-247b-459e-b9ac-149583a710a6": {
+    "@type": "slate",
+    "plaintext": "Scadenze",
+    "value": [
+     {
+      "children": [
+       {
+        "text": "Scadenze"
+       }
+      ],
+      "type": "h2"
+     }
+    ]
+   },
+   "fbd7057e-9d1c-4a4a-b6a8-51471ead6f8a": {
+    "@type": "slate",
+    "plaintext": " Obblighi di pubblicazione per i beneficiari di contributi ",
+    "value": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "text": ""
+         },
+         {
+          "children": [
+           {
+            "text": "Obblighi di pubblicazione per i beneficiari di contributi"
+           }
+          ],
+          "data": {
+           "dataElement": "",
+           "url": "https://fesr.regione.emilia-romagna.it/opportunita/per-i-beneficiari/obblighi-pubblicazione-beneficiari"
+          },
+          "type": "link"
+         },
+         {
+          "text": " "
+         }
+        ],
+        "type": "li"
+       }
+      ],
+      "styleName": null,
+      "type": "ul"
+     }
+    ]
+   }
+  },
+  "blocks_layout": {
+   "items": [
+    "3446e926-9661-42d7-92c3-9818c4e7d952",
+    "2a0d8e15-0da8-4c32-8a30-fb89d9072028",
+    "a06e5bce-c360-4303-9156-2bd6ff91ffe4",
+    "9ce055cd-9df3-4518-91c9-f1182230f003",
+    "21787c19-6670-4a81-9255-1eb7e3cbea69",
+    "e544d587-247b-459e-b9ac-149583a710a6",
+    "888d7046-b6cd-4006-8fc8-c285555d4225",
+    "12ebe5e5-46f4-4a11-a639-a97ae704302a",
+    "a85bcef1-1e0a-46bb-bfd5-a90a7ad5d4bb",
+    "bc273097-a7d3-46c2-9a6f-00cc0b0e7a02",
+    "fbd7057e-9d1c-4a4a-b6a8-51471ead6f8a",
+    "4bd8451c-578b-4932-98e4-ec5ef6af8dd7",
+    "cc05c5f7-5aa5-468c-826a-9111cb51fbb9"
+   ]
+  }
+ },
+ "text_extended": {
+  "blocks": {},
+  "blocks_layout": {
+   "items": []
+  }
+ },
+ "tipologia_bando": {
+  "title": "Agevolazioni, finanziamenti, contributi",
+  "token": "Agevolazioni, finanziamenti, contributi"
+ },
+ "title": "Fondo speciale di garanzia per l'accesso al credito",
+ "type_title": "Bando",
+ "ufficio_responsabile": [],
+ "update_note": null,
+ "version": "current",
+ "versioning_enabled": true,
+ "working_copy": null,
+ "working_copy_of": null
+}

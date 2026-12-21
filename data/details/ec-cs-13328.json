@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-13328",
+ "description": "<p>As part of its activities, FuseNet supports the FuseNet member institutions with the organisation of mini-workshops. These are small-scale workshops that aim to connect young talents with experienced researchers. They have the set-up of masterclasses on a dedicated topic, include interaction between experts and students and are organised for either MSc or PhD students. Such events typically last 2–5 days. This call is for mini-workshops that are to be organised before the end of this year.</p>",
+ "conditions": "<p>After viewing the terms and conditions, the FuseNet member institutions must submit their proposal to the FuseNet Executive Office. The submitted proposals will be evaluated by the FuseNet Board of Governors. The awarded institution will be notified via email of the decision.</p>",
+ "budget": {
+  "total": 10000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EUROfusion",
+  "name": "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium",
+  "topic": "EURATOM-2021-ADHOC-IBA"
+ },
+ "callTitle": "FuseNet Call for the Organisation of Mini-Workshops in Fusion"
+}

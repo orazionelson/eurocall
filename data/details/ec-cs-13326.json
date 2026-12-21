@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-13326",
+ "description": "<p>This support scheme is launched to support and facilitate Master students to take part in educational activities external to their own organization. It allows Master students to participate in fusion Master classes, summer schools, and other short-term events with a dominant <em>educational</em> character. All conferences are excluded from support except when the Master student has his/her own contribution at the event (see terms and conditions for details).</p><p>Students registered at universities that are a <a href=\"https://fusenet.eu/members\" rel=\"noopener noreferrer\" target=\"_blank\">FuseNet member</a> and/or are seeking to attend educational activities at hosts that are a <a href=\"https://fusenet.eu/members\" rel=\"noopener noreferrer\" target=\"_blank\">FuseNet member</a>, and both the home university and the educational event are located in one of the countries that are part of the <a href=\"https://euro-fusion.org/eurofusion/members/\" rel=\"noopener noreferrer\" target=\"_blank\">EUROfusion member states</a>, can apply here for financial support to take part in a fusion-related educational training activity.</p><p>The financial support consists of a fixed amount of travel support (depending on the travel distance) and subsistence support (depending on the duration). The (training) activity has to take place at a university group or research institute in one of the EUROfusion members states or at a FuseNet member institute. The application has to be submitted at least 2 weeks before the actual start of the educational event. The educational event has to start no later than 6 months after application.</p>",
+ "conditions": "<p>The submission of applications is done via the FuseNet website. The submitted applications are evaluated by the FuseNet Executive Office. Decision to the student will be communicated by email, typically within 2 weeks after complete submission of the application.</p><p>Only in case of doubt regarding eligibility, the FuseNet Executive Office consults the Academic Council of FuseNet (in written procedure). The decision of the Academic Council of FuseNet is final and binding and cannot be discussed or changed again.</p>",
+ "budget": {
+  "total": 25000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "EUROfusion",
+  "name": "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium",
+  "topic": "EURATOM-2021-ADHOC-IBA"
+ },
+ "callTitle": "FuseNet Support of Master Students in attending Educational Events"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-16961",
+ "conditions": "<p>Tuition waivers for the 2-year MSc in Cybersecurity or Robotics. Who: EU/EEA/associated-country nationals admitted to a programme. Max per student: half waiver EUR 3,000/yr; full waiver EUR 6,000/yr. Covers tuition costs only. Awarded by merit ranking from the enrolment application (6 criteria, scored 1-5). Full call: <a href=\"https://masterschool.28digital.eu/fileadmin/2026/masterschool/fees-funding/2027_FSTP_SPECTRO.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">https://masterschool.28digital.eu/fileadmin/2026/masterschool/fees-funding/2027_FSTP_SPECTRO.pdf</a></p>",
+ "budget": {
+  "total": 510000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "SPECTRO",
+  "name": "SPecialised Education programmes in CybersecuriTy and RObotics",
+  "topic": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU"
+ },
+ "callTitle": "Recruitment Cycle Cohort 2027"
+}
