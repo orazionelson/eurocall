@@ -2,7 +2,7 @@
 
 Pagina web per il telefono che mostra le call di finanziamento aperte e in arrivo, europee e della Regione Emilia-Romagna, ordinate per scadenza. Funziona nel browser, senza installazione, account o server: legge soltanto i file JSON di `data/`, aggiornati ogni giorno da GitHub Actions.
 
-Progetto indipendente, non affiliato alla Commissione europea né alla Regione Emilia-Romagna. L'elenco non è completo, perché alcune call sono pubblicate solo sui siti dei singoli programmi; fa fede la pagina ufficiale di ogni call.
+Progetto indipendente, non affiliato alla Commissione europea né alla Regione Emilia-Romagna. Fa fede la pagina ufficiale di ogni call.
 
 ## Struttura
 
@@ -29,7 +29,7 @@ Per aggiornare i dati (serve Node 22):
 
 ```
 node scripts/collect.mjs          # solo le fonti pubbliche
-node scripts/collect.mjs --all    # anche le fonti regionali, per una prova locale
+node scripts/collect.mjs --all    # anche le fonti con public: false, per una prova locale
 ```
 
 Se una fonte non risponde, o dà un numero di risultati fuori dai limiti o inferiore alla metà dell'ultima lettura, restano i suoi ultimi dati validi e il comando termina con codice 2.
@@ -59,7 +59,7 @@ npm run test:e2e     # prove end-to-end in Chromium
 
 **Regione Emilia-Romagna**: sito del PR FESR e portale della Regione, API REST di Plone (`++api++`). Si tengono le tipologie "Agevolazioni, finanziamenti, contributi" e "Manifestazioni di interesse"; i bandi senza scadenza compaiono solo se la fonte li dichiara attivi. `apertura_bando` non indica il fuso ma è in UTC.
 
-**Condizioni di riuso dei dati regionali.** Non sono state trovate condizioni di riuso esplicite per i dati dei siti regionali. Per questo le due fonti regionali hanno `public: false` in `scripts/sources/rer.mjs`: il workflow non le legge e il sito pubblico non le mostra. Per attivarle, dopo averne verificato le condizioni, basta impostare `public: true`.
+**Dati regionali.** Sono pubblicati senza licenza espressa, quindi sono aperti per l'art. 52, comma 2, del CAD.
 
 ## Aggiungere una fonte
 

@@ -260,7 +260,6 @@ test('fonte guasta e dati vecchi: avvisi visibili, elenco non vuoto', async t =>
 test('informazioni: avvisi, fonti e conteggi del portale', async t => {
   const p = await open(t, { storage: { prefs: SKIPPED }, hash: '#info' });
   const s = (await p.textContent('#p-info')).replace(/\s+/g, ' ');
-  assert.match(s, /L'elenco non è completo/);
   assert.match(s, /non affiliato alla Commissione europea né alla Regione Emilia-Romagna/);
   assert.match(s, /La stessa ricerca del portale restituisce 11 risultati \(8 aperti, 3 in arrivo\); qui ne compaiono 9, perché 2 hanno tutte le scadenze già passate/);
   assert.ok(await visible(p, '#updated strong'));
