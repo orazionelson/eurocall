@@ -7,6 +7,12 @@
   "total": 18200000
  },
  "deadlineModel": "single-stage",
+ "updates": [
+  {
+   "date": "2026-12-22",
+   "html": "The submission session is now available for: CERV-2027-EQUAL-DISA, CERV-2027-EQUAL-DIVERSITYMGT, CERV-2027-EQUAL-RACI-DISC, CERV-2027-EQUAL-LGBTIQ, CERV-2027-EQUAL-RESTRICTED"
+  }
+ ],
  "callIdentifier": "CERV-2027-EQUAL",
  "callTitle": "Call for proposals to promote equality and to fight against racism, including antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination"
 }
