@@ -179,13 +179,16 @@ test('stesso bando sui due siti regionali: resta quello del sito FESR', () => {
   assert.deepEqual(out.map(x => x.call.src + ':' + x.call.title.slice(0, 12)), ['rer-fesr:Sostegno all', 'rer-portale:Altro bando', 'rer-portale:Sostegno all']);
 });
 
-test('fonti regionali escluse dal sito pubblico finché non sono confermate', async () => {
-  assert.deepEqual(sources().filter(s => s.public).map(s => s.id), ['ec-ft']);
+test('fonti pubbliche e fonti escluse dal sito pubblico', async () => {
+  assert.deepEqual(sources().filter(s => s.public).map(s => s.id), ['ec-ft', 'rer-fesr', 'rer-portale']);
+  let called = false;
+  const riservata = { id: 'prova', label: 'Prova', short: 'Prova', home: 'https://example.invalid', lang: 'it',
+    public: false, minTotal: 0, maxTotal: 10, async collect() { called = true; return { total: 0, items: [] }; } };
   const calls = [];
   const d = fs.mkdtempSync(path.join(os.tmpdir(), 'eurocall-'));
-  const r = await run({ dataDir: d, sources: testSources(), fetch: fakeFetch({ calls }), now: NOW, attempts: 1, log: () => {} });
-  assert.deepEqual(Object.keys(r.sources), ['ec-ft']);
-  assert.ok(calls.every(c => c.includes('api.tech.ec.europa.eu')), 'nessuna richiesta ai siti regionali');
+  const r = await run({ dataDir: d, sources: [...testSources(), riservata], fetch: fakeFetch({ calls }), now: NOW, attempts: 1, log: () => {} });
+  assert.deepEqual(Object.keys(r.sources), ['ec-ft', 'rer-fesr', 'rer-portale']);
+  assert.equal(called, false, 'la fonte non pubblica non viene letta senza --all');
 });
 
 test('guasto di una fonte: restano i suoi ultimi dati validi e la raccolta segnala l\'errore', async () => {

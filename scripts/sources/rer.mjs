@@ -69,8 +69,7 @@ export function dedupe(items) {
 export function rerSource({ id, label, short, base, prog, plabel, minTotal = 20, maxTotal = 2000 }) {
   return {
     id, label, short, home: base, lang: 'it',
-    // dati regionali senza condizioni di riuso esplicite: esclusi dal sito pubblico finché non confermate
-    public: false,
+    public: true,
     minTotal, maxTotal,
     async collect({ fetch, signal, now, log = () => {} }) {
       const list = [];
