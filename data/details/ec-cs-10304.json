@@ -1,0 +1,15 @@
+{
+ "id": "ec-cs-10304",
+ "conditions": "<p>The <strong>mission of Boost project is to support EISMEA (European Innovation Council and SMEs Executive Agency) in the implementation of EIC Booster Grants for the EIC Awardees. </strong>The project is a continuation of the EIC Booster Grant scheme as implemented by EISMEA since 2023.</p><p>The <strong>Boost project will launch a restricted call for proposals with multiple cut-offs to provide funding support to identified EIC Awardees.</strong></p><p><strong>Booster grant aims to fund innovation activities to explore potential pathways to commercialisation and portfolio activities to a booster grant project linked to an EIC pathfinder, EIC transition, FET Open or FET Proactive funded projects.</strong> The goal is to provide EIC/FET Awardees with some small financial support to carry out portfolio coordinating activities or to nurture innovation which was not foreseen in the initial grant.</p><p>The <strong>evaluation and selection process</strong> will follow these steps:</p><ol><li>Application submission via official form available under the invitation provided by EIC.</li><li>Admissibility and Eligibility check.</li><li>Evaluation by external experts.</li><li>Legal validation and sub-grant agreement signature.</li></ol>",
+ "budget": {
+  "total": 5000000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "multiple cut-off",
+ "project": {
+  "acronym": "BOOST",
+  "name": "Bringing financial support to innOvation and pOrtfolio activitieS increasing impacT of eic-supported research",
+  "topic": "HORIZON-EIC-2024-BOOSTER"
+ },
+ "callTitle": "BOOST Call for Proposals"
+}

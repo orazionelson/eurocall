@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-22T00:17:42Z",
+ "generated": "2026-12-22T11:51:33Z",
  "sources": {
   "ec-ft": {
    "label": "Portale Funding & Tenders della Commissione europea",
@@ -9,12 +9,12 @@
    "lang": "en",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-22T00:17:42Z",
-   "total": 597,
-   "count": 597,
+   "lastSuccess": "2026-12-22T11:51:33Z",
+   "total": 598,
+   "count": 598,
    "portal": {
-    "total": 597,
-    "open": 367,
+    "total": 598,
+    "open": 368,
     "forthcoming": 230
    }
   },
@@ -25,7 +25,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-22T00:17:42Z",
+   "lastSuccess": "2026-12-22T11:51:33Z",
    "total": 145,
    "count": 7
   },
@@ -36,7 +36,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-22T00:17:42Z",
+   "lastSuccess": "2026-12-22T11:51:33Z",
    "total": 85,
    "count": 0
   }
@@ -44,6 +44,7 @@
  "calls": [
 {"id":"ec-ERASMUS-EDU-2022-ECHE-CERT-FP","src":"ec-ft","code":"ERASMUS-EDU-2022-ECHE-CERT-FP","title":"Erasmus Charter for Higher Education","lang":"en","progs":["ERASMUS"],"pl":"Erasmus+","kind":"call","status":"open","opens":"2022-02-23","deadlines":["2022-05-03","2023-01-26T17:00+01:00","2024-01-25","2025-01-28","2026-03-24"],"action":"ERASMUS ECHE Charter","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2022-ECHE-CERT-FP","kw":"accreditation · carta erasmus · certification · charte · eche · erasmus charter","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-EUBA-2024-PLANTS-04","src":"ec-ft","code":"EUBA-2024-PLANTS-04","title":"Support for the revision of the guidance document on terrestrial ecotoxicology (SANCO/10329/2002) including the development of an approach for indirect effects","lang":"en","progs":["ALTRI"],"pl":"EU Bodies and Agencies (EUBA)","kind":"call","status":"forthcoming","opens":"2024-10-31","deadlines":["2025-01-30"],"action":"EUBA Type of Action","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-2024-PLANTS-04","seen":"2026-12-21T10:56:53Z"},
+{"id":"ec-cs-10304","src":"ec-ft","code":"HORIZON-EIC-2024-BOOSTER","title":"BOOST Call for Proposals","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2025-03-06","deadlines":["2025-04-08T17:00+02:00","2025-05-06T17:00+02:00","2025-06-03T17:00+02:00","2025-09-09T17:00+02:00","2025-11-04T17:00+01:00","2026-01-12T17:00+01:00","2026-02-09T17:00+01:00","2026-03-09T17:00+01:00","2026-04-13T17:00+02:00","2026-05-11T17:00+02:00","2026-06-08T17:00+02:00","2026-07-13T17:00+02:00","2026-09-14T17:00+02:00","2026-10-12T17:00+02:00","2026-11-09T17:00+01:00","2026-12-07T17:00+01:00","2027-01-11T17:00+01:00","2027-02-03T17:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/10304","project":"BOOST","seen":"2026-12-22T11:51:33Z"},
 {"id":"ec-cs-11143","src":"ec-ft","code":"DIGITAL-2023-SKILLS-05-SPECIALEDU","title":"METU Internships Offer","lang":"en","progs":["DIGITAL"],"pl":"Europa digitale","kind":"cascade","status":"open","opens":"2025-06-30","deadlines":["2025-09-02T03:59+02:00","2026-01-03T07:59+01:00","2026-09-02T03:59+02:00","2027-01-03T07:59+01:00","2027-09-02T03:59+02:00","2028-01-03T07:59+01:00","2028-09-02T03:59+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11143","project":"SUSA","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-11145","src":"ec-ft","code":"DIGITAL-2023-SKILLS-05-SPECIALEDU","title":"Gnomon Internships Offer","lang":"en","progs":["DIGITAL"],"pl":"Europa digitale","kind":"cascade","status":"open","opens":"2025-06-30","deadlines":["2025-09-02T04:59+02:00","2026-01-03T04:59+01:00","2026-09-02T04:59+02:00","2027-01-03T04:59+01:00","2027-09-02T04:59+02:00","2028-01-03T04:59+01:00","2028-09-02T04:59+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11145","project":"SUSA","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-11265","src":"ec-ft","code":"DIGITAL-2022-SKILLS-03-SPECIALISED-EDU","title":"UPC-GREENCHIPS-EDU Scholarship","lang":"en","progs":["DIGITAL"],"pl":"Europa digitale","kind":"cascade","status":"open","opens":"2025-07-02","deadlines":["2025-09-07T23:59+02:00","2026-02-15T23:59+01:00","2026-07-01T23:59+02:00","2026-09-15T23:59+02:00","2027-02-14T23:59+01:00","2027-06-01T23:59+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11265","project":"GreenChips-EDU","seen":"2026-12-21T10:56:53Z"},
@@ -81,7 +82,6 @@
 {"id":"ec-cs-16721","src":"ec-ft","code":"CERV-2024-CITIZENS-VALUES","title":"Low threshold - Elérhető","lang":"en","progs":["CERV"],"pl":"CERV","kind":"cascade","status":"open","opens":"2026-10-19","deadlines":["2026-12-12T12:00+01:00","2027-02-12T12:00+01:00","2027-04-12T12:00+02:00","2027-06-12T12:00+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721","project":"CLD","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-17239","src":"ec-ft","code":"HORIZON-EIT-2025-KIC-IBA-F","title":"Seedbed Venture Catalyst Call for Startups","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-11-06","deadlines":["2026-12-16T12:00+01:00","2027-01-27T12:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239","project":"EITFood BP26-28","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-EUBA-EFSA-2026-PLANTS-02","src":"ec-ft","code":"EUBA-EFSA-2026-PLANTS-02","title":"Database on alternatives to pesticides (emergency authorisations)","lang":"en","progs":["ALTRI"],"pl":"EU Bodies and Agencies (EUBA)","kind":"call","status":"open","opens":"2026-10-06","deadlines":["2026-12-22"],"action":"EUBA Type of Action","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02","seen":"2026-12-21T10:56:53Z"},
-{"id":"ec-EuropeAid_187897_DD_ACT_KG","src":"ec-ft","code":"EuropeAid/187897/DD/ACT/KG","title":"Support to Civil Society initiatives in the Kyrgyz Republic","lang":"en","progs":["ALTRI"],"pl":"EU External Action - Prospect (RELEX-PROSPECT)","kind":"call","status":"open","opens":"2026-11-03","deadlines":["2026-12-22"],"action":"42893160","url":"https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187897","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-16801","src":"ec-ft","code":"CERV-2024-CITIZENS-VALUES","title":"Call for proposals for large grants No. 4/SPLOT/GD/2026","lang":"en","progs":["CERV"],"pl":"CERV","kind":"cascade","status":"open","opens":"2026-10-27","deadlines":["2026-12-28T12:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801","project":"SPLOT wartosci 2.0","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-16842","src":"ec-ft","code":"CREA-CULT-2025-COOP-UA-2","title":"Cultural Horizons: Artistic Mobility","lang":"en","progs":["CREA"],"pl":"Europa creativa","kind":"cascade","status":"open","opens":"2026-10-26","deadlines":["2026-12-28T17:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16842","project":"Cultural Horizons","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-17001","src":"ec-ft","code":"DIGITAL-2022-SKILLS-03-SPECIALISED-EDU","title":"UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)","lang":"en","progs":["DIGITAL"],"pl":"Europa digitale","kind":"cascade","status":"open","opens":"2026-10-29","deadlines":["2026-12-29T23:59+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17001","project":"GreenChips-EDU","seen":"2026-12-21T10:56:53Z"},
@@ -282,6 +282,7 @@
 {"id":"ec-EU4H-2027-SANTE-01-PJ-10","src":"ec-ft","code":"EU4H-2027-SANTE-01-PJ-10","title":"Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26","lang":"en","progs":["EU4H"],"pl":"EU4Health","kind":"call","status":"open","opens":"2026-11-26","deadlines":["2027-02-24"],"action":"EU4H Project Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-10","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-EU4H-2027-SANTE-01-PJ-11","src":"ec-ft","code":"EU4H-2027-SANTE-01-PJ-11","title":"Call for proposals to contribute to the organisation of conferences (DG SANTE) - OA-g-26-27","lang":"en","progs":["EU4H"],"pl":"EU4Health","kind":"call","status":"open","opens":"2026-11-26","deadlines":["2027-02-24"],"action":"EU4H Project Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-11","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-EUBA-EFSA-2027-ENREL-01","src":"ec-ft","code":"EUBA-EFSA-2027-ENREL-01","title":"Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme","lang":"en","progs":["ALTRI"],"pl":"EU Bodies and Agencies (EUBA)","kind":"call","status":"open","opens":"2026-11-04","deadlines":["2027-02-24"],"action":"EUBA Type of Action","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-ENREL-01","seen":"2026-12-21T10:56:53Z"},
+{"id":"ec-EuropeAid_188289_DD_ACT_PK","src":"ec-ft","code":"EuropeAid/188289/DD/ACT/PK","title":"Enhancing Climate Resilience, Youth Economic Empowerment Skills and Gender Equality in Pakistan","lang":"en","progs":["ALTRI"],"pl":"EU External Action - Prospect (RELEX-PROSPECT)","kind":"call","status":"open","opens":"2026-12-22","deadlines":["2027-02-24"],"action":"42893160","url":"https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188289","seen":"2026-12-22T11:51:33Z"},
 {"id":"ec-CERV-2026-CITIZENS-REM-GENCRIME-1","src":"ec-ft","code":"CERV-2026-CITIZENS-REM-GENCRIME-1","title":"Strengthening the remembrance of Roma victims","lang":"en","progs":["CERV"],"pl":"CERV","kind":"call","status":"open","opens":"2026-10-21","deadlines":["2027-02-24T17:00+01:00"],"action":"CERV Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-REM-GENCRIME-1","kw":"authoritarian regimes · civil society · crimes against humanity · democracy · discrimination · equality · europe in a changing world · extremism · fake-news · gender · genocide · healing of society · holocaust · holocaust denial and distortion · human rights · inter-cultural dialogue · lgbtq+ · minorities · multicultural european societies · oppression · organised opposition · persecution","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-CERV-2026-CITIZENS-REM-GENCRIME-2","src":"ec-ft","code":"CERV-2026-CITIZENS-REM-GENCRIME-2","title":"Strengthening the remembrance of LGBTIQ+ victims and other victims","lang":"en","progs":["CERV"],"pl":"CERV","kind":"call","status":"open","opens":"2026-10-21","deadlines":["2027-02-24T17:00+01:00"],"action":"CERV Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-REM-GENCRIME-2","kw":"authoritarian regimes · civil society · crimes against humanity · democracy · discrimination · equality · europe in a changing world · extremism · fake-news · gender · genocide · healing of society · holocaust · holocaust denial and distortion · human rights · inter-cultural dialogue · lgbtq+ · minorities · multicultural european societies · oppression · organised opposition · persecution","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-CERV-2026-CITIZENS-REM-HISTMIGRATION","src":"ec-ft","code":"CERV-2026-CITIZENS-REM-HISTMIGRATION","title":"Fostering remembrance of the legacy of colonialism, slavery, and migration, and their impact on contemporary multicultural European societies.","lang":"en","progs":["CERV"],"pl":"CERV","kind":"call","status":"open","opens":"2026-10-21","deadlines":["2027-02-24T17:00+01:00"],"action":"CERV Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-REM-HISTMIGRATION","kw":"authoritarian regimes · civil society · colonialism · de-colonisation · democracy · equality · europe in a changing world · extremism · fake-news · gender · genocide · healing of society · human rights · inter-cultural dialogue · lgbtq+ · migration · minorities · multicultural european societies · persecution · political systems and institutions, governance · populism","seen":"2026-12-21T10:56:53Z"},
