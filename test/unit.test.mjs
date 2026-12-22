@@ -277,3 +277,14 @@ test('pagina: file .ics con un evento per scadenza futura', () => {
   assert.match(t.replace(/\r\n /g, ''), /DESCRIPTION:DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY\\nEuropa digitale\\nScadenza alle 23:59\\, ora di Bruxelles/);
   assert.equal((E.ics(byCode('ERASMUS-EDU-2022-ECHE-CERT-FP'), now).match(/BEGIN:VEVENT/g) || []).length, 0);
 });
+
+test('pagina: scadenze per settimana, da lunedì, a Bruxelles', () => {
+  const now = Date.parse('2026-12-23T10:00:00Z'); // mercoledì
+  const c = (...deadlines) => ({ deadlines });
+  const r = E.weeks([c('2026-12-21T17:00+01:00'), c('2026-12-27'), c('2026-12-28T00:30+01:00'), c('2027-02-14'), c('2027-02-15'), c(), c('2026-12-24', '2027-01-20')], now);
+  assert.equal(r.weeks.length, 8);
+  assert.equal(r.weeks[0].start, '2026-12-21');
+  assert.deepEqual(r.weeks.map(w => w.count), [2, 1, 0, 0, 0, 0, 0, 1]);
+  assert.equal(r.weeks[7].start, '2027-02-08');
+  assert.equal(r.later, 1);
+});

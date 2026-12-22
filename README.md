@@ -9,7 +9,7 @@ Progetto indipendente, non affiliato alla Commissione europea né alla Regione E
 | Percorso | Contenuto |
 |---|---|
 | `index.html` | la pagina: HTML, CSS e JavaScript in un solo file; le funzioni pure sono in `<script id="core">` |
-| `fonts/` | Inter e Space Grotesk (sottoinsieme latino), con le licenze OFL; nessuna richiesta a servizi esterni |
+| `fonts/` | Bricolage Grotesque e Figtree (sottoinsieme latino), con le licenze OFL; nessuna richiesta a servizi esterni |
 | `data/calls.json` | elenco leggero: stato delle fonti, data di aggiornamento e una riga per call |
 | `data/details/<id>.json` | descrizione, condizioni, budget e aggiornamenti di ogni call, con l'HTML già ripulito |
 | `scripts/collect.mjs` | raccolta dei dati, Node 22 senza dipendenze |
