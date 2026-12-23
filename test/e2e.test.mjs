@@ -324,6 +324,12 @@ for (const dark of [false, true]) {
     await p.click('#filters-btn');
     assert.ok(await p.$('.chip.new') && await p.$('.chip.forthcoming') && await p.$('.chip.open') && await p.$('.banner.warn') && await p.$('.banner.err'));
     const issues = [...await contrastIssues(p)];
+    for (const v of ['mosaico', 'mesi', 'calendario']) {
+      await p.click(`.views [data-view=${v}]`); await p.waitForSelector(`#v-${v}:not([hidden])`);
+      if (v === 'calendario') await p.click('#calendar button[data-day]');
+      issues.push(...await contrastIssues(p));
+    }
+    await p.click('.views [data-view=elenco]');
     await p.click('.card[data-id="ec-HORIZON-CL6-2027-01-CIRCBIO-02-two-stage"] h3 a');
     await p.waitForSelector('#p-dettaglio .prose');
     await p.click('details.block summary');
@@ -355,6 +361,8 @@ test('telefono a 375 px: niente scorrimento orizzontale, controlli alti almeno 4
   await p.waitForSelector('#list .card');
   await p.click('#filters-btn');
   await check('elenco con filtri');
+  for (const v of ['mosaico', 'mesi', 'calendario']) { await p.click(`.views [data-view=${v}]`); await check('vista ' + v) }
+  await p.click('.views [data-view=elenco]');
   for (const id of ['ec-HORIZON-CL6-2027-01-CIRCBIO-02-two-stage', 'ec-EuropeAid_187639_DD_ACT_US', 'ec-cs-15122']) {
     await p.evaluate(i => { location.hash = 'call/' + i }, id);
     await p.waitForSelector(`#p-dettaglio h2`);
@@ -363,4 +371,56 @@ test('telefono a 375 px: niente scorrimento orizzontale, controlli alti almeno 4
     await check('dettaglio ' + id);
   }
   for (const tab of ['preferiti', 'preferenze', 'info']) { await p.click('#tab-' + tab); await check(tab) }
+});
+
+test('viste: mosaico, mesi e calendario portano all\'elenco filtrato; la vista scelta resta', async t => {
+  const p = await open(t, { storage: { prefs: SKIPPED } });
+  await p.click('.views [data-view=mosaico]');
+  await p.waitForSelector('#v-mosaico:not([hidden]) .mt');
+  assert.ok(await visible(p, '#v-elenco[hidden]') === false && !(await visible(p, '#list')));
+  const groups = await texts(p, '.mgroup h2');
+  assert.deepEqual(groups, ['Horizon Europe, per area', 'Altri programmi europei', 'Emilia-Romagna']);
+  assert.match(await p.getAttribute('.mt[data-area=cibo]', 'aria-label'), /^Cibo, bioeconomia e ambiente: 1 call, /);
+  await p.reload(); await p.waitForSelector('#v-mosaico:not([hidden]) .mt');
+  await p.click('.mt[data-area=cibo]');
+  await p.waitForSelector('#v-elenco:not([hidden])');
+  assert.deepEqual(await codes(p), ['HORIZON-CL6-2027-01-CIRCBIO-02-two-stage']);
+  assert.equal(await p.inputValue('#f-area'), 'cibo');
+  assert.equal(await p.inputValue('#f-prog'), 'HORIZON');
+  assert.equal(await p.getAttribute('.views [data-view=elenco]', 'aria-pressed'), 'true');
+  await p.click('#filters-btn'); await p.click('#f-reset');
+  await p.click('.views [data-view=mesi]');
+  await p.waitForSelector('#matrix table');
+  const cell = p.locator('#matrix button[data-prog=CERV]').first();
+  const month = await cell.getAttribute('data-month');
+  await cell.click();
+  await p.waitForSelector('#v-elenco:not([hidden])');
+  assert.equal(await p.inputValue('#f-month'), month);
+  assert.deepEqual(await codes(p), ['CERV-2027-CITIZENS-TOWN-NT']);
+  await p.click('#f-reset');
+  await p.click('.views [data-view=calendario]');
+  const day = p.locator('#calendar button[data-day]').first();
+  const k = await day.getAttribute('data-day');
+  await day.click();
+  await p.waitForSelector('#cal-day:not([hidden]) .card');
+  assert.equal(await p.getAttribute(`#calendar button[data-day="${k}"]`, 'aria-pressed'), 'true');
+  const n = Number((await p.getAttribute(`#calendar button[data-day="${k}"]`, 'aria-label')).match(/: (\d+) scadenz/)[1]);
+  assert.equal(await p.locator('#cal-day .card').count(), n);
+});
+
+test('schermo largo: filtri sempre visibili, call su due colonne, schede in testata, dettaglio su due colonne', async t => {
+  const p = await open(t, { width: 1440, height: 900, storage: { prefs: SKIPPED } });
+  await p.waitForSelector('#list .card');
+  assert.ok(await visible(p, '#filters'));
+  assert.ok(!(await visible(p, '#filters-btn')));
+  const r = await p.evaluate(() => {
+    const c = [...document.querySelectorAll('#list .card')].slice(0, 2).map(e => e.getBoundingClientRect());
+    return { overflow: document.documentElement.scrollWidth - innerWidth, sameRow: Math.abs(c[0].top - c[1].top) < 2, tabTop: document.querySelector('#tab-call').getBoundingClientRect().top, bars: document.querySelectorAll('#bars li').length };
+  });
+  assert.deepEqual(r, { overflow: 0, sameRow: true, tabTop: r.tabTop, bars: 16 });
+  assert.ok(r.tabTop < 80, 'schede in testata');
+  await p.click('#list .card h3 a');
+  await p.waitForSelector('#p-dettaglio .d-body');
+  const cols = await p.evaluate(() => [document.querySelector('.d-side').getBoundingClientRect(), document.querySelector('.d-body').getBoundingClientRect()].map(b => Math.round(b.left)));
+  assert.ok(cols[1] > cols[0] + 300, 'dati e descrizione affiancati');
 });

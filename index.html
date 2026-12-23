@@ -29,6 +29,8 @@ MOTO     le barre crescono all'apertura; la stella salta quando si salva; il det
   --open-bg:#d5f7e8;--open-ink:#0a5a3c;--soon-bg:#fff0b8;--soon-ink:#694600;--new-bg:#ffe0ef;--new-ink:#9b1459;
   --warn-bg:#fff0b8;--warn-ink:#4f3a00;--warn-line:#e0b52e;--err-bg:#ffe1dd;--err-ink:#8a1a10;--err-line:#f0948a;
   --star:#b06d00;--lift:0 1px 0 #dcd8fb,0 8px 24px -12px rgba(67,56,232,.25);
+  --m0:#e9e7ff;--m1:#d4cfff;--m2:#b8b0ff;--m3:#4338e8;--m-ink:#1d1b3f;--m3-ink:#fff;
+  --h1:#fff0b8;--h1-ink:#5a3c00;--h2:#ffd23f;--h2-ink:#3d2900;--h3:#ff9f6b;--h3-ink:#3a1305;--h4:#ff6b5e;--h4-ink:#2b0602;
   color-scheme:light;
 }
 :root[data-theme=dark]{
@@ -39,6 +41,8 @@ MOTO     le barre crescono all'apertura; la stella salta quando si salva; il det
   --open-bg:#123d30;--open-ink:#9ef0cb;--soon-bg:#3d3110;--soon-ink:#ffe08a;--new-bg:#4a1636;--new-ink:#ffc2e1;
   --warn-bg:#3d3110;--warn-ink:#ffe08a;--warn-line:#8a6d1c;--err-bg:#4a1a1e;--err-ink:#ffb3a9;--err-line:#8f3c37;
   --star:#ffd84f;--lift:0 1px 0 #2b2760;
+  --m0:#24204f;--m1:#2f2a6e;--m2:#433c9e;--m3:#a49cff;--m-ink:#f0efff;--m3-ink:#120f33;
+  --h1:#3d3110;--h1-ink:#ffe08a;--h2:#6b5310;--h2-ink:#fff0c2;--h3:#7a3418;--h3-ink:#ffd9c4;--h4:#8f1f17;--h4-ink:#ffd6d0;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -66,7 +70,7 @@ header.top .bar-row{display:flex;align-items:center;gap:12px;padding-top:10px;pa
 .iconbtn:focus-visible{outline-color:var(--sun)}
 .pulse{padding:2px 0 14px}
 .pulse-h{margin:0 0 8px;font-size:14px;font-weight:600}
-.bars{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(8,1fr);gap:6px;align-items:end;height:96px}
+.bars{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n,8),1fr);gap:6px;align-items:end;height:96px}
 .bars li{display:grid;grid-template-rows:auto 1fr auto;justify-items:center;height:100%;gap:3px}
 .bars .n{font:700 14px/1 Bricolage,sans-serif;align-self:end}
 .bars .col{align-self:end;width:100%;max-width:44px;height:52px;display:flex;align-items:flex-end}
@@ -187,6 +191,76 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
 #p-info h3{font-size:19px;margin:20px 0 6px}
 @media (min-width:640px){.card h3{font-size:19px}.brand{font-size:34px}}
 
+/* viste */
+.views{display:flex;gap:4px;background:var(--soft);border-radius:99px;padding:4px;margin:0 0 14px;width:max-content;max-width:100%;overflow-x:auto}
+.views button{all:unset;box-sizing:border-box;min-height:44px;min-width:44px;padding:0 12px;border-radius:99px;font:600 14px Figtree,sans-serif;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.views button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(29,27,63,.18)}
+.views button:focus-visible{outline:3px solid var(--focus);outline-offset:-2px}
+.mgroup h2{font-size:20px;margin:18px 0 10px}
+.mgroup:first-child h2{margin-top:4px}
+.mgrid{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:96px;grid-auto-flow:dense;gap:10px}
+.mt{all:unset;box-sizing:border-box;cursor:pointer;position:relative;overflow:hidden;border-radius:18px;padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;background:var(--m0);color:var(--m-ink)}
+.mt:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.mt b{font:800 30px/1 Bricolage,sans-serif;letter-spacing:-.02em}
+.mt .nm{font-weight:700;font-size:15px;line-height:1.2}
+.mt .sn{position:absolute;top:10px;right:10px;background:var(--coral);color:#2b0602;font-size:12px;font-weight:800;border-radius:99px;padding:2px 8px}
+.mt.l{grid-column:span 2;grid-row:span 2}.mt.l b{font-size:48px}.mt.m{grid-column:span 2}
+.mt.k1{background:var(--m1)}.mt.k2{background:var(--m2)}.mt.k3{background:var(--m3);color:var(--m3-ink)}
+.mt.er{background:var(--t-later);color:var(--t-later-ink)}
+.mx-wrap{overflow-x:auto;background:var(--card);border-radius:22px;box-shadow:var(--lift);padding:8px}
+table.mx{border-collapse:separate;border-spacing:4px;min-width:100%}
+.mx th{font-size:13px;font-weight:600;color:var(--muted);text-align:center;padding:4px 6px;white-space:nowrap}
+.mx tbody th{position:sticky;left:0;z-index:1;background:var(--card);color:var(--ink);text-align:left;max-width:180px;white-space:normal;line-height:1.25}
+.mx td{padding:0;min-width:46px}
+.mx td button{all:unset;box-sizing:border-box;display:grid;place-items:center;width:100%;min-width:44px;height:44px;border-radius:12px;font:700 15px Bricolage,sans-serif;cursor:pointer}
+.mx td button:focus-visible{outline:3px solid var(--focus);outline-offset:1px}
+.mx .e{display:block;height:44px;border-radius:12px;background:var(--soft);opacity:.6}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13px;color:var(--muted);margin:-4px 0 12px}
+.legend .sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.mon{background:var(--card);border-radius:20px;padding:12px;box-shadow:var(--lift)}
+.mon h3{margin:0 0 8px;font-size:17px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.days .dow{font-size:12px;color:var(--muted);text-align:center}
+.days .dd,.days button{height:40px;border-radius:10px;display:grid;place-items:center;font-size:13px}
+.days .dd{background:var(--soft);color:var(--muted)}
+.days button{all:unset;box-sizing:border-box;height:40px;border-radius:10px;display:grid;place-items:center;font:700 14px Figtree,sans-serif;cursor:pointer}
+.days button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+.days button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+#cal-day h2{font-size:22px;margin:22px 0 10px}
+.legend .k1,.mx td button.h1,.days button.k1{background:var(--h1);color:var(--h1-ink)}.legend .k2,.mx td button.h2,.days button.k2{background:var(--h2);color:var(--h2-ink)}.mx td button.h3{background:var(--h3);color:var(--h3-ink)}.legend .k3,.mx td button.h4,.days button.k3{background:var(--h4);color:var(--h4-ink)}
+@media (max-width:639px){.mon{padding:8px}.days{gap:2px}.days .dd,.days button{height:44px}.mt.l{grid-row:span 1}.mt.l b{font-size:38px}.mt.m{grid-column:span 1}.mx tbody th{min-width:120px}}
+@media (min-width:640px){.mgrid{grid-template-columns:repeat(4,1fr)}}
+
+/* schermi larghi: colonna dei filtri, call su due colonne, schede in testata, dettaglio su due colonne */
+@media (min-width:1100px){
+  .wrap{max-width:1280px;padding:0 32px}
+  body{padding-bottom:0}
+  header.top .bar-row{padding-top:16px}
+  nav.tabs{position:absolute;top:16px;left:0;right:0;bottom:auto;background:none;border:0;box-shadow:none;pointer-events:none}
+  nav.tabs .wrap{display:flex;justify-content:flex-end;gap:4px;padding-right:96px}
+  .tab{pointer-events:auto;flex-direction:row;gap:6px;min-height:44px;padding:0 14px 0 8px;color:var(--sky-ink);font-size:14px;border-radius:99px}
+  .tab .ico{width:auto;height:auto;background:none!important;color:inherit!important}
+  .tab[aria-selected=true]{background:rgba(255,255,255,.2);color:var(--sky-ink)}
+  .tab:hover{background:rgba(255,255,255,.12)}
+  .tab:focus-visible{outline-color:var(--sun);outline-offset:0}
+  .bars{gap:8px}
+  #p-call{display:grid;grid-template-columns:280px minmax(0,1fr);column-gap:28px;align-items:start}
+  #p-call>*{grid-column:2}
+  #p-call>#filters{grid-column:1;grid-row:1/span 12;position:sticky;top:16px;margin-top:14px;grid-template-columns:1fr}
+  #filters[hidden]{display:grid!important}
+  #filters-btn{display:none}
+  .toolbar{grid-template-columns:1fr}
+  ol.list{grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px}
+  .mgrid{grid-template-columns:repeat(6,1fr)}
+  #p-dettaglio:not([hidden]){display:grid;grid-template-columns:minmax(300px,400px) minmax(0,1fr);gap:0 40px;align-items:start}
+  .d-top{grid-column:1/-1}
+  .d-side{position:sticky;top:16px}
+  .d-side .facts{margin-top:4px}
+  .d-body{max-width:72ch}
+  .d-body>:first-child{margin-top:4px}
+}
+
 /* movimento: solo se non è stato chiesto di ridurlo */
 @media (prefers-reduced-motion:no-preference){
   .pulse.intro .b{animation:grow .8s cubic-bezier(.2,.9,.3,1.25) both;animation-delay:calc(var(--i) * 70ms + 120ms)}
@@ -201,6 +275,9 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
   .filters:not([hidden]){animation:drop .22s ease-out}
   @keyframes drop{from{opacity:0;transform:translateY(-6px)}}
   .tab .ico{transition:background-color .2s}
+  .view:not([hidden]){animation:fade .25s ease-out}
+  #v-mosaico:not([hidden]) .mt{animation:tile .45s cubic-bezier(.2,.9,.3,1.2) both;animation-delay:calc(var(--j,0) * 25ms)}
+  @keyframes tile{from{opacity:0;transform:scale(.9)}}
   main{view-transition-name:page}
   ::view-transition-old(root),::view-transition-new(root){animation:none}
   ::view-transition-old(page){animation:.16s ease-in both vt-out}
@@ -275,18 +352,41 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
         <option value="all">Aperte e in arrivo</option><option value="open">Aperte</option><option value="forthcoming">In arrivo</option></select></div>
       <div class="field"><label for="f-kind">Tipo</label><select id="f-kind">
         <option value="all">Tutti i tipi</option><option value="call">Call</option><option value="cascade">Finanziamento a cascata</option><option value="interest">Manifestazione d'interesse</option></select></div>
+      <div class="field" id="f-area-wrap"><label for="f-area">Area di Horizon Europe</label><select id="f-area"></select></div>
       <div class="field"><label for="f-src">Fonte</label><select id="f-src"></select></div>
       <div class="field"><label for="f-month">Mese di scadenza</label><select id="f-month"></select></div>
       <label class="check wide" id="f-kw-wrap"><input type="checkbox" id="f-kw"> <span>Solo con le mie parole chiave <span id="f-kw-list" class="hint"></span></span></label>
       <div class="wide row"><button class="btn" type="button" id="f-reset">Azzera i filtri</button></div>
     </div>
-    <p class="summary" id="summary" aria-live="polite"></p>
-    <ol class="list" id="list"></ol>
-    <section id="nodl" hidden aria-labelledby="h-nodl">
-      <h2 id="h-nodl">Senza scadenza</h2>
-      <p class="lead">Bandi aperti senza una data di chiusura, ad esempio a sportello fino a esaurimento dei fondi.</p>
-      <ol class="list" id="nodl-list"></ol>
-    </section>
+    <p class="summary" id="summary" aria-live="polite" tabindex="-1"></p>
+    <div class="views" role="group" aria-label="Vista">
+      <button type="button" data-view="elenco" aria-pressed="true">Elenco</button>
+      <button type="button" data-view="mosaico" aria-pressed="false">Mosaico</button>
+      <button type="button" data-view="mesi" aria-pressed="false">Mesi</button>
+      <button type="button" data-view="calendario" aria-pressed="false">Calendario</button>
+    </div>
+    <div class="view" id="v-elenco">
+      <ol class="list" id="list"></ol>
+      <section id="nodl" hidden aria-labelledby="h-nodl">
+        <h2 id="h-nodl">Senza scadenza</h2>
+        <p class="lead">Bandi aperti senza una data di chiusura, ad esempio a sportello fino a esaurimento dei fondi.</p>
+        <ol class="list" id="nodl-list"></ol>
+      </section>
+    </div>
+    <div class="view" id="v-mosaico" hidden>
+      <p class="lead">Ogni tassello raccoglie le call di un programma o di un'area di Horizon Europe: più call ci sono, più è grande. Toccalo per vedere l'elenco.</p>
+      <div id="mosaic"></div>
+    </div>
+    <div class="view" id="v-mesi" hidden>
+      <p class="lead">Quante call scadono ogni mese, per programma. Tocca una casella per vedere l'elenco.</p>
+      <div class="mx-wrap" id="matrix"></div>
+    </div>
+    <div class="view" id="v-calendario" hidden>
+      <p class="lead">Un tassello colorato per ogni giorno con almeno una scadenza. Toccalo per vedere le call di quel giorno.</p>
+      <p class="legend" aria-hidden="true"><span class="sw k1"></span>1–2 scadenze <span class="sw k2"></span>3–9 <span class="sw k3"></span>10 e più</p>
+      <div class="cal" id="calendar"></div>
+      <section id="cal-day" aria-live="polite" hidden></section>
+    </div>
   </section>
 
   <section class="panel detail" id="p-dettaglio" hidden aria-live="polite"></section>
@@ -389,6 +489,27 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
     ['ALTRI', 'Altri programmi UE'], ['FESR-ER', 'PR FESR Emilia-Romagna'], ['RER', 'Regione Emilia-Romagna'],
   ];
   const progLabel = code => (PROGRAMS.find(p => p[0] === code) || [code, code])[1];
+  /** aree di Horizon Europe, ricavate dal codice della call; le cascate hanno un'area a sé */
+  const AREAS = [['salute', 'Salute'], ['cultura', 'Cultura, creatività e società'], ['sicurezza', 'Sicurezza civile'],
+    ['digitale', 'Digitale, industria e spazio'], ['clima', 'Clima, energia e mobilità'], ['cibo', 'Cibo, bioeconomia e ambiente'],
+    ['missioni', 'Missioni'], ['partenariati', 'Partenariati europei'], ['infrastrutture', 'Infrastrutture di ricerca'],
+    ['widera', 'Allargare la partecipazione'], ['msca', 'Marie Skłodowska-Curie'], ['erc', 'Consiglio europeo della ricerca'],
+    ['eic', "Consiglio europeo per l'innovazione"], ['ecosistemi', "Ecosistemi dell'innovazione"], ['ponte', 'Progetti ponte'],
+    ['neb', 'Nuovo Bauhaus europeo'], ['cascata', 'Finanziamenti a cascata'], ['altre', 'Altre call Horizon']];
+  const AREA_CODE = { HLTH: 'salute', CL1: 'salute', CL2: 'cultura', CL3: 'sicurezza', CL4: 'digitale', CL5: 'clima', CL6: 'cibo',
+    MISS: 'missioni', JU: 'partenariati', INFRA: 'infrastrutture', WIDERA: 'widera', MSCA: 'msca', ERC: 'erc', EIC: 'eic',
+    EIE: 'ecosistemi', BRIDGING: 'ponte', NEB: 'neb' };
+  function areaOf(c) {
+    if (!c.progs.includes('HORIZON')) return null;
+    if (c.kind === 'cascade') return 'cascata';
+    if (/^ERC-/.test(c.code || '')) return 'erc';
+    const m = /^HORIZON-([A-Z0-9]+)-/.exec(c.code || '');
+    return (m && AREA_CODE[m[1]]) || 'altre';
+  }
+  const areaLabel = a => (AREAS.find(x => x[0] === a) || [a, a])[1];
+  /** programma principale: il Nuovo Bauhaus conta come programma solo se la call non ne ha un altro */
+  const mainProg = c => c.progs.find(p => p !== 'NEB') || c.progs[0];
+  const REGIONAL = ['FESR-ER', 'RER'];
 
   /**
    * Filtra e ordina. state: { prog: 'mine'|'all'|codice, status, kind, src, month, kwOnly, q }; prefs: { programs, keywords }.
@@ -407,6 +528,7 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
       if (state.kind && state.kind !== 'all' && c.kind !== state.kind) continue;
       if (state.src && state.src !== 'all' && c.src !== state.src) continue;
       if (state.kwOnly && !matchesKw(c, kws)) continue;
+      if (state.area && state.area !== 'all' && areaOf(c) !== state.area) continue;
       if (words.length) { const h = haystack(c); if (!words.every(w => h.includes(w))) continue }
       const next = nextDeadline(c, now);
       if (state.month && state.month !== 'all' && monthKey(next) !== state.month) continue;
@@ -461,7 +583,44 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
     }
     return { weeks: out, later };
   }
-  globalThis.EUROCALL = { weeks, MES, MESI, offset, dayOf, deadlineEnd, nextDeadline, isExpired, daysLeft, inDays, fmtDate, fmtDeadline, fmtStamp,
+  /** tasselli del mosaico: aree di Horizon, altri programmi europei, Emilia-Romagna; soon = scadenze entro 30 giorni */
+  function mosaic(calls, now) {
+    const groups = [['horizon', 'Horizon Europe, per area'], ['eu', 'Altri programmi europei'], ['er', 'Emilia-Romagna']].map(([id, label]) => ({ id, label, tiles: new Map() }));
+    for (const c of calls) {
+      const p = mainProg(c), area = p === 'HORIZON' ? areaOf(c) : null;
+      const g = groups[p === 'HORIZON' ? 0 : REGIONAL.includes(p) ? 2 : 1], key = area || p;
+      if (!g.tiles.has(key)) g.tiles.set(key, { prog: p, area, label: area ? areaLabel(area) : progLabel(p), n: 0, soon: 0 });
+      const tl = g.tiles.get(key), d = nextDeadline(c, now);
+      tl.n++;
+      if (d && daysLeft(d, now) <= 30) tl.soon++;
+    }
+    return groups.map(g => ({ id: g.id, label: g.label, tiles: [...g.tiles.values()].sort((a, b) => b.n - a.n || a.label.localeCompare(b.label)) })).filter(g => g.tiles.length);
+  }
+  /** i prossimi n mesi (AAAA-MM) a partire da quello corrente, a Bruxelles */
+  function monthsFrom(now, n) {
+    const [y, m] = dayOf(now).split('-').map(Number);
+    return Array.from({ length: n }, (_, i) => new Date(Date.UTC(y, m - 1 + i, 1)).toISOString().slice(0, 7));
+  }
+  /** call per programma principale e mese della prossima scadenza */
+  function matrix(calls, now, months) {
+    const rows = new Map();
+    for (const c of calls) {
+      const d = nextDeadline(c, now), k = d && d.slice(0, 7);
+      if (!k || !months.includes(k)) continue;
+      const p = mainProg(c);
+      if (!rows.has(p)) rows.set(p, { prog: p, label: progLabel(p), cells: {}, total: 0 });
+      const r = rows.get(p);
+      r.cells[k] = (r.cells[k] || 0) + 1; r.total++;
+    }
+    return [...rows.values()].sort((a, b) => b.total - a.total || a.label.localeCompare(b.label));
+  }
+  /** numero di call per giorno della prossima scadenza */
+  function dayCounts(calls, now) {
+    const out = {};
+    for (const c of calls) { const d = nextDeadline(c, now); if (d) out[d.slice(0, 10)] = (out[d.slice(0, 10)] || 0) + 1 }
+    return out;
+  }
+  globalThis.EUROCALL = { mosaic, monthsFrom, matrix, dayCounts, areaOf, areaLabel, AREAS, mainProg, weeks, MES, MESI, offset, dayOf, deadlineEnd, nextDeadline, isExpired, daysLeft, inDays, fmtDate, fmtDeadline, fmtStamp,
     monthKey, monthLabel, norm, kwList, matchesKw, select, isNew, isStale, ics, KIND, STATUS, PROGRAMS, progLabel };
 })();
 </script>
@@ -476,7 +635,10 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
     set(k, v) { try { localStorage.setItem('eurocall.' + k, JSON.stringify(v)) } catch (e) {} },
     clear() { try { Object.keys(localStorage).filter(k => k.startsWith('eurocall.')).forEach(k => localStorage.removeItem(k)) } catch (e) {} },
   };
-  const DEFAULT_FILTERS = { prog: 'mine', status: 'all', kind: 'all', src: 'all', month: 'all', kwOnly: true };
+  const DEFAULT_FILTERS = { prog: 'mine', status: 'all', kind: 'all', src: 'all', month: 'all', area: 'all', kwOnly: true };
+  const VIEWS = ['elenco', 'mosaico', 'mesi', 'calendario'];
+  let view = VIEWS.includes(store.get('view', 'elenco')) ? store.get('view', 'elenco') : 'elenco', calDay = null;
+  const wide = matchMedia('(min-width: 1100px)'), calm = matchMedia('(prefers-reduced-motion: reduce)');
   let data = null, prefs = store.get('prefs', null), filters = { ...DEFAULT_FILTERS, ...store.get('filters', {}) };
   let favs = store.get('favs', {});
   const prevVisit = store.get('visit', null);
@@ -569,6 +731,9 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
     filters.src = fillSelect($('#f-src'), [['all', 'Tutte le fonti'], ...Object.entries(data.sources).map(([id, s]) => [id, s.short])], filters.src);
     const months = [...new Set(live.map(c => E.monthKey(E.nextDeadline(c, t))).filter(Boolean))].sort();
     filters.month = fillSelect($('#f-month'), [['all', 'Tutti i mesi'], ...months.map(m => [m, E.monthLabel(m)])], filters.month);
+    const areas = E.AREAS.filter(([a]) => count(c => E.areaOf(c) === a));
+    $('#f-area-wrap').hidden = !areas.length;
+    filters.area = fillSelect($('#f-area'), [['all', 'Tutte le aree'], ...areas.map(([a, l]) => [a, `${l} (${count(c => E.areaOf(c) === a)})`])], filters.area);
     $('#f-status').value = filters.status; $('#f-kind').value = filters.kind;
     const kws = prefs?.keywords || [];
     $('#f-kw-wrap').hidden = !kws.length;
@@ -578,13 +743,14 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
   function activeFilters() {
     let n = 0;
     if (filters.prog !== 'all' && !(filters.prog === 'mine')) n++;
-    for (const k of ['status', 'kind', 'src', 'month']) if (filters[k] !== 'all') n++;
+    for (const k of ['status', 'kind', 'src', 'month', 'area']) if (filters[k] && filters[k] !== 'all') n++;
     return n;
   }
   // grafico delle prossime otto settimane: le barre si creano una volta e poi cambiano altezza
   function renderPulse(list, t) {
-    const { weeks, later } = E.weeks(list, t), max = Math.max(1, ...weeks.map(w => w.count));
+    const { weeks, later } = E.weeks(list, t, wide.matches ? 16 : 8), max = Math.max(1, ...weeks.map(w => w.count));
     const ol = $('#bars');
+    ol.style.setProperty('--n', weeks.length);
     if (ol.children.length !== weeks.length) ol.innerHTML = weeks.map((w, i) => `<li style="--i:${i}"><span class="n" aria-hidden="true"></span><span class="col"><span class="b"></span></span><span class="d" aria-hidden="true"></span><span class="sr"></span></li>`).join('');
     weeks.forEach((w, i) => {
       const li = ol.children[i], [y, m, d] = w.start.split('-').map(Number);
@@ -595,6 +761,7 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
       li.querySelector('.sr').textContent = `${i === 0 ? 'Questa settimana' : `Settimana dal ${d} ${E.MESI[m - 1]}`}: ${w.count === 1 ? '1 scadenza' : `${w.count} scadenze`}`;
     });
     $('#pulse-more').textContent = later ? `Più avanti: ${later === 1 ? 'un\'altra scadenza' : `altre ${later} scadenze`}.` : '';
+    $('#pulse-h').textContent = `Scadenze delle prossime ${weeks.length === 16 ? 'sedici' : 'otto'} settimane`;
     $('#pulse').hidden = false;
   }
   function renderList() {
@@ -602,6 +769,9 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
     const t = now();
     const r = E.select(data.calls, { ...filters, kwOnly: filters.kwOnly && (prefs?.keywords || []).length > 0, q: $('#q').value }, prefs || {}, t);
     renderPulse(r.list, t);
+    if (view === 'mosaico') renderMosaic([...r.list, ...r.nodl], t);
+    if (view === 'mesi') renderMatrix(r.list, t);
+    if (view === 'calendario') renderCalendar(r.list, t);
     $('#list').innerHTML = r.list.map(c => card(c, t)).join('') || `<li class="empty">Nessuna call corrisponde ai filtri. <button class="btn quiet" type="button" data-reset>Azzera i filtri</button></li>`;
     $('#nodl').hidden = !r.nodl.length;
     $('#nodl-list').innerHTML = r.nodl.map(c => card(c, t)).join('');
@@ -615,7 +785,73 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
     $('#filters-btn').textContent = n ? `Filtri (${n})` : 'Filtri';
   }
   function saveFilters() { const { q, ...f } = filters; store.set('filters', f) }
-  for (const [id, key] of [['#f-prog', 'prog'], ['#f-status', 'status'], ['#f-kind', 'kind'], ['#f-src', 'src'], ['#f-month', 'month']])
+
+  // viste: elenco, mosaico, mesi, calendario; tutte mostrano le call filtrate
+  function setView(v) {
+    view = v; store.set('view', v);
+    document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
+    for (const x of VIEWS) $('#v-' + x).hidden = x !== v;
+    renderList();
+  }
+  document.querySelectorAll('.views button').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
+  setView(view);
+  wide.addEventListener?.('change', renderList);
+  /** dal mosaico o dalla tabella all'elenco filtrato */
+  function openList(f) {
+    filters = { ...filters, area: 'all', month: 'all', ...f }; saveFilters(); buildFilters(); setView('elenco');
+    $('#summary').scrollIntoView({ block: 'start' }); $('#summary').focus({ preventScroll: true });
+  }
+  const ratio = (n, max) => n / max >= .6 ? 3 : n / max >= .3 ? 2 : n / max >= .12 ? 1 : 0;
+  function renderMosaic(calls, t) {
+    const groups = E.mosaic(calls, t);
+    $('#mosaic').innerHTML = groups.map(g => {
+      const max = g.tiles[0].n;
+      return `<section class="mgroup"><h2>${esc(g.label)}</h2><div class="mgrid">${g.tiles.map((tl, j) => {
+        const k = ratio(tl.n, max), size = k === 3 ? 'l' : k === 2 ? 'm' : 's';
+        const soon = tl.soon ? `${tl.soon} entro 30 giorni` : 'nessuna entro 30 giorni';
+        return `<button type="button" class="mt ${size} k${k}${g.id === 'er' ? ' er' : ''}" style="--j:${Math.min(j, 20)}" data-prog="${esc(tl.prog)}" data-area="${esc(tl.area || 'all')}" aria-label="${esc(tl.label)}: ${tl.n} call, ${soon}">
+          ${tl.soon ? `<span class="sn" aria-hidden="true">${tl.soon} entro 30 gg</span>` : ''}<b aria-hidden="true">${tl.n}</b><span class="nm" aria-hidden="true">${esc(tl.label)}</span></button>`;
+      }).join('')}</div></section>`;
+    }).join('') || '<p class="empty">Nessuna call corrisponde ai filtri.</p>';
+  }
+  $('#mosaic').addEventListener('click', e => { const b = e.target.closest('.mt'); if (b) openList({ prog: b.dataset.prog, area: b.dataset.area }) });
+  function renderMatrix(list, t) {
+    const months = E.monthsFrom(t, 9), rows = E.matrix(list, t, months);
+    const max = Math.max(1, ...rows.flatMap(r => Object.values(r.cells)));
+    const ml = m => `${E.MES[+m.slice(5, 7) - 1]} ${m.slice(2, 4)}`;
+    $('#matrix').innerHTML = rows.length ? `<table class="mx"><caption class="sr">Call per programma e mese di scadenza</caption><thead><tr><td></td>${months.map(m => `<th scope="col">${ml(m)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr><th scope="row">${esc(r.label)}</th>${months.map(m => {
+      const n = r.cells[m] || 0;
+      return `<td>${n ? `<button type="button" class="h${ratio(n, max) + 1}" data-prog="${esc(r.prog)}" data-month="${m}" aria-label="${esc(r.label)}, ${E.monthLabel(m)}: ${n} call">${n}</button>` : '<span class="e"></span>'}</td>`;
+    }).join('')}</tr>`).join('')}</tbody></table>` : '<p class="empty">Nessuna call scade nei prossimi nove mesi con questi filtri.</p>';
+  }
+  $('#matrix').addEventListener('click', e => { const b = e.target.closest('button[data-month]'); if (b) openList({ prog: b.dataset.prog, month: b.dataset.month }) });
+  function renderCalendar(list, t) {
+    const counts = E.dayCounts(list, t), months = E.monthsFrom(t, 6);
+    if (calDay && !counts[calDay]) calDay = null;
+    $('#calendar').innerHTML = months.map(m => {
+      const [y, mo] = m.split('-').map(Number), off = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, nd = new Date(Date.UTC(y, mo, 0)).getUTCDate();
+      let h = ['L', 'M', 'M', 'G', 'V', 'S', 'D'].map(x => `<span class="dow">${x}</span>`).join('') + '<span class="pad"></span>'.repeat(off);
+      for (let d = 1; d <= nd; d++) {
+        const k = `${m}-${String(d).padStart(2, '0')}`, n = counts[k] || 0;
+        h += n ? `<button type="button" class="${n >= 10 ? 'k3' : n >= 3 ? 'k2' : 'k1'}" data-day="${k}" aria-pressed="${k === calDay}" aria-label="${d} ${E.MESI[mo - 1]}: ${n === 1 ? '1 scadenza' : `${n} scadenze`}">${d}</button>` : `<span class="dd">${d}</span>`;
+      }
+      return `<section class="mon"><h3>${E.MESI[mo - 1]} ${y}</h3><div class="days" aria-hidden="false">${h}</div></section>`;
+    }).join('');
+    const sec = $('#cal-day');
+    if (!calDay) { sec.hidden = true; sec.innerHTML = ''; return }
+    const day = list.filter(c => E.nextDeadline(c, t)?.slice(0, 10) === calDay);
+    sec.hidden = false;
+    sec.innerHTML = `<h2>Scadono il ${esc(E.fmtDate(calDay, true))}</h2><ol class="list">${day.map(c => card(c, t)).join('')}</ol>`;
+  }
+  $('#calendar').addEventListener('click', e => {
+    const b = e.target.closest('button[data-day]');
+    if (!b) return;
+    calDay = calDay === b.dataset.day ? null : b.dataset.day; renderList();
+    const again = document.querySelector(`#calendar button[data-day="${b.dataset.day}"]`);
+    if (again) again.focus();
+    if (calDay) $('#cal-day').scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' });
+  });
+  for (const [id, key] of [['#f-prog', 'prog'], ['#f-status', 'status'], ['#f-kind', 'kind'], ['#f-src', 'src'], ['#f-month', 'month'], ['#f-area', 'area']])
     $(id).addEventListener('change', e => { filters[key] = e.target.value; saveFilters(); renderList() });
   $('#f-kw').addEventListener('change', e => { filters.kwOnly = e.target.checked; saveFilters(); renderList() });
   $('#q').addEventListener('input', renderList);
@@ -696,13 +932,13 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
       const noTime = c.deadlines.some(x => x.length === 10);
       const fav = !!favs[c.id];
       const nx = fut[0] || null, dd = nx ? E.daysLeft(nx, t) : null;
-      return `<p class="back"><a class="btn" href="#call" id="d-back">← Torna all'elenco</a></p>
+      return `<div class="d-top"><p class="back"><a class="btn" href="#call" id="d-back">← Torna all'elenco</a></p>
         <div class="due-hero tone-${tone(dd)}">${tile(nx)}<p>${nx ? `<strong>${esc(E.inDays(nx, t))}</strong>${esc(E.fmtDeadline(nx))}` : '<strong>Senza scadenza</strong>aperta fino a nuova comunicazione'}</p></div>
         <div class="meta"><span class="chip ${esc(c.status)}">${esc(E.STATUS[c.status])}</span>${E.isNew(c, prevVisit) ? '<span class="chip new">Nuova</span>' : ''}<span class="chip plain">${esc(E.KIND[c.kind])}</span></div>
         <h2 tabindex="-1"${en}>${esc(c.title)}</h2>
         ${c.code ? `<p class="code">${esc(c.code)}</p>` : ''}
-        ${c.lang === 'en' ? '<p class="hint">Testi nella versione originale in inglese.</p>' : ''}
-        <dl class="facts">
+        ${c.lang === 'en' ? '<p class="hint">Testi nella versione originale in inglese.</p>' : ''}</div>
+        <div class="d-side"><dl class="facts">
           <dt>Programma</dt><dd>${esc(progNames(c))}</dd>
           ${(d?.callTitle && d.callTitle !== c.title) || (d?.callIdentifier && d.callIdentifier !== c.code) ? `<dt>Bando</dt><dd${en}>${esc([d.callTitle !== c.title ? d.callTitle : '', d.callIdentifier && d.callIdentifier !== c.code ? `(${d.callIdentifier})` : ''].filter(Boolean).join(' '))}</dd>` : ''}
           ${d?.project ? `<dt>Progetto UE</dt><dd${en}>${esc([d.project.acronym, d.project.name].filter(Boolean).join(' – '))}${d.project.topic ? ` · ${esc(d.project.topic)}` : ''}</dd>` : ''}
@@ -721,10 +957,10 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
           ${fut.length ? '<button class="btn" type="button" id="d-ics">Aggiungi al calendario</button>' : ''}
           <button class="btn" type="button" id="d-fav" data-id="${esc(c.id)}" aria-pressed="${fav}">${fav ? 'Togli dai preferiti' : 'Aggiungi ai preferiti'}</button>
         </div>
-        <p class="status-msg" id="d-msg" role="status"></p>`;
+        <p class="status-msg" id="d-msg" role="status"></p></div>`;
     }
     function body(d) {
-      if (err) return '<p class="banner err">Non è stato possibile leggere la descrizione. Consulta la pagina ufficiale.</p>';
+      if (err) return '<div class="d-body"><p class="banner err">Non è stato possibile leggere la descrizione. Consulta la pagina ufficiale.</p></div>';
       const sec = [];
       if (d.summary) sec.push(`<p><strong>${esc(d.summary)}</strong></p>`);
       if (d.description) sec.push(`<h3>Descrizione</h3><div class="prose"${en}>${cleanHtml(d.description)}</div>`);
@@ -732,7 +968,7 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
       if (d.updates?.length) sec.push(`<details class="block"><summary>Aggiornamenti (${d.updates.length})</summary>${d.updates.map(u => `<div class="prose"><p class="hint">${esc(E.fmtDate(u.date, true))}</p><div${en}>${cleanHtml(u.html)}</div></div>`).join('')}</details>`);
       if (d.documents?.length) sec.push(`<details class="block"><summary>Documenti (${d.documents.length})</summary><ul>${d.documents.map(x => `<li><a href="${esc(x.url)}" rel="noopener noreferrer" target="_blank"${en}>${esc(x.name)}</a></li>`).join('')}</ul></details>`);
       sec.push(`<p class="hint">Fonte: ${esc(src.label || c.src)}, dati letti il ${esc(E.fmtStamp(src.lastSuccess || data.generated))}. Fa fede la pagina ufficiale.</p>`);
-      return sec.join('');
+      return `<div class="d-body">${sec.join('')}</div>`;
     }
   }
   $('#p-dettaglio').addEventListener('click', async e => {
@@ -784,7 +1020,6 @@ footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted
     if (tab === 'preferenze') fillPrefs();
   }
   // passaggio fra elenco e dettaglio con una breve transizione, se il browser la offre e il movimento non è ridotto
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
   let shown = location.hash.slice(1);
   window.addEventListener('hashchange', () => {
     const h = location.hash.slice(1), was = shown, isD = x => x.startsWith('call/');

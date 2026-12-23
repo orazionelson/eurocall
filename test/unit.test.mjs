@@ -288,3 +288,30 @@ test('pagina: scadenze per settimana, da lunedì, a Bruxelles', () => {
   assert.equal(r.weeks[7].start, '2027-02-08');
   assert.equal(r.later, 1);
 });
+
+test('pagina: aree di Horizon, mosaico, mesi e giorni', () => {
+  const now = Date.parse('2026-12-23T10:00:00Z');
+  const c = (code, progs, deadlines, kind = 'call') => ({ code, progs, deadlines, kind, title: code });
+  const calls = [
+    c('HORIZON-CL5-2027-01-D3-01', ['HORIZON'], ['2027-01-10']),
+    c('HORIZON-CL5-2027-02-D3-02', ['HORIZON'], ['2027-03-10']),
+    c('HORIZON-HLTH-2027-01', ['HORIZON'], ['2027-01-12']),
+    c('HORIZON-NEB-2027-02-NEB-SOIL-01', ['HORIZON', 'NEB'], ['2027-01-12']),
+    c('12902', ['HORIZON'], ['2027-02-03T23:59+01:00'], 'cascade'),
+    c('ERASMUS-EDU-2027-CB-VET', ['ERASMUS'], ['2027-02-26']),
+    c(null, ['FESR-ER'], []),
+  ];
+  assert.deepEqual(calls.map(E.areaOf), ['clima', 'clima', 'salute', 'neb', 'cascata', null, null]);
+  const m = E.mosaic(calls, now);
+  assert.deepEqual(m.map(g => g.id), ['horizon', 'eu', 'er']);
+  assert.deepEqual(m[0].tiles.map(t => [t.area, t.n, t.soon]), [['clima', 2, 1], ['cascata', 1, 0], ['neb', 1, 1], ['salute', 1, 1]]);
+  assert.deepEqual(m[1].tiles.map(t => [t.prog, t.label, t.n]), [['ERASMUS', 'Erasmus+', 1]]);
+  assert.equal(m[2].tiles[0].prog, 'FESR-ER');
+  const months = E.monthsFrom(now, 3);
+  assert.deepEqual(months, ['2026-12', '2027-01', '2027-02']);
+  const mx = E.matrix(calls, now, months);
+  assert.deepEqual(mx.map(r => [r.prog, r.cells, r.total]), [['HORIZON', { '2027-01': 3, '2027-02': 1 }, 4], ['ERASMUS', { '2027-02': 1 }, 1]]);
+  assert.deepEqual(E.dayCounts(calls, now), { '2027-01-10': 1, '2027-03-10': 1, '2027-01-12': 2, '2027-02-03': 1, '2027-02-26': 1 });
+  const sel = E.select(calls, { prog: 'all', area: 'clima', q: '' }, {}, now);
+  assert.deepEqual(sel.list.map(x => x.code), ['HORIZON-CL5-2027-01-D3-01', 'HORIZON-CL5-2027-02-D3-02']);
+});
