@@ -42,32 +42,38 @@ const texts = (p, sel) => p.$$eval(sel, n => n.map(x => x.textContent.replace(/\
 const codes = p => p.$$eval('#list .card', n => n.map(x => x.querySelector('.code')?.textContent || x.querySelector('h3').textContent.trim()));
 const visible = (p, sel) => p.isVisible(sel);
 
-test('primo avvio: scelta dei programmi; dalla seconda apertura l\'elenco filtrato compare subito', async t => {
+test('primo avvio: elenco completo con l\'invito a scegliere i programmi; dalla seconda apertura l\'elenco filtrato compare subito', async t => {
   const p = await open(t);
-  assert.ok(await visible(p, '#p-benvenuto'));
-  assert.ok(!(await visible(p, '#p-call')));
-  const labels = await texts(p, '#w-progs label');
+  await p.waitForSelector('#list .card');
+  assert.ok(await visible(p, '#hello'));
+  assert.equal((await p.$$eval('h1', n => n.length)), 1);
+  assert.equal((await codes(p)).length, 14);
+  await p.click('#hello-prefs');
+  await p.waitForSelector('#s-progs input');
+  const labels = await texts(p, '#s-progs label');
   assert.ok(labels.includes('CERV (cittadini, uguaglianza, diritti e valori) (1)'), labels.join(' | '));
   assert.ok(!labels.some(l => /Regione|FESR/.test(l)) || labels.some(l => /PR FESR Emilia-Romagna \(7\)/.test(l)));
-  await p.check('#w-progs input[value=CERV]');
-  await p.check('#w-progs input[value=NEB]');
-  await p.click('text=Mostra le call');
+  await p.check('#s-progs input[value=CERV]');
+  await p.check('#s-progs input[value=NEB]');
+  await p.click('#s-save');
   await p.waitForFunction(() => location.hash === '#call');
+  assert.ok(!(await visible(p, '#hello')));
   const expected = ['CERV-2027-CITIZENS-TOWN-NT', 'HORIZON-CL6-2027-01-CIRCBIO-02-two-stage', 'HORIZON-NEB-2027-02-NEB-SOIL-01'];
   assert.deepEqual(await codes(p), expected);
   assert.match(await p.textContent('#summary'), /^3 call, dalla scadenza più vicina · filtrate sulle tue preferenze · 2 nascoste perché già scadute$/);
   // seconda apertura: nessun tocco
   await p.goto(server.url);
   await p.waitForSelector('#list .card');
-  assert.ok(!(await visible(p, '#p-benvenuto')));
+  assert.ok(!(await visible(p, '#hello')));
   assert.deepEqual(await codes(p), expected);
   assert.equal(await p.inputValue('#f-prog'), 'mine');
 });
 
 test('parole chiave scelte al primo avvio', async t => {
   const p = await open(t);
-  await p.fill('#w-kw', 'municipalities, turismo');
-  await p.click('text=Mostra le call');
+  await p.click('#tab-preferenze');
+  await p.fill('#s-kw', 'municipalities, turismo');
+  await p.click('#s-save');
   await p.waitForSelector('#list .card');
   assert.deepEqual(await codes(p), ['Sostegno degli investimenti nel settore del turismo - Anno 2026', 'CERV-2027-CITIZENS-TOWN-NT']);
   await p.click('#filters-btn');
@@ -75,10 +81,14 @@ test('parole chiave scelte al primo avvio', async t => {
   assert.equal((await codes(p)).length, 14);
 });
 
-test('salta: tutte le call dalla scadenza più vicina, senza scadenza a parte, filtri e ricerca', async t => {
+test('chiudi il benvenuto: tutte le call dalla scadenza più vicina, senza scadenza a parte, filtri e ricerca', async t => {
   const p = await open(t);
-  await p.click('#w-skip');
+  await p.click('#hello-close');
+  assert.ok(!(await visible(p, '#hello')));
+  assert.equal(await p.evaluate(() => document.activeElement.id), 'summary');
+  await p.reload();
   await p.waitForSelector('#list .card');
+  assert.ok(!(await visible(p, '#hello')), 'il benvenuto chiuso non torna');
   const c = await codes(p);
   assert.equal(c.length, 14);
   assert.equal(c[0], 'LIFE-2025-CET-EUCF');
@@ -153,7 +163,7 @@ test('tastiera: schede con le frecce, dettaglio con Invio, ritorno con Esc sulla
 test('dettaglio: due fasi, ora non indicata, budget, link ufficiale, calendario', async t => {
   const p = await open(t, { hash: '#call/ec-HORIZON-CL6-2027-01-CIRCBIO-02-two-stage' });
   await p.waitForSelector('#p-dettaglio .prose');
-  assert.ok(!(await visible(p, '#p-benvenuto')), 'un link condiviso apre il dettaglio anche al primo avvio');
+  assert.ok(!(await visible(p, '#hello')), 'un link condiviso apre il dettaglio anche al primo avvio');
   const d = (await p.textContent('#p-dettaglio')).replace(/\s+/g, ' ');
   assert.match(d, /8 aprile 2027 \(1ª fase\) · tra 109 giorni/);
   assert.match(d, /16 settembre 2027 \(2ª fase\)/);
@@ -278,7 +288,7 @@ test('tema scuro dal pulsante, conservato alla riapertura; preferenze cancellabi
   await p.click('#s-clear');
   await p.goto(server.url + '#call');
   await p.waitForSelector('#updated strong');
-  assert.ok(await visible(p, '#p-benvenuto'));
+  assert.ok(await visible(p, '#hello'));
 });
 
 /** elementi visibili con testo proprio il cui contrasto è sotto la soglia AA; campi con bordo sotto 3:1 */
@@ -337,7 +347,7 @@ for (const dark of [false, true]) {
     for (const tab of ['preferiti', 'info', 'preferenze']) { await p.click('#tab-' + tab); await p.waitForSelector(`#p-${tab}:not([hidden])`); issues.push(...await contrastIssues(p)) }
     await p.click('#s-clear');
     await p.goto(server.url);
-    await p.waitForSelector('#w-progs input');
+    await p.waitForSelector('#hello:not([hidden])');
     issues.push(...await contrastIssues(p));
     assert.deepEqual(issues, []);
   });
@@ -356,8 +366,9 @@ test('telefono a 375 px: niente scorrimento orizzontale, controlli alti almeno 4
     assert.equal(r.overflow, 0, `${where}: scorrimento orizzontale`);
     assert.deepEqual(r.small, [], `${where}: controlli piccoli`);
   };
-  await check('benvenuto');
-  await p.click('#w-skip');
+  await p.waitForSelector('#list .card');
+  await check('primo avvio');
+  await p.click('#hello-close');
   await p.waitForSelector('#list .card');
   await p.click('#filters-btn');
   await check('elenco con filtri');

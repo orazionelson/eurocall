@@ -202,8 +202,10 @@ details.block[open]>summary{border-bottom:1px solid var(--line)}
 .past{color:var(--muted);text-decoration:line-through}
 .status-msg{min-height:1.5em;font-size:14px;color:var(--muted)}
 footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted)}
-.welcome h2{font-size:34px;font-weight:800;letter-spacing:-.02em;margin:20px 0 6px}
-.welcome .row{margin-top:16px}
+.hello{background:var(--card);border-radius:22px;padding:14px 16px;box-shadow:var(--lift);margin:4px 0 14px}
+.hello h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+.hello p{margin:0}
+.hello .row{margin-top:12px}
 .sources li{margin-bottom:8px}
 #p-info h3{font-size:19px;margin:20px 0 6px}
 @media (min-width:640px){.card h3{font-size:19px}.brand{font-size:34px}}
@@ -343,24 +345,15 @@ table.mx{border-collapse:separate;border-spacing:4px;min-width:100%}
   <p class="updated" id="updated">Caricamento dei dati…</p>
   <div id="banners"></div>
 
-  <section class="panel welcome" id="p-benvenuto" hidden aria-labelledby="h-benvenuto">
-    <h2 id="h-benvenuto" tabindex="-1">Benvenuto</h2>
-    <p class="lead">Scegli i programmi che ti interessano e, se vuoi, alcune parole chiave. Dalla prossima apertura vedrai subito le call corrispondenti, dalla scadenza più vicina. Puoi cambiare tutto in Preferenze.</p>
-    <form id="welcome-form">
-      <fieldset><legend>Programmi</legend><div class="grid2" id="w-progs"></div></fieldset>
-      <div class="field">
-        <label for="w-kw">Parole chiave (facoltative, separate da virgole)</label>
-        <input type="text" id="w-kw" autocomplete="off" placeholder="es. energy, heritage, giovani">
-        <p class="hint">Si cercano nel titolo, nel codice e nelle parole chiave della call. I testi europei sono in inglese.</p>
-      </div>
-      <div class="row">
-        <button class="btn primary" type="submit">Mostra le call</button>
-        <button class="btn" type="button" id="w-skip">Salta</button>
-      </div>
-    </form>
-  </section>
-
   <section class="panel" id="p-call" role="tabpanel" aria-labelledby="tab-call">
+    <section class="hello" id="hello" hidden aria-labelledby="h-hello">
+      <h2 id="h-hello">Benvenuto</h2>
+      <p>Qui trovi le call europee e regionali, dalla scadenza più vicina. Se scegli i programmi che ti interessano e alcune parole chiave, dalla prossima apertura vedrai subito le call corrispondenti.</p>
+      <div class="row">
+        <a class="btn primary" href="#preferenze" id="hello-prefs">Scegli i programmi</a>
+        <button class="btn" type="button" id="hello-close">Chiudi</button>
+      </div>
+    </section>
     <p class="banner note" id="notice">Call del portale Funding &amp; Tenders e dei siti della Regione Emilia-Romagna, aggiornate ogni giorno. Fa fede la pagina ufficiale di ogni call. <a href="#info">Fonti</a></p>
     <div class="toolbar">
       <div class="field"><label for="q" class="vh" style="position:absolute;left:-9999px">Cerca</label>
@@ -425,7 +418,8 @@ table.mx{border-collapse:separate;border-spacing:4px;min-width:100%}
       <p class="hint">Nessun programma scelto: si vedono tutti.</p></fieldset>
     <div class="field" style="margin-bottom:14px">
       <label for="s-kw">Parole chiave, separate da virgole</label>
-      <input type="text" id="s-kw" autocomplete="off">
+      <input type="text" id="s-kw" autocomplete="off" placeholder="es. energy, heritage, giovani">
+      <p class="hint">Si cercano nel titolo, nel codice e nelle parole chiave della call. I testi europei sono in inglese.</p>
     </div>
     <fieldset><legend>Tema</legend>
       <label class="check"><input type="radio" name="theme" value="auto"> Come il sistema</label>
@@ -1020,17 +1014,15 @@ table.mx{border-collapse:separate;border-spacing:4px;min-width:100%}
   let current = 'call';
   function show(hash) {
     let [name, arg] = hash.split('/');
-    if (!prefs && (name === '' || name === 'call') && !arg) name = 'benvenuto';
     const detail = name === 'call' && arg;
-    const tab = TABS.includes(name) ? name : name === 'benvenuto' ? null : 'call';
-    current = name === 'benvenuto' ? 'benvenuto' : tab;
+    const tab = TABS.includes(name) ? name : 'call';
+    current = tab;
     document.body.dataset.view = detail ? 'dettaglio' : current;
-    document.querySelectorAll('.tab').forEach(b => { const on = b.dataset.tab === tab; b.setAttribute('aria-selected', String(on)); b.tabIndex = on || (!tab && b.dataset.tab === 'call') ? 0 : -1 });
-    $('#p-benvenuto').hidden = name !== 'benvenuto';
+    document.querySelectorAll('.tab').forEach(b => { const on = b.dataset.tab === tab; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1 });
+    $('#hello').hidden = !!prefs;
     $('#p-call').hidden = tab !== 'call' || !!detail;
     $('#p-dettaglio').hidden = !detail;
     for (const t of ['preferiti', 'preferenze', 'info']) $('#p-' + t).hidden = tab !== t;
-    if (name === 'benvenuto') { renderProgs('#w-progs', []); $('#h-benvenuto').focus({ preventScroll: true }) }
     if (detail) { lastCard = decodeURIComponent(arg); if (data) showDetail(lastCard); scrollTo(0, 0) }
     else if (tab === 'call' && lastCard) {
       const a = document.querySelector(`.card[data-id="${CSS.escape(lastCard)}"] h3 a`);
@@ -1079,8 +1071,8 @@ table.mx{border-collapse:separate;border-spacing:4px;min-width:100%}
     filters = { ...filters, prog: 'mine', kwOnly: true }; saveFilters();
     if (data) { buildFilters(); renderList() }
   }
-  $('#welcome-form').addEventListener('submit', e => { e.preventDefault(); savePrefs({ programs: chosen('#w-progs'), keywords: parseKw($('#w-kw').value) }); location.hash = 'call' });
-  $('#w-skip').addEventListener('click', () => { savePrefs({ programs: [], keywords: [] }); location.hash = 'call' });
+  // primo avvio: l'elenco completo, con un invito a scegliere i programmi; «Chiudi» salva preferenze vuote
+  $('#hello-close').addEventListener('click', () => { savePrefs({ programs: [], keywords: [] }); $('#hello').hidden = true; $('#summary').focus() });
   function fillPrefs() {
     renderProgs('#s-progs', prefs?.programs || []);
     $('#s-kw').value = (prefs?.keywords || []).join(', ');
@@ -1089,7 +1081,7 @@ table.mx{border-collapse:separate;border-spacing:4px;min-width:100%}
   document.querySelectorAll('input[name=theme]').forEach(r => r.addEventListener('change', () => setTheme(r.value)));
   $('#s-save').addEventListener('click', () => { savePrefs({ programs: chosen('#s-progs'), keywords: parseKw($('#s-kw').value) }); location.hash = 'call' });
   $('#s-clear').addEventListener('click', () => {
-    store.clear(); prefs = null; favs = {}; filters = { ...DEFAULT_FILTERS }; favCount(); applyTheme();
+    store.clear(); prefs = null; favs = {}; filters = { ...DEFAULT_FILTERS }; favCount(); applyTheme(); $('#hello').hidden = false;
     $('#s-msg').textContent = 'Preferenze, filtri, preferiti e data dell\'ultima visita sono stati cancellati.';
     if (data) { buildFilters(); renderList() }
   });
