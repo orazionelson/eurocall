@@ -1,8 +1,12 @@
 # eurocall
 
-Pagina web per il telefono che mostra le call di finanziamento aperte e in arrivo, europee e della Regione Emilia-Romagna, ordinate per scadenza. Funziona nel browser, senza installazione, account o server: legge soltanto i file JSON di `data/`, aggiornati ogni giorno da GitHub Actions.
+eurocall è una pagina web che raccoglie le call di finanziamento europee aperte e in arrivo, insieme ai bandi della Regione Emilia-Romagna, e le ordina per scadenza. Si consulta dal browser del telefono o del computer, senza installazioni né account, ed è pensata per enti di ricerca, imprese, associazioni e professionisti che cercano un finanziamento per un progetto e vogliono sapere quali call scadono e quando.
 
-Progetto indipendente, non affiliato alla Commissione europea né alla Regione Emilia-Romagna. Fa fede la pagina ufficiale di ogni call.
+Ogni mattina una raccolta automatica legge il portale Funding & Tenders della Commissione europea, che pubblica le call di Horizon Europe, Erasmus+, Europa digitale, LIFE e degli altri programmi a gestione diretta, e i siti del PR FESR e della Regione Emilia-Romagna. La pagina permette di cercare per titolo, codice o tema e di filtrare le call per programma, area di Horizon Europe, stato, tipo, fonte e mese di scadenza. Oltre all'elenco offre tre viste d'insieme, cioè un mosaico con un tassello per programma o area, tanto più grande quante più call contiene, una tabella che incrocia programmi e mesi di scadenza e un calendario che colora i giorni con almeno una scadenza; da ogni tassello, casella o giorno si arriva all'elenco delle call corrispondenti. Nelle preferenze si indicano i programmi e le parole chiave di interesse, e la pagina segnala le call nuove dall'ultima visita. Le call si salvano fra i preferiti, che restano soltanto sul dispositivo, e la scadenza si aggiunge al proprio calendario con un file .ics. Ogni scheda rimanda alla pagina ufficiale della call, che resta il riferimento per termini e documenti.
+
+Il sito è pubblicato su GitHub Pages all'indirizzo [orazionelson.github.io/eurocall](https://orazionelson.github.io/eurocall/).
+
+Progetto indipendente, non affiliato alla Commissione europea né alla Regione Emilia-Romagna.
 
 ## Struttura
 
@@ -10,6 +14,7 @@ Progetto indipendente, non affiliato alla Commissione europea né alla Regione E
 |---|---|
 | `index.html` | la pagina: HTML, CSS e JavaScript in un solo file; le funzioni pure sono in `<script id="core">` |
 | `fonts/` | Bricolage Grotesque e Figtree (sottoinsieme latino), con le licenze OFL; nessuna richiesta a servizi esterni |
+| `img/` | icona del sito e immagine di anteprima per chat e social (Open Graph) |
 | `data/calls.json` | elenco leggero: stato delle fonti, data di aggiornamento e una riga per call |
 | `data/details/<id>.json` | descrizione, condizioni, budget e aggiornamenti di ogni call, con l'HTML già ripulito |
 | `scripts/collect.mjs` | raccolta dei dati, Node 22 senza dipendenze |
@@ -43,12 +48,6 @@ npm test             # prove unitarie (solo Node)
 npm run test:e2e     # prove end-to-end in Chromium
 ```
 
-## Pubblicazione su GitHub Pages
-
-1. In *Settings → Pages* scegliere come sorgente **GitHub Actions**. Con un repository privato GitHub Pages richiede un piano a pagamento; il sito pubblicato è comunque pubblico.
-2. Il workflow `update.yml` parte ogni giorno alle 4:23 UTC, a ogni push su `main` e a mano da *Actions → Dati e pubblicazione → Run workflow*. Raccoglie i dati, li salva con un commit in `data/` e pubblica il sito nello stesso workflow, perché i commit fatti con `GITHUB_TOKEN` non avviano altri workflow.
-3. Il sito è all'indirizzo `https://<utente>.github.io/eurocall/`.
-
 ## Fonti
 
 **Portale Funding & Tenders** della Commissione europea, API di ricerca pubblica (chiave `SEDIA`). La query è la stessa della pagina *Calls for proposals* del portale: tipi 1, 2, 8 e 17, stato aperto o in arrivo, `DATASOURCE` SEDIA, lingua inglese. La ricerca restituisce già descrizioni, condizioni e budget, quindi non servono richieste di dettaglio. Note sui dati:
@@ -68,3 +67,7 @@ Un modulo in `scripts/sources/` esporta un oggetto con `id`, `label`, `short`, `
 ## Riservatezza
 
 Non sono conservati nomi, email o telefoni dei referenti: i campi dei contatti non vengono letti e gli indirizzi email e i numeri di telefono rimasti nei testi sono rimossi. La pagina non usa cookie né strumenti di tracciamento; preferenze, preferiti e data dell'ultima visita restano nel `localStorage` del dispositivo.
+
+## Licenza
+
+Il codice è distribuito con licenza MIT (file `LICENSE`). I caratteri Bricolage Grotesque e Figtree mantengono la licenza OFL. I dati pubblicati restano soggetti alle condizioni delle rispettive fonti.
