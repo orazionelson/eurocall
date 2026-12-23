@@ -424,3 +424,9 @@ test('schermo largo: filtri sempre visibili, call su due colonne, schede in test
   const cols = await p.evaluate(() => [document.querySelector('.d-side').getBoundingClientRect(), document.querySelector('.d-body').getBoundingClientRect()].map(b => Math.round(b.left)));
   assert.ok(cols[1] > cols[0] + 300, 'dati e descrizione affiancati');
 });
+
+test('testata: collegamento al repository GitHub in una nuova scheda', async t => {
+  const p = await open(t, { storage: { prefs: SKIPPED } });
+  const a = await p.$eval('#gh-link', e => ({ href: e.href, target: e.target, rel: e.rel, label: e.getAttribute('aria-label'), w: e.getBoundingClientRect().width, h: e.getBoundingClientRect().height }));
+  assert.deepEqual(a, { href: 'https://github.com/orazionelson/eurocall', target: '_blank', rel: 'noopener noreferrer', label: 'Codice sorgente su GitHub (si apre in una nuova scheda)', w: 44, h: 44 });
+});
