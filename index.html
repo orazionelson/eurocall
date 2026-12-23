@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>eurocall · call di finanziamento europee e regionali</title>
-<meta name="description" content="Call di finanziamento aperte e in arrivo, europee e della Regione Emilia-Romagna, ordinate per scadenza. Aggiornate ogni giorno.">
+<title>eurocall · call europee e bandi dell'Emilia-Romagna per scadenza</title>
+<meta name="description" content="Call aperte e in arrivo di Horizon Europe, Erasmus+, Europa digitale e degli altri programmi UE, con i bandi dell'Emilia-Romagna, per scadenza. Aggiornate ogni giorno.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#4338e8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#2a2380" media="(prefers-color-scheme: dark)">
@@ -17,14 +17,15 @@
 <meta property="og:site_name" content="eurocall">
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://orazionelson.github.io/eurocall/">
-<meta property="og:title" content="eurocall · call di finanziamento europee e regionali">
-<meta property="og:description" content="Call di finanziamento aperte e in arrivo, europee e della Regione Emilia-Romagna, ordinate per scadenza. Aggiornate ogni giorno.">
+<meta property="og:title" content="eurocall · call europee e bandi dell'Emilia-Romagna per scadenza">
+<meta property="og:description" content="Call aperte e in arrivo di Horizon Europe, Erasmus+, Europa digitale e degli altri programmi UE, con i bandi dell'Emilia-Romagna, per scadenza. Aggiornate ogni giorno.">
 <meta property="og:image" content="https://orazionelson.github.io/eurocall/img/og.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="eurocall: call di finanziamento europee e regionali, dalla scadenza più vicina">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"eurocall","url":"https://orazionelson.github.io/eurocall/","description":"Call aperte e in arrivo di Horizon Europe, Erasmus+, Europa digitale e degli altri programmi UE, con i bandi dell'Emilia-Romagna, per scadenza. Aggiornate ogni giorno.","inLanguage":"it"}</script>
 <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -80,7 +81,7 @@ header.top{background:var(--sky);color:var(--sky-ink);border-radius:0 0 28px 28p
 header.top .bar-row{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:8px}
 .brand{font-size:30px;font-weight:800;letter-spacing:-.03em;margin:0;display:flex;align-items:center;gap:8px}
 .brand svg{flex:none}
-.tagline{font-size:13px;margin:0;opacity:.92}
+.tagline{font-family:Figtree,sans-serif;font-size:13px;font-weight:400;line-height:1.4;margin:0;opacity:.92}
 .top .grow{flex:1;min-width:0}
 .iconbtn{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);background:transparent;color:inherit;cursor:pointer}
 .iconbtn:focus-visible{outline-color:var(--sun)}
@@ -201,7 +202,7 @@ details.block[open]>summary{border-bottom:1px solid var(--line)}
 .past{color:var(--muted);text-decoration:line-through}
 .status-msg{min-height:1.5em;font-size:14px;color:var(--muted)}
 footer.foot{margin-top:24px;padding:14px 0 24px;font-size:13px;color:var(--muted)}
-.welcome h1{font-size:34px;font-weight:800;letter-spacing:-.02em;margin:20px 0 6px}
+.welcome h2{font-size:34px;font-weight:800;letter-spacing:-.02em;margin:20px 0 6px}
 .welcome .row{margin-top:16px}
 .sources li{margin-bottom:8px}
 #p-info h3{font-size:19px;margin:20px 0 6px}
@@ -313,7 +314,7 @@ table.mx{border-collapse:separate;border-spacing:4px;min-width:100%}
     <div class="bar-row">
       <div class="grow">
         <p class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="15" width="7" height="13" rx="3" fill="#ffd23f"/><rect x="12.5" y="5" width="7" height="23" rx="3" fill="#ff7a6b"/><rect x="22" y="10" width="7" height="18" rx="3" fill="#ffd23f"/></svg>eurocall</p>
-        <p class="tagline">Call di finanziamento europee e regionali, per scadenza</p>
+        <h1 class="tagline">Call di finanziamento europee e regionali, per scadenza</h1>
       </div>
       <a class="iconbtn" id="gh-link" href="https://github.com/orazionelson/eurocall" target="_blank" rel="noopener noreferrer" aria-label="Codice sorgente su GitHub (si apre in una nuova scheda)" title="Codice sorgente su GitHub (si apre in una nuova scheda)">
         <!-- marchio GitHub da Octicons 19.44.0, © GitHub Inc., licenza MIT (vendor/octicons/LICENSE) -->
@@ -343,7 +344,7 @@ table.mx{border-collapse:separate;border-spacing:4px;min-width:100%}
   <div id="banners"></div>
 
   <section class="panel welcome" id="p-benvenuto" hidden aria-labelledby="h-benvenuto">
-    <h1 id="h-benvenuto" tabindex="-1">Benvenuto</h1>
+    <h2 id="h-benvenuto" tabindex="-1">Benvenuto</h2>
     <p class="lead">Scegli i programmi che ti interessano e, se vuoi, alcune parole chiave. Dalla prossima apertura vedrai subito le call corrispondenti, dalla scadenza più vicina. Puoi cambiare tutto in Preferenze.</p>
     <form id="welcome-form">
       <fieldset><legend>Programmi</legend><div class="grid2" id="w-progs"></div></fieldset>

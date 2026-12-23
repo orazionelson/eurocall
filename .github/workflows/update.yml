@@ -52,7 +52,7 @@ jobs:
       - name: Preparazione del sito
         run: |
           mkdir _site
-          cp -r index.html fonts img data _site/
+          cp -r index.html sitemap.xml fonts img data _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -326,5 +326,10 @@ test('pagina: anteprima Open Graph con indirizzi assoluti e immagini presenti', 
   const png = fs.readFileSync(path.join(root, 'img/og.png'));
   assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630]);
   for (const f of ['icona.svg', 'icona-32.png', 'icona-180.png']) assert.ok(fs.existsSync(path.join(root, 'img', f)), f);
-  assert.match(fs.readFileSync(path.join(root, '.github/workflows/update.yml'), 'utf8'), /cp -r index\.html fonts img data _site\//);
+  assert.match(fs.readFileSync(path.join(root, '.github/workflows/update.yml'), 'utf8'), /cp -r index\.html sitemap\.xml fonts img data _site\//);
+  assert.match(fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8'), new RegExp(`<loc>${base}</loc>`));
+  const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+  assert.deepEqual([ld['@type'], ld.name, ld.url, ld.inLanguage], ['WebSite', 'eurocall', base, 'it']);
+  assert.equal(ld.description, html.match(/<meta name="description" content="([^"]+)">/)[1]);
+  assert.equal(html.match(/<h1[ >]/g).length, 1, 'un solo h1');
 });
