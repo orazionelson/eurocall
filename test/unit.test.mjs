@@ -315,3 +315,16 @@ test('pagina: aree di Horizon, mosaico, mesi e giorni', () => {
   const sel = E.select(calls, { prog: 'all', area: 'clima', q: '' }, {}, now);
   assert.deepEqual(sel.list.map(x => x.code), ['HORIZON-CL5-2027-01-D3-01', 'HORIZON-CL5-2027-02-D3-02']);
 });
+
+test('pagina: anteprima Open Graph con indirizzi assoluti e immagini presenti', () => {
+  const meta = k => html.match(new RegExp(`<meta property="og:${k}" content="([^"]+)">`))?.[1];
+  const base = 'https://orazionelson.github.io/eurocall/';
+  assert.equal(meta('url'), base);
+  assert.equal(meta('image'), base + 'img/og.png');
+  assert.ok(meta('title') && meta('description') && meta('image:alt'));
+  assert.match(html, /<meta name="twitter:card" content="summary_large_image">/);
+  const png = fs.readFileSync(path.join(root, 'img/og.png'));
+  assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630]);
+  for (const f of ['icona.svg', 'icona-32.png', 'icona-180.png']) assert.ok(fs.existsSync(path.join(root, 'img', f)), f);
+  assert.match(fs.readFileSync(path.join(root, '.github/workflows/update.yml'), 'utf8'), /cp -r index\.html fonts img data _site\//);
+});
