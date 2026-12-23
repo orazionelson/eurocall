@@ -70,4 +70,4 @@ Non sono conservati nomi, email o telefoni dei referenti: i campi dei contatti n
 
 ## Licenza
 
-Il codice è distribuito con licenza MIT (file `LICENSE`). I caratteri Bricolage Grotesque e Figtree mantengono la licenza OFL. I dati pubblicati restano soggetti alle condizioni delle rispettive fonti.
+Il codice è distribuito con licenza MIT (file `LICENSE`). I caratteri Bricolage Grotesque e Figtree mantengono la licenza OFL e il marchio GitHub, tratto dalle Octicons, la licenza MIT. I dati pubblicati restano soggetti alle condizioni delle rispettive fonti.
