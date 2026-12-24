@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-23T11:40:25Z",
+ "generated": "2026-12-24T11:45:25Z",
  "sources": {
   "ec-ft": {
    "label": "Portale Funding & Tenders della Commissione europea",
@@ -9,13 +9,13 @@
    "lang": "en",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-23T11:40:25Z",
-   "total": 597,
-   "count": 597,
+   "lastSuccess": "2026-12-24T11:45:25Z",
+   "total": 598,
+   "count": 598,
    "portal": {
-    "total": 597,
+    "total": 598,
     "open": 367,
-    "forthcoming": 230
+    "forthcoming": 231
    }
   },
   "rer-fesr": {
@@ -25,9 +25,9 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-23T11:40:25Z",
-   "total": 145,
-   "count": 7
+   "lastSuccess": "2026-12-24T11:45:25Z",
+   "total": 146,
+   "count": 8
   },
   "rer-portale": {
    "label": "Portale della Regione Emilia-Romagna",
@@ -36,7 +36,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-23T11:40:25Z",
+   "lastSuccess": "2026-12-24T11:45:25Z",
    "total": 85,
    "count": 0
   }
@@ -206,6 +206,7 @@
 {"id":"ec-EuropeAid_187959_DD_ACT_UA","src":"ec-ft","code":"EuropeAid/187959/DD/ACT/UA","title":"Enhancing the institutional capacity of the Economic Security Bureau of Ukraine in combating currency counterfeiting through the implementation of the International Convention for the Suppression of Counterfeiting Currency, signed in Geneva on 20 April 1929, and EU acquis.","lang":"en","progs":["ALTRI"],"pl":"EU External Action - Prospect (RELEX-PROSPECT)","kind":"call","status":"open","opens":"2026-11-06","deadlines":["2027-02-05"],"action":"42958121","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187959PROSPECTSEN","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-EuropeAid_188136_DD_ACT_MK","src":"ec-ft","code":"EuropeAid/188136/DD/ACT/MK","title":"MK 24 IPA OT 01 26 Digital Transformation of the Ministry of Sport — Sports Information System (SISMS)","lang":"en","progs":["ALTRI"],"pl":"EU External Action - Prospect (RELEX-PROSPECT)","kind":"call","status":"open","opens":"2026-11-18","deadlines":["2027-02-05"],"action":"42958121","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/188136PROSPECTSEN","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-EuropeAid_188166_DD_ACT_UG","src":"ec-ft","code":"EuropeAid/188166/DD/ACT/UG","title":"Breaking Barriers, Building Futures: Enhancing Economic and Social Inclusion of Women and Girls in Uganda","lang":"en","progs":["ALTRI"],"pl":"EU External Action - Prospect (RELEX-PROSPECT)","kind":"call","status":"open","opens":"2026-12-02","deadlines":["2027-02-09"],"action":"42893160","url":"https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188166","seen":"2026-12-21T10:56:53Z"},
+{"id":"rer-7d90ff87236849ed870829404bc3a7fa","src":"rer-fesr","code":null,"title":"Recupero del patrimonio abitativo pubblico di Comuni e Acer","lang":"it","progs":["FESR-ER"],"pl":"PR FESR Emilia-Romagna","kind":"interest","status":"forthcoming","opens":"2027-01-04T10:00+01:00","deadlines":["2027-02-09T16:00+01:00"],"action":"Manifestazioni di interesse","url":"https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/riqualificazione-del-patrimonio-abitativo-pubblico-di-comuni-e-acer","seen":"2026-12-24T11:45:25Z"},
 {"id":"ec-ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL","src":"ec-ft","code":"ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL","title":"Capacity Building in Higher Education: Cross-Regional","lang":"en","progs":["ERASMUS"],"pl":"Erasmus+","kind":"call","status":"open","opens":"2026-12-03","deadlines":["2027-02-09T17:00+01:00"],"action":"ERASMUS Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL","kw":"capacity building · erasmus+ · global gateway · higher education · chemistry · climate change · competitiveness, innovation, research & develop · computer sciences - operating systems (software development only) · continuing professional training · creation of processes and new forms of cooperation · curriculum design and development · democratic engagement and civic participation · economics","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-ERASMUS-EDU-2027-CBHE-REGION-1","src":"ec-ft","code":"ERASMUS-EDU-2027-CBHE-REGION-1","title":"Capacity Building in Higher Education: Western Balkans","lang":"en","progs":["ERASMUS"],"pl":"Erasmus+","kind":"call","status":"open","opens":"2026-12-03","deadlines":["2027-02-09T17:00+01:00"],"action":"ERASMUS Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1","kw":"capacity building · erasmus+ · global gateway · higher education · chemistry · climate change · competitiveness, innovation, research & develop · computer sciences - operating systems (software development only) · continuing professional training · creation of processes and new forms of cooperation · curriculum design and development · democratic engagement and civic participation · economics","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-ERASMUS-EDU-2027-CBHE-REGION-10","src":"ec-ft","code":"ERASMUS-EDU-2027-CBHE-REGION-10","title":"Capacity Building in Higher Education: Latin America","lang":"en","progs":["ERASMUS"],"pl":"Erasmus+","kind":"call","status":"open","opens":"2026-12-03","deadlines":["2027-02-09T17:00+01:00"],"action":"ERASMUS Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10","kw":"capacity building · erasmus+ · global gateway · higher education · chemistry · climate change · competitiveness, innovation, research & develop · computer sciences - operating systems (software development only) · continuing professional training · creation of processes and new forms of cooperation · curriculum design and development · democratic engagement and civic participation · economics","seen":"2026-12-21T10:56:53Z"},
@@ -302,6 +303,7 @@
 {"id":"ec-ERASMUS-YOUTH-2027-CB-WB","src":"ec-ft","code":"ERASMUS-YOUTH-2027-CB-WB","title":"Capacity Building in the field of Youth in Western Balkans","lang":"en","progs":["ERASMUS"],"pl":"Erasmus+","kind":"call","status":"open","opens":"2026-12-02","deadlines":["2027-03-02T17:00+01:00"],"action":"ERASMUS Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-WB","kw":"capacity building · ngo · western balkans countries · youth · civil society organisations · democratic engagement and civic participation · environment · inclusion of people with fewer opportunities · informal and non formal learning · media literacy · performing arts · training and learning within the context of youth work · youth empowerment · youth engagement · youth participation","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-ERASMUS-YOUTH-2027-YOUTH-TOG","src":"ec-ft","code":"ERASMUS-YOUTH-2027-YOUTH-TOG","title":"European Youth Together 2027","lang":"en","progs":["ERASMUS"],"pl":"Erasmus+","kind":"call","status":"open","opens":"2026-12-02","deadlines":["2027-03-02T17:00+01:00"],"action":"ERASMUS Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-YOUTH-TOG","kw":"civic participation · ngos · youth · youth participation · civil society · civil society organisations · democratic engagement and civic participation · democratic participation · grassroots ngos · inclusion of people with fewer opportunities · local ngos · ngo youth sector · social inclusion · training and learning within the context of youth work · youth ngos · youth empowerment","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-HORIZON-BRIDGING-2027-05-01","src":"ec-ft","code":"HORIZON-BRIDGING-2027-05-01","title":"Skills for innovative SMEs","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"call","status":"open","opens":"2026-12-01","deadlines":["2027-03-03"],"action":"HORIZON Coordination and Support Actions","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-05-01","kw":"capacity building · een · enterprise europe network · financial support for third parties · gender equality in r&i · msca · marie skłodowska-curie actions · researcher mobility · sme support scheme · skills shortages · business support services · doctoral or equivalent · equal opportunities · gender in innovation development · identification of skills needs · innovation management consulting","seen":"2026-12-21T10:56:53Z"},
+{"id":"ec-cs-17042","src":"ec-ft","code":"HORIZON-CL6-2026-03-GOVERNANCE-06","title":"GeoCommons open call (2027-03G)","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"forthcoming","opens":"2027-01-03","deadlines":["2027-03-03T12:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17042","project":"GeoCommons","seen":"2026-12-24T11:45:25Z"},
 {"id":"ec-HORIZON-CL5-2027-01-D1-07","src":"ec-ft","code":"HORIZON-CL5-2027-01-D1-07","title":"Advancing understanding, modelling and prediction of extreme events in a changing climate","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"call","status":"open","opens":"2026-11-17","deadlines":["2027-03-04"],"action":"HORIZON Research and Innovation Actions","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-07","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-HORIZON-CL5-2027-01-D1-08","src":"ec-ft","code":"HORIZON-CL5-2027-01-D1-08","title":"Palaeoclimate science for a better understanding of Earth system dynamics","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"call","status":"open","opens":"2026-11-17","deadlines":["2027-03-04"],"action":"HORIZON Research and Innovation Actions","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-08","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-HORIZON-CL5-2027-01-D1-09","src":"ec-ft","code":"HORIZON-CL5-2027-01-D1-09","title":"Assessing the performance of policy instruments to inform climate change mitigation action","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"call","status":"open","opens":"2026-11-17","deadlines":["2027-03-04"],"action":"HORIZON Research and Innovation Actions","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-09","seen":"2026-12-21T10:56:53Z"},

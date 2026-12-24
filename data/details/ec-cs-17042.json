@@ -1,0 +1,16 @@
+{
+ "id": "ec-cs-17042",
+ "description": "<p><strong>GeoCommons</strong> is intended to strengthen the open geospatial software community, and increase economic sustainability of critical software assets and innovation. </p><p>We are seeking project proposals <strong>between 5000 - 50000 euro's </strong>that contribute to the <strong><a href=\"https://nlnet.nl/geocommons\" rel=\"noopener noreferrer\" target=\"_blank\">open geospatial commons</a>.</strong> In scope are innovations, enhancements and modernising libraries, tools and datasets. This also includes improving security, efficiency, data provenance, software supply chain management, reproducibility and agility.</p>",
+ "conditions": "<p>Projects can be submitted through <a href=\"https://nlnet.nl/propose\" rel=\"noopener noreferrer\" target=\"_blank\">https://NLnet.nl/propose</a>, please check the <a href=\"https://nlnet.nl/geocommons/guideforapplicants\" rel=\"noopener noreferrer\" target=\"_blank\">guide for applicants</a> and our <a href=\"https://nlnet.nl/foundation/policies/generativeAI/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">Generative AI policy</a> <strong>before</strong> you start writing a proposal - this might save you a lot of work. Anyone can apply, including private individuals and organisations of any type, provided that your proposal has a <a href=\"https://nlnet.nl/OIS/european-dimension/\" rel=\"noopener noreferrer\" target=\"_blank\">clear European dimension</a>. All outcomes should become available under a free and open license.</p><p>There is a <a href=\"https://nlnet.nl/geocommons/guideforapplicants/#criteria-for-awarding-financial-support\" rel=\"noopener noreferrer\" target=\"_blank\">two stage evaluation process followed by an external review</a>.</p>",
+ "budget": {
+  "total": 3600000,
+  "currency": "EUR"
+ },
+ "deadlineModel": "single-stage",
+ "project": {
+  "acronym": "GeoCommons",
+  "name": "GeoCommons",
+  "topic": "HORIZON-CL6-2026-03-GOVERNANCE-06"
+ },
+ "callTitle": "GeoCommons open call (2027-03G)"
+}
