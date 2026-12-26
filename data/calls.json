@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-25T11:40:44Z",
+ "generated": "2026-12-26T11:08:51Z",
  "sources": {
   "ec-ft": {
    "label": "Portale Funding & Tenders della Commissione europea",
@@ -15,7 +15,7 @@
     "forthcoming": 231
    },
    "ok": false,
-   "error": "l'API di ricerca ha risposto HTTP 502",
+   "error": "l'API di ricerca ha risposto HTTP 500",
    "lastSuccess": "2026-12-24T11:45:25Z"
   },
   "rer-fesr": {
@@ -25,7 +25,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-25T11:40:44Z",
+   "lastSuccess": "2026-12-26T11:08:51Z",
    "total": 146,
    "count": 8
   },
@@ -36,7 +36,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-25T11:40:44Z",
+   "lastSuccess": "2026-12-26T11:08:51Z",
    "total": 85,
    "count": 0
   }
