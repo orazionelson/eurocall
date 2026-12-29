@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-28T13:29:21Z",
+ "generated": "2026-12-29T12:51:31Z",
  "sources": {
   "ec-ft": {
    "label": "Portale Funding & Tenders della Commissione europea",
@@ -9,12 +9,12 @@
    "lang": "en",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-28T13:29:21Z",
-   "total": 598,
-   "count": 598,
+   "lastSuccess": "2026-12-29T12:51:31Z",
+   "total": 596,
+   "count": 596,
    "portal": {
-    "total": 598,
-    "open": 367,
+    "total": 596,
+    "open": 365,
     "forthcoming": 231
    }
   },
@@ -25,7 +25,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-28T13:29:21Z",
+   "lastSuccess": "2026-12-29T12:51:31Z",
    "total": 146,
    "count": 8
   },
@@ -36,7 +36,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-28T13:29:21Z",
+   "lastSuccess": "2026-12-29T12:51:31Z",
    "total": 85,
    "count": 0
   }
@@ -81,8 +81,6 @@
 {"id":"ec-cs-15661","src":"ec-ft","code":"HORIZON-CL6-2025-01-CIRCBIO-15","title":"ForestPathways – Building Knowledge and Solutions for Resilient Forests and Sustainable Forest-Based Futures","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-09-15","deadlines":["2026-12-02T11:00+01:00","2027-06-02T11:00+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15661","project":"FOREST","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-16721","src":"ec-ft","code":"CERV-2024-CITIZENS-VALUES","title":"Low threshold - Elérhető","lang":"en","progs":["CERV"],"pl":"CERV","kind":"cascade","status":"open","opens":"2026-10-19","deadlines":["2026-12-12T12:00+01:00","2027-02-12T12:00+01:00","2027-04-12T12:00+02:00","2027-06-12T12:00+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721","project":"CLD","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-17239","src":"ec-ft","code":"HORIZON-EIT-2025-KIC-IBA-F","title":"Seedbed Venture Catalyst Call for Startups","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-11-06","deadlines":["2026-12-16T12:00+01:00","2027-01-27T12:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239","project":"EITFood BP26-28","seen":"2026-12-21T10:56:53Z"},
-{"id":"ec-cs-16801","src":"ec-ft","code":"CERV-2024-CITIZENS-VALUES","title":"Call for proposals for large grants No. 4/SPLOT/GD/2026","lang":"en","progs":["CERV"],"pl":"CERV","kind":"cascade","status":"open","opens":"2026-10-27","deadlines":["2026-12-28T12:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801","project":"SPLOT wartosci 2.0","seen":"2026-12-21T10:56:53Z"},
-{"id":"ec-cs-16842","src":"ec-ft","code":"CREA-CULT-2025-COOP-UA-2","title":"Cultural Horizons: Artistic Mobility","lang":"en","progs":["CREA"],"pl":"Europa creativa","kind":"cascade","status":"open","opens":"2026-10-26","deadlines":["2026-12-28T17:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16842","project":"Cultural Horizons","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-17001","src":"ec-ft","code":"DIGITAL-2022-SKILLS-03-SPECIALISED-EDU","title":"UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)","lang":"en","progs":["DIGITAL"],"pl":"Europa digitale","kind":"cascade","status":"open","opens":"2026-10-29","deadlines":["2026-12-29T23:59+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17001","project":"GreenChips-EDU","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-16861","src":"ec-ft","code":"HORIZON-JU-CBE-2024-CSA-01","title":"BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-11-01","deadlines":["2026-12-31T17:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16861","project":"BIOECONOMY GIANTS","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-13326","src":"ec-ft","code":"EURATOM-2021-ADHOC-IBA","title":"FuseNet Support of Master Students in attending Educational Events","lang":"en","progs":["EURATOM"],"pl":"Euratom","kind":"cascade","status":"open","opens":"2026-02-18","deadlines":["2026-12-31T23:59+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13326","project":"EUROfusion","seen":"2026-12-21T10:56:53Z"},
