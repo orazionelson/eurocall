@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-29T12:51:31Z",
+ "generated": "2026-12-30T12:01:58Z",
  "sources": {
   "ec-ft": {
    "label": "Portale Funding & Tenders della Commissione europea",
@@ -9,7 +9,7 @@
    "lang": "en",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-29T12:51:31Z",
+   "lastSuccess": "2026-12-30T12:01:58Z",
    "total": 596,
    "count": 596,
    "portal": {
@@ -25,7 +25,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-29T12:51:31Z",
+   "lastSuccess": "2026-12-30T12:01:58Z",
    "total": 146,
    "count": 8
   },
@@ -36,7 +36,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-29T12:51:31Z",
+   "lastSuccess": "2026-12-30T12:01:58Z",
    "total": 85,
    "count": 0
   }
@@ -81,7 +81,6 @@
 {"id":"ec-cs-15661","src":"ec-ft","code":"HORIZON-CL6-2025-01-CIRCBIO-15","title":"ForestPathways – Building Knowledge and Solutions for Resilient Forests and Sustainable Forest-Based Futures","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-09-15","deadlines":["2026-12-02T11:00+01:00","2027-06-02T11:00+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15661","project":"FOREST","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-16721","src":"ec-ft","code":"CERV-2024-CITIZENS-VALUES","title":"Low threshold - Elérhető","lang":"en","progs":["CERV"],"pl":"CERV","kind":"cascade","status":"open","opens":"2026-10-19","deadlines":["2026-12-12T12:00+01:00","2027-02-12T12:00+01:00","2027-04-12T12:00+02:00","2027-06-12T12:00+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721","project":"CLD","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-17239","src":"ec-ft","code":"HORIZON-EIT-2025-KIC-IBA-F","title":"Seedbed Venture Catalyst Call for Startups","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-11-06","deadlines":["2026-12-16T12:00+01:00","2027-01-27T12:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239","project":"EITFood BP26-28","seen":"2026-12-21T10:56:53Z"},
-{"id":"ec-cs-17001","src":"ec-ft","code":"DIGITAL-2022-SKILLS-03-SPECIALISED-EDU","title":"UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)","lang":"en","progs":["DIGITAL"],"pl":"Europa digitale","kind":"cascade","status":"open","opens":"2026-10-29","deadlines":["2026-12-29T23:59+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17001","project":"GreenChips-EDU","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-16861","src":"ec-ft","code":"HORIZON-JU-CBE-2024-CSA-01","title":"BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-11-01","deadlines":["2026-12-31T17:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16861","project":"BIOECONOMY GIANTS","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-13326","src":"ec-ft","code":"EURATOM-2021-ADHOC-IBA","title":"FuseNet Support of Master Students in attending Educational Events","lang":"en","progs":["EURATOM"],"pl":"Euratom","kind":"cascade","status":"open","opens":"2026-02-18","deadlines":["2026-12-31T23:59+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13326","project":"EUROfusion","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-13327","src":"ec-ft","code":"EURATOM-2021-ADHOC-IBA","title":"FuseNet Support of Master Students going on an internship abroad","lang":"en","progs":["EURATOM"],"pl":"Euratom","kind":"cascade","status":"open","opens":"2026-02-18","deadlines":["2026-12-31T23:59+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13327","project":"EUROfusion","seen":"2026-12-21T10:56:53Z"},
@@ -226,6 +225,7 @@
 {"id":"ec-cs-17884","src":"ec-ft","code":"CERV-2024-CITIZENS-VALUES","title":"ProEuropeanValuesAT ReGranting 2027","lang":"en","progs":["CERV"],"pl":"CERV","kind":"cascade","status":"open","opens":"2026-12-14","deadlines":["2027-02-14T12:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17884","project":"ProUnionValuesAT","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-EuropeAid_188333_DD_ACT_ET","src":"ec-ft","code":"EuropeAid/188333/DD/ACT/ET","title":"Supporting Peacebuilding, Transitional Justice, Gender Equality and Inclusive Political Leadership initiatives in Ethiopia","lang":"en","progs":["ALTRI"],"pl":"EU External Action - Prospect (RELEX-PROSPECT)","kind":"call","status":"open","opens":"2026-12-18","deadlines":["2027-02-15"],"action":"42893160","url":"https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188333","seen":"2026-12-21T10:56:53Z"},
 {"id":"rer-6438ded3f1814c3d9f2d9fd9d13bb598","src":"rer-fesr","code":null,"title":"Contributi ai Clust-ER della Regione Emilia-Romagna 2027-2028","lang":"it","progs":["FESR-ER"],"pl":"PR FESR Emilia-Romagna","kind":"call","status":"forthcoming","opens":"2027-02-03T13:00+01:00","deadlines":["2027-02-15T13:00+01:00"],"action":"Agevolazioni, finanziamenti, contributi","url":"https://fesr.regione.emilia-romagna.it/opportunita/opportunita-di-finanziamento/2026/contributi-ai-clust-er-della-regione-emilia-romagna-per-il-rafforzamento-delle-associazioni-linternazionalizzazione-e-la-realizzazione-di-progetti-collaborativi-a-supporto-della-strategia-di-specializzazione-intelligente-s3","seen":"2026-12-22T00:17:42Z"},
+{"id":"ec-cs-17905","src":"ec-ft","code":"CREA-CULT-2024-MME","title":"GreenBeat Nexus - First Open Call for Projects","lang":"en","progs":["CREA"],"pl":"Europa creativa","kind":"cascade","status":"open","opens":"2026-12-15","deadlines":["2027-02-15T16:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17905","project":"GreenBeat Nexus","seen":"2026-12-30T12:01:58Z"},
 {"id":"ec-cs-17824","src":"ec-ft","code":"SMP-COSME-2024-CLUSTER-01","title":"Advanced Materials 2nd Innovation Open Call","lang":"en","progs":["SMP"],"pl":"Mercato unico (SMP)","kind":"cascade","status":"open","opens":"2026-12-15","deadlines":["2027-02-15T17:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17824","project":"MAT4EU","seen":"2026-12-22T00:12:04Z"},
 {"id":"ec-EDF-EDIP-P-2027-FNLC-CPA-AMDS","src":"ec-ft","code":"EDF-EDIP-P-2027-FNLC-CPA-AMDS","title":"Air and missile defence systems","lang":"en","progs":["EDF"],"pl":"Fondo europeo per la difesa (EDF)","kind":"call","status":"open","opens":"2026-06-17","deadlines":["2027-02-16"],"action":"EDF Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2027-FNLC-CPA-AMDS","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-EDF-EDIP-P-2027-FNLC-CPA-C5ISRS","src":"ec-ft","code":"EDF-EDIP-P-2027-FNLC-CPA-C5ISRS","title":"C5ISR and other space-related products","lang":"en","progs":["EDF"],"pl":"Fondo europeo per la difesa (EDF)","kind":"call","status":"open","opens":"2026-06-17","deadlines":["2027-02-16"],"action":"EDF Lump Sum Grants","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2027-FNLC-CPA-C5ISRS","seen":"2026-12-21T10:56:53Z"},
