@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-31T12:32:24Z",
+ "generated": "2027-01-01T12:59:14Z",
  "sources": {
   "ec-ft": {
    "label": "Portale Funding & Tenders della Commissione europea",
@@ -9,12 +9,12 @@
    "lang": "en",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-31T12:32:24Z",
-   "total": 596,
-   "count": 596,
+   "lastSuccess": "2027-01-01T12:59:14Z",
+   "total": 592,
+   "count": 592,
    "portal": {
-    "total": 596,
-    "open": 365,
+    "total": 592,
+    "open": 361,
     "forthcoming": 231
    }
   },
@@ -25,7 +25,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-31T12:32:24Z",
+   "lastSuccess": "2027-01-01T12:59:14Z",
    "total": 146,
    "count": 8
   },
@@ -36,7 +36,7 @@
    "lang": "it",
    "ok": true,
    "error": null,
-   "lastSuccess": "2026-12-31T12:32:24Z",
+   "lastSuccess": "2027-01-01T12:59:14Z",
    "total": 85,
    "count": 0
   }
@@ -81,10 +81,6 @@
 {"id":"ec-cs-15661","src":"ec-ft","code":"HORIZON-CL6-2025-01-CIRCBIO-15","title":"ForestPathways – Building Knowledge and Solutions for Resilient Forests and Sustainable Forest-Based Futures","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-09-15","deadlines":["2026-12-02T11:00+01:00","2027-06-02T11:00+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15661","project":"FOREST","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-16721","src":"ec-ft","code":"CERV-2024-CITIZENS-VALUES","title":"Low threshold - Elérhető","lang":"en","progs":["CERV"],"pl":"CERV","kind":"cascade","status":"open","opens":"2026-10-19","deadlines":["2026-12-12T12:00+01:00","2027-02-12T12:00+01:00","2027-04-12T12:00+02:00","2027-06-12T12:00+02:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721","project":"CLD","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-17239","src":"ec-ft","code":"HORIZON-EIT-2025-KIC-IBA-F","title":"Seedbed Venture Catalyst Call for Startups","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-11-06","deadlines":["2026-12-16T12:00+01:00","2027-01-27T12:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239","project":"EITFood BP26-28","seen":"2026-12-21T10:56:53Z"},
-{"id":"ec-cs-16861","src":"ec-ft","code":"HORIZON-JU-CBE-2024-CSA-01","title":"BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-11-01","deadlines":["2026-12-31T17:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16861","project":"BIOECONOMY GIANTS","seen":"2026-12-21T10:56:53Z"},
-{"id":"ec-cs-13326","src":"ec-ft","code":"EURATOM-2021-ADHOC-IBA","title":"FuseNet Support of Master Students in attending Educational Events","lang":"en","progs":["EURATOM"],"pl":"Euratom","kind":"cascade","status":"open","opens":"2026-02-18","deadlines":["2026-12-31T23:59+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13326","project":"EUROfusion","seen":"2026-12-21T10:56:53Z"},
-{"id":"ec-cs-13327","src":"ec-ft","code":"EURATOM-2021-ADHOC-IBA","title":"FuseNet Support of Master Students going on an internship abroad","lang":"en","progs":["EURATOM"],"pl":"Euratom","kind":"cascade","status":"open","opens":"2026-02-18","deadlines":["2026-12-31T23:59+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13327","project":"EUROfusion","seen":"2026-12-21T10:56:53Z"},
-{"id":"ec-cs-13328","src":"ec-ft","code":"EURATOM-2021-ADHOC-IBA","title":"FuseNet Call for the Organisation of Mini-Workshops in Fusion","lang":"en","progs":["EURATOM"],"pl":"Euratom","kind":"cascade","status":"open","opens":"2026-02-18","deadlines":["2026-12-31T23:59+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13328","project":"EUROfusion","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-cs-17043","src":"ec-ft","code":"HORIZON-CL4-2025-03-DATA-11","title":"Restack Open Call (2027-01R)","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"cascade","status":"open","opens":"2026-11-03","deadlines":["2027-01-03T12:00+01:00"],"action":null,"url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17043","project":"Restack","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-HORIZON-EIE-2027-02-CONNECT-01","src":"ec-ft","code":"HORIZON-EIE-2027-02-CONNECT-01","title":"European Startup and Scaleup Hubs pilot","lang":"en","progs":["HORIZON"],"pl":"Horizon Europe","kind":"call","status":"open","opens":"2026-10-06","deadlines":["2027-01-05"],"action":"HORIZON Programme Cofund Actions","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIE-2027-02-CONNECT-01","kw":"entrepreneurship · incubator companies · innovation support services · internationalisation - market access · market-creating innovation · new business opportunities · spin-off companies · start-up companies","seen":"2026-12-21T10:56:53Z"},
 {"id":"ec-UCPM-2027-RESPONSE-IBA","src":"ec-ft","code":"UCPM-2027-RESPONSE-IBA","title":"UCPM response emergency actions","lang":"en","progs":["ALTRI"],"pl":"Union Civil Protection Mechanism (UCPM)","kind":"call","status":"open","opens":"2026-12-16","deadlines":["2027-01-05","2027-01-12","2027-01-19","2027-01-26","2027-02-02","2027-02-09","2027-02-16","2027-02-23","2027-03-02","2027-03-09","2027-03-16","2027-03-23","2027-03-31","2027-04-06","2027-04-13","2027-04-20","2027-04-27","2027-05-04","2027-05-11","2027-05-18","2027-05-25","2027-06-01","2027-06-08","2027-06-15","2027-06-22","2027-06-29","2027-07-06","2027-07-13","2027-07-27","2027-08-03","2027-08-10","2027-08-17","2027-08-24","2027-08-31","2027-09-14","2027-09-21","2027-09-28","2027-10-05","2027-10-12","2027-10-19","2027-10-26","2027-11-03","2027-11-09","2027-11-16","2027-11-23","2027-12-01","2027-12-07","2027-12-14"],"action":"UCPM Emergency Response Actions","url":"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/UCPM-2027-RESPONSE-IBA","seen":"2026-12-21T10:56:53Z"},
